@@ -20,7 +20,7 @@ Never guess and never delete a field: if something is not in the syllabus, leave
 | `meetings[]` | One per kind of class. `type` is `lecture`, `lab` or `tutorial`; `days` are `Mon`..`Sun`; times are 24-hour `HH:MM` |
 | `people[]` | Course staff only. `role` is `instructor`, `TA` or `coordinator`; name, email, office, office hours as written |
 | `deliverables[].name` | The syllabus's wording for the item |
-| `deliverables[].type` | `assignment`, `exam`, `quiz`, `presentation`, `participation`, `project` or `other` |
+| `deliverables[].type` | `assignment`, `exam`, `presentation`, `participation`, `project` or `other` |
 | `date_start`, `date_end` | `YYYY-MM-DD`. Same day twice for a single date, first and last day for a range, both `null` if no usable date |
 | `time` | 24-hour `HH:MM`, or `null` |
 | `weight` | Percent as a number (`20`, not `"20%"`). Fractions converted (2/3 = `66.7`). `null` if not stated, rule-based or shared |
