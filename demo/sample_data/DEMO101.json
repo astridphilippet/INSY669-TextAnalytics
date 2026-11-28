@@ -1,0 +1,18 @@
+{
+  "course_code": "DEMO101",
+  "course_title": "Sample Course A (placeholder data, replace with real output)",
+  "university": "McGill",
+  "term": "Fall 2026",
+  "term_start": "2026-09-02",
+  "contacts": [
+    {"name": "Prof. Placeholder", "role": "instructor", "email": "instructor@example.com", "office_hours": "Tue 14:00-16:00"},
+    {"name": "TA Placeholder", "role": "TA", "email": "ta@example.com", "office_hours": "By appointment"}
+  ],
+  "deliverables": [
+    {"name": "Assignment 1", "type": "assignment", "due_date": "2026-09-25", "due_raw": "Sept. 25", "weight": 15},
+    {"name": "Midterm", "type": "exam", "due_date": "2026-10-21", "due_raw": "Week 7", "weight": 25},
+    {"name": "Group presentation", "type": "presentation", "due_date": "2026-11-18", "due_raw": "Nov 18", "weight": 20},
+    {"name": "Participation", "type": "participation", "due_date": null, "due_raw": "ongoing", "weight": 10},
+    {"name": "Final exam", "type": "exam", "due_date": null, "due_raw": "TBD (exam period)", "weight": 30}
+  ]
+}

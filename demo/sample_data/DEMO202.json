@@ -1,0 +1,17 @@
+{
+  "course_code": "DEMO202",
+  "course_title": "Sample Course B (placeholder data, replace with real output)",
+  "university": "McGill",
+  "term": "Fall 2026",
+  "term_start": "2026-09-02",
+  "contacts": [
+    {"name": "Prof. Example", "role": "instructor", "email": "prof@example.com", "office_hours": "Thu 10:00-11:00"}
+  ],
+  "deliverables": [
+    {"name": "Quiz 1", "type": "quiz", "due_date": "2026-10-02", "due_raw": "Oct 2", "weight": 5},
+    {"name": "Project proposal", "type": "assignment", "due_date": "2026-10-20", "due_raw": "Oct 20", "weight": 10},
+    {"name": "Case write-up", "type": "assignment", "due_date": "2026-10-22", "due_raw": "Week 8 Thursday", "weight": 20},
+    {"name": "Final project", "type": "project", "due_date": "2026-11-20", "due_raw": "Nov 20", "weight": 40},
+    {"name": "Best 3 of 4 quizzes", "type": "quiz", "due_date": null, "due_raw": "various", "weight": 25}
+  ]
+}

@@ -1,0 +1,25 @@
+# Shared package list for SAM. Install with:  pip install -r requirements.txt
+# Versions are not pinned yet. Once one person's setup runs end to end, they run
+# `pip freeze` and pin the versions here, so everyone gets the same results.
+
+# PDF parsing and data
+pdfplumber
+pandas
+numpy
+
+# Text processing and classifiers (Modules 2-5)
+scikit-learn
+imbalanced-learn        # SMOTE (apply to training folds only)
+nltk
+gensim                  # word2vec
+sentence-transformers   # sentence-BERT embeddings
+
+# Extraction helpers
+python-dotenv           # loads the LLM API key from .env
+
+# Plots, notebooks, demo
+matplotlib
+jupyter
+streamlit
+
+# LLM client: Alek adds the package for whichever LLM API the team uses.
