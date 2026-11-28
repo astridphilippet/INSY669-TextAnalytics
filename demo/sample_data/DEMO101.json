@@ -1,19 +1,98 @@
 {
-  "course": {"code": "DEMO101", "title": "Sample Course A (placeholder data)", "credits": 3, "university": "McGill"},
-  "term": {"name": "Fall 2026", "start_date": "2026-09-02", "end_date": "2026-12-03"},
+  "syllabus_id": "DEMO101",
+  "course": {
+    "code": "DEMO101",
+    "title": "Sample Course A (placeholder data)",
+    "credits": 3,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Fall 2026",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": "2026-09-02",
+    "end_date": "2026-12-03",
+    "date_format": "mdy"
+  },
   "meetings": [
-    {"type": "lecture", "days": ["Tue", "Thu"], "start_time": "08:35", "end_time": "09:55", "location": "Room 100"}
+    {
+      "type": "lecture",
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "start_time": "08:35",
+      "end_time": "09:55",
+      "location": "Room 100"
+    }
   ],
   "people": [
-    {"role": "instructor", "name": "Prof. Placeholder", "email": "instructor@example.com", "office": "Building 501", "office_hours": "Tue 14:00-16:00"},
-    {"role": "TA", "name": "TA Placeholder", "email": "ta@example.com", "office": null, "office_hours": "By appointment"}
+    {
+      "role": "instructor",
+      "name": "Prof. Placeholder",
+      "email": "instructor@example.com",
+      "office": "Building 501",
+      "office_hours": "Tue 14:00-16:00"
+    },
+    {
+      "role": "TA",
+      "name": "TA Placeholder",
+      "email": "ta@example.com",
+      "office": null,
+      "office_hours": "By appointment"
+    }
   ],
   "deliverables": [
-    {"name": "Assignment 1", "type": "assignment", "due_date": "2026-09-25", "due_time": "23:59", "due_raw": "Sept. 25", "weight": 15},
-    {"name": "Midterm", "type": "exam", "due_date": "2026-10-20", "due_time": "08:35", "due_raw": "Week 7, in class", "weight": 25},
-    {"name": "Group presentation", "type": "presentation", "due_date": "2026-11-17", "due_time": null, "due_raw": "Nov 17", "weight": 20},
-    {"name": "Participation", "type": "participation", "due_date": null, "due_time": null, "due_raw": "Ongoing", "weight": 10},
-    {"name": "Final exam", "type": "exam", "due_date": null, "due_time": null, "due_raw": "TBD (exam period)", "weight": 30}
+    {
+      "name": "Assignment 1",
+      "type": "assignment",
+      "date_start": "2026-09-25",
+      "date_end": "2026-09-25",
+      "time": "23:59",
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Midterm",
+      "type": "exam",
+      "date_start": "2026-10-12",
+      "date_end": "2026-10-18",
+      "time": "08:35",
+      "weight": 25,
+      "flag": null,
+      "note": "Week 7, in class"
+    },
+    {
+      "name": "Group presentation",
+      "type": "presentation",
+      "date_start": "2026-11-17",
+      "date_end": "2026-11-17",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Ongoing"
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": "TBD (exam period)"
+    }
   ],
   "notes": null
 }
