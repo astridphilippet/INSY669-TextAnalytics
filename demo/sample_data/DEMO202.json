@@ -1,6 +1,7 @@
 {
+  "syllabus_id": "DEMO202",
   "course": {"code": "DEMO202", "title": "Sample Course B (placeholder data)", "credits": 3, "university": "McGill"},
-  "term": {"name": "Fall 2026", "start_date": "2026-09-02", "end_date": "2026-12-03"},
+  "term": {"name": "Fall 2026", "year": 2026, "year_inferred": false, "start_date": "2026-09-02", "end_date": "2026-12-03", "date_format": "mdy"},
   "meetings": [
     {"type": "lecture", "days": ["Mon", "Wed"], "start_time": "10:05", "end_time": "11:25", "location": "Room 210"},
     {"type": "lab", "days": ["Fri"], "start_time": "13:00", "end_time": "14:30", "location": null}
@@ -9,11 +10,11 @@
     {"role": "instructor", "name": "Prof. Example", "email": "prof@example.com", "office": null, "office_hours": "Thu 10:00-11:00"}
   ],
   "deliverables": [
-    {"name": "Quiz 1", "type": "quiz", "due_date": "2026-10-02", "due_time": "13:00", "due_raw": "Oct 2 (lab)", "weight": 5},
-    {"name": "Project proposal", "type": "assignment", "due_date": "2026-10-19", "due_time": "23:59", "due_raw": "Oct 19", "weight": 10},
-    {"name": "Case write-up", "type": "assignment", "due_date": "2026-10-22", "due_time": null, "due_raw": "Week 8 Thursday", "weight": 20},
-    {"name": "Final project", "type": "project", "due_date": "2026-11-20", "due_time": "17:00", "due_raw": "Nov 20, 5pm", "weight": 40},
-    {"name": "Quizzes 2-4", "type": "quiz", "due_date": null, "due_time": null, "due_raw": "Various", "weight": 25}
+    {"name": "Quiz 1", "type": "quiz", "date_start": "2026-10-02", "date_end": "2026-10-02", "time": "13:00", "weight": 5, "flag": null, "note": "In lab"},
+    {"name": "Project proposal", "type": "project", "date_start": "2026-10-19", "date_end": "2026-10-19", "time": "23:59", "weight": 10, "flag": null, "note": null},
+    {"name": "Case write-up", "type": "assignment", "date_start": "2026-10-22", "date_end": "2026-10-22", "time": null, "weight": 20, "flag": null, "note": "Week 8 Thursday"},
+    {"name": "Final project", "type": "project", "date_start": "2026-11-20", "date_end": "2026-11-20", "time": "17:00", "weight": 40, "flag": null, "note": null},
+    {"name": "Quizzes 2-4", "type": "quiz", "date_start": null, "date_end": null, "time": null, "weight": 25, "flag": null, "note": "Dates not given (\"Various\")"}
   ],
   "notes": "Best 3 of 4 quizzes count."
 }
