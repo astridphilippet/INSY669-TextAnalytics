@@ -1,24 +1,18 @@
 {
-  "course": {"code": "LAW171", "title": "Introduction to Law", "credits": 3, "university": "Queens"},
-
-  "term": {"name": "Fall 2026", "start_date": "2026-09-02", "end_date": "2026-12-03"},
-
+  "syllabus_id": "K30",
+  "course": {"code": "LAW 183", "title": "Property", "credits": null, "university": "Queens"},
+  "term": {"name": "Fall 2026", "year": 2026, "year_inferred": false, "start_date": null, "end_date": null, "date_format": "mdy"},
   "meetings": [
-    {"type": "lecture", "days": ["Mon", "Wed"], "start_time": "10:05", "end_time": "11:25", "location": "Room 151"},
-    {"type": "tutorial", "days": ["Fri"], "start_time": "13:00", "end_time": "14:00", "location": null}
+    {"type": "lecture", "days": ["Tue"], "start_time": "11:30", "end_time": "13:00", "location": "Law Building 201"},
+    {"type": "lecture", "days": ["Thu"], "start_time": "11:30", "end_time": "13:00", "location": "Mac-Corry B201"}
   ],
-
   "people": [
-    {"role": "instructor", "name": "Prof. Example", "email": "prof@example.com", "office": "Building 402", "office_hours": "Tue 14:00-16:00"},
-    {"role": "TA", "name": "TA Example", "email": "ta@example.com", "office": null, "office_hours": "By appointment"}
+    {"role": "instructor", "name": "Prof. Example", "email": "prof@example.com", "office": "Mac-Corry C529", "office_hours": "Mondays 10:00–11:00 a.m. (virtual only—Zoom link here); Wednesdays 1:00–2:00 p.m. (in office); or by appointment"}
   ],
-
   "deliverables": [
-    {"name": "Assignment 1", "type": "assignment", "due_date": "2026-09-25", "due_time": "23:59", "due_raw": "Sept. 25 by midnight", "weight": 15},
-    {"name": "Midterm", "type": "exam", "due_date": "2026-10-21", "due_time": "10:05", "due_raw": "Week 7, in class", "weight": 25},
-    {"name": "Quizzes", "type": "quiz", "due_date": null, "due_time": null, "due_raw": "Weekly, in tutorial", "weight": 20},
-    {"name": "Final exam", "type": "exam", "due_date": null, "due_time": null, "due_raw": "TBD (exam period)", "weight": 40}
+    {"name": "Optional Failsafe Review Quiz", "type": "quiz", "date_start": "2026-11-23", "date_end": "2026-11-23", "time": null, "weight": 25, "flag": "optional", "note": "Open all day. Counts only if it raises the final grade."},
+    {"name": "Final Examination", "type": "exam", "date_start": "2026-12-14", "date_end": "2026-12-14", "time": "13:00", "weight": null, "flag": "tentative", "note": "65% if the quiz counts, otherwise 90%. Three hours."},
+    {"name": "Participation", "type": "participation", "date_start": null, "date_end": null, "time": null, "weight": 10, "flag": null, "note": "Students sign in each class."}
   ],
-
-  "notes": "PLACEHOLDER EXAMPLE, not a real syllabus. Quizzes: best 3 of 4 count."
+  "notes": "Late assessments are not graded unless academic consideration is requested."
 }
