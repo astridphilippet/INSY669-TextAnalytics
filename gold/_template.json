@@ -1,0 +1,20 @@
+{
+  "course": {"code": null, "title": null, "credits": null, "university": null},
+
+  "term": {"name": null, "start_date": null, "end_date": null},
+
+  "meetings": [
+    {"type": null, "days": [], "start_time": null, "end_time": null, "location": null}
+  ],
+
+  "people": [
+    {"role": "instructor", "name": null, "email": null, "office": null, "office_hours": null},
+    {"role": "TA", "name": null, "email": null, "office": null, "office_hours": null}
+  ],
+
+  "deliverables": [
+    {"name": null, "type": null, "due_date": null, "due_time": null, "due_raw": null, "weight": null}
+  ],
+
+  "notes": null
+}

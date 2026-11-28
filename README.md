@@ -68,23 +68,31 @@ More folders (`src/`, `outputs/`, `docs/`) are added when there is something to 
 
 ### Course JSON format (gold records, pipeline output, demo input)
 
-See `demo/sample_data/DEMO101.json` for a full example.
+One format for everything: gold records, Alek's pipeline output, and the demo input. The file name is the syllabus ID (`gold/K29.json`). Start from `gold/_template.json`; see `gold/_example.json` for a filled one and `gold/README.md` for the full rules.
 
 ```json
 {
-  "course_code": "INSY669", "course_title": "...", "university": "McGill",
-  "term": "Fall 2026", "term_start": "2026-09-02",
-  "contacts": [{"name": "...", "role": "instructor | TA", "email": "...", "office_hours": "..."}],
+  "course": {"code": "LAW171", "title": "Introduction to Law", "credits": 3, "university": "Queens"},
+  "term": {"name": "Fall 2026", "start_date": "2026-09-02", "end_date": "2026-12-03"},
+  "meetings": [
+    {"type": "lecture", "days": ["Mon", "Wed"], "start_time": "10:05", "end_time": "11:25", "location": "Room 151"}
+  ],
+  "people": [
+    {"role": "instructor", "name": "Prof. X", "email": "x@uni.ca", "office": "Goodes 402", "office_hours": "Tue 14:00-16:00"},
+    {"role": "TA", "name": "Y", "email": "y@uni.ca", "office": null, "office_hours": "By appointment"}
+  ],
   "deliverables": [
-    {"name": "Midterm", "type": "exam", "due_date": "2026-10-21", "due_raw": "Week 7", "weight": 25}
-  ]
+    {"name": "Midterm", "type": "exam", "due_date": "2026-10-21", "due_time": "10:05", "due_raw": "Week 7, in class", "weight": 25}
+  ],
+  "notes": "Quizzes: best 3 of 4 count."
 }
 ```
 
+- **Not in the syllabus -> `null`; no entries -> `[]`.** Never guess, never delete a field. Code treats every field as optional.
+- Dates `YYYY-MM-DD`, times 24h `HH:MM`, days `Mon`-`Sun`, weight as a number (25, not "25%" or 0.25).
 - `type`: assignment, exam, quiz, presentation, participation, project, other
-- `due_date`: `YYYY-MM-DD`, or `null` if the syllabus gives no exact date
-- `due_raw`: the syllabus wording, exactly as written
-- `weight`: a percentage number (25, not 0.25)
+- `due_raw`: the syllabus wording, exactly as written (fill it even when `due_date` is null)
+- Anything that does not fit goes in `notes`.
 
 ## Setup
 

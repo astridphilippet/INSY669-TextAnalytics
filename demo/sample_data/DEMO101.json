@@ -1,18 +1,19 @@
 {
-  "course_code": "DEMO101",
-  "course_title": "Sample Course A (placeholder data, replace with real output)",
-  "university": "McGill",
-  "term": "Fall 2026",
-  "term_start": "2026-09-02",
-  "contacts": [
-    {"name": "Prof. Placeholder", "role": "instructor", "email": "instructor@example.com", "office_hours": "Tue 14:00-16:00"},
-    {"name": "TA Placeholder", "role": "TA", "email": "ta@example.com", "office_hours": "By appointment"}
+  "course": {"code": "DEMO101", "title": "Sample Course A (placeholder data)", "credits": 3, "university": "McGill"},
+  "term": {"name": "Fall 2026", "start_date": "2026-09-02", "end_date": "2026-12-03"},
+  "meetings": [
+    {"type": "lecture", "days": ["Tue", "Thu"], "start_time": "08:35", "end_time": "09:55", "location": "Room 100"}
+  ],
+  "people": [
+    {"role": "instructor", "name": "Prof. Placeholder", "email": "instructor@example.com", "office": "Building 501", "office_hours": "Tue 14:00-16:00"},
+    {"role": "TA", "name": "TA Placeholder", "email": "ta@example.com", "office": null, "office_hours": "By appointment"}
   ],
   "deliverables": [
-    {"name": "Assignment 1", "type": "assignment", "due_date": "2026-09-25", "due_raw": "Sept. 25", "weight": 15},
-    {"name": "Midterm", "type": "exam", "due_date": "2026-10-21", "due_raw": "Week 7", "weight": 25},
-    {"name": "Group presentation", "type": "presentation", "due_date": "2026-11-18", "due_raw": "Nov 18", "weight": 20},
-    {"name": "Participation", "type": "participation", "due_date": null, "due_raw": "ongoing", "weight": 10},
-    {"name": "Final exam", "type": "exam", "due_date": null, "due_raw": "TBD (exam period)", "weight": 30}
-  ]
+    {"name": "Assignment 1", "type": "assignment", "due_date": "2026-09-25", "due_time": "23:59", "due_raw": "Sept. 25", "weight": 15},
+    {"name": "Midterm", "type": "exam", "due_date": "2026-10-20", "due_time": "08:35", "due_raw": "Week 7, in class", "weight": 25},
+    {"name": "Group presentation", "type": "presentation", "due_date": "2026-11-17", "due_time": null, "due_raw": "Nov 17", "weight": 20},
+    {"name": "Participation", "type": "participation", "due_date": null, "due_time": null, "due_raw": "Ongoing", "weight": 10},
+    {"name": "Final exam", "type": "exam", "due_date": null, "due_time": null, "due_raw": "TBD (exam period)", "weight": 30}
+  ],
+  "notes": null
 }

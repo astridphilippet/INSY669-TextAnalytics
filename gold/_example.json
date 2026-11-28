@@ -1,0 +1,24 @@
+{
+  "course": {"code": "LAW171", "title": "Introduction to Law", "credits": 3, "university": "Queens"},
+
+  "term": {"name": "Fall 2026", "start_date": "2026-09-02", "end_date": "2026-12-03"},
+
+  "meetings": [
+    {"type": "lecture", "days": ["Mon", "Wed"], "start_time": "10:05", "end_time": "11:25", "location": "Room 151"},
+    {"type": "tutorial", "days": ["Fri"], "start_time": "13:00", "end_time": "14:00", "location": null}
+  ],
+
+  "people": [
+    {"role": "instructor", "name": "Prof. Example", "email": "prof@example.com", "office": "Building 402", "office_hours": "Tue 14:00-16:00"},
+    {"role": "TA", "name": "TA Example", "email": "ta@example.com", "office": null, "office_hours": "By appointment"}
+  ],
+
+  "deliverables": [
+    {"name": "Assignment 1", "type": "assignment", "due_date": "2026-09-25", "due_time": "23:59", "due_raw": "Sept. 25 by midnight", "weight": 15},
+    {"name": "Midterm", "type": "exam", "due_date": "2026-10-21", "due_time": "10:05", "due_raw": "Week 7, in class", "weight": 25},
+    {"name": "Quizzes", "type": "quiz", "due_date": null, "due_time": null, "due_raw": "Weekly, in tutorial", "weight": 20},
+    {"name": "Final exam", "type": "exam", "due_date": null, "due_time": null, "due_raw": "TBD (exam period)", "weight": 40}
+  ],
+
+  "notes": "PLACEHOLDER EXAMPLE, not a real syllabus. Quizzes: best 3 of 4 count."
+}
