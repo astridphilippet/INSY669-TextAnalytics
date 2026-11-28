@@ -1,0 +1,24 @@
+{
+  "syllabus_id": "K30",
+
+  "course": {"code": "LAW183", "title": "Property", "credits": null, "university": "Queens"},
+
+  "term": {"name": "Fall", "year": 2026, "year_inferred": false, "start_date": "2026-09-10", "end_date": "2026-12-14", "date_format": "mdy"},
+
+  "meetings": [
+    {"type": null, "days": ["Tue"], "start_time": "11:30", "end_time": "13:00", "location": "Law Building 201"},
+    {"type": null, "days": ["Thu"], "start_time": "11:30", "end_time": "13:00", "location": "Mac-Corry B201"}
+  ],
+
+  "people": [
+    {"role": "instructor", "name": "Hugo Choquette", "email": "hugo.choquette@queensu.ca", "office": "Mac-Corry C529", "office_hours": "Mon 10:00-11:00 (Zoom); Wed 13:00-14:00 (in office) or by appointment"}
+  ],
+
+  "deliverables": [
+    {"name": "Optional Quiz", "type": "exam", "date_start": "2026-11-23", "date_end": "2026-11-23", "time": null, "weight": 25, "flag": "optional", "note": null},
+    {"name": "Final", "type": "exam", "date_start": "2026-12-14", "date_end": "2026-12-14", "time": "13:00", "weight": 65, "flag": null, "note": null},
+    {"name": "Participation", "type": "participation", "date_start": null, "date_end": null, "time": null, "weight": 10, "flag": null, "note": null}
+  ],
+
+  "notes": "Quiz is optional, if not done Final is worth 90%."
+}

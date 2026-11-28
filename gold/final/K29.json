@@ -1,0 +1,26 @@
+{
+  "syllabus_id": "K29",
+
+  "course": {"code": "LAW171", "title": "Criminal Law", "credits": 6, "university": "Queens"},
+
+  "term": {"name": "Fall/Winter", "year": 2026, "year_inferred": false, "start_date": null, "end_date": null, "date_format": "mdy"},
+
+  "meetings": [
+    {"type": "lecture", "days": ["Mon"], "start_time": "14:30", "end_time": "15:50", "location": null},
+    {"type": "lecture", "days": ["Wed"], "start_time": "13:00", "end_time": "14:20", "location": null}
+  ],
+
+  "people": [
+    {"role": "instructor", "name": "Dr. Debra M Haak", "email": "debra.haak@queensu.ca", "office": "LawBld 519", "office_hours": "Wed 14:30-17:00"}
+  ],
+
+  "deliverables": [
+    {"name": "Introduction and Reflection Video", "type": "assignment", "date_start": "2026-09-06", "date_end": "2026-09-06", "time": "18:00", "weight": 2, "flag": null, "note": null},
+    {"name": "Integration workshops: Participation & Assignments", "type": "participation", "date_start": null, "date_end": null, "time": null, "weight": 8, "flag": null, "note": "During and before the end of each Integration Workshop"},
+    {"name": "Midterm", "type": "exam", "date_start": "2026-12-18", "date_end": "2026-12-18", "time": "13:00", "weight": 30, "flag": null, "note": null},
+    {"name": "Final", "type": "exam", "date_start": "2027-04-16", "date_end": "2027-04-16", "time": "13:00", "weight": 60, "flag": null, "note": null},
+    {"name": "Optional assignment", "type": "assignment", "date_start": "2026-09-16", "date_end": "2026-09-16", "time": null, "weight": 2, "flag": "optional", "note": "optional Reflection Letter Due: September 16, 2026, at the beginning of class"}
+  ],
+
+  "notes": "No class on November 2 & 4, 2026 and February 15 & 17, 2027."
+}

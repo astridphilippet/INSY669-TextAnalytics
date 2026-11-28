@@ -1,0 +1,25 @@
+{
+  "syllabus_id": "K38",
+
+  "course": {"code": "PSYC332", "title": "Introduction to Personality", "credits": 3, "university": "McGill"},
+
+  "term": {"name": "Fall", "year": 2026, "year_inferred": false, "start_date": "2026-09-02", "end_date": null, "date_format": "mdy"},
+
+  "meetings": [
+    {"type": null, "days": ["Mon"], "start_time": "14:35", "end_time": "17:25", "location": "McIntyre 522"}
+  ],
+
+  "people": [
+    {"role": "instructor", "name": null, "email": null, "office": "2001 McGill College Avenue RM 1456", "office_hours": "TBA"},
+    {"role": "TA", "name": "James Avery", "email": null, "office": null, "office_hours": null},
+    {"role": "TA", "name": "Xiaoyan Fang", "email": null, "office": null, "office_hours": null},
+    {"role": "TA", "name": "Josephine Levy", "email": null, "office": null, "office_hours": null}
+  ],
+
+  "deliverables": [
+    {"name": "Midterm", "type": "exam", "date_start": "2026-10-20", "date_end": "2026-10-20", "time": "14:35", "weight": 50, "flag": null, "note": null},
+    {"name": "Final", "type": "exam", "date_start": null, "date_end": null, "time": null, "weight": 50, "flag": null, "note": null}
+  ],
+
+  "notes": "You can plan for the Monday class to finish around 4:30"
+}
