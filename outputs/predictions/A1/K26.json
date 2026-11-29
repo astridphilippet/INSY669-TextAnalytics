@@ -1,0 +1,29 @@
+{
+  "syllabus_id": "K26",
+  "course": {
+    "code": null,
+    "title": null,
+    "credits": null,
+    "university": "Queens"
+  },
+  "term": {
+    "name": "Fall 2026",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "jacob.weinrib@queensu.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [],
+  "notes": null
+}

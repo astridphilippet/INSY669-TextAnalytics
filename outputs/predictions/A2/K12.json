@@ -1,0 +1,110 @@
+{
+  "syllabus_id": "K12",
+  "course": {
+    "code": "BF215",
+    "title": null,
+    "credits": null,
+    "university": "UofT"
+  },
+  "term": {
+    "name": null,
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "lynn.welton@utoronto.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Responses to Readings",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Quiz",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": "| Quiz | 5% | Week 3, January 23 |"
+    },
+    {
+      "name": "Bibliography",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "| Bibliography | 10% | Week 9, March 5 |"
+    },
+    {
+      "name": "Written Assignment",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": "| Written Assignment | 15% | Week 12, March 26 |"
+    },
+    {
+      "name": "Online Final Test",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "| Online Final Test | 20% | Open April 1–5 (final week of class) |"
+    },
+    {
+      "name": "Weekly Response deadlines:** Each response is worth",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": "23:59",
+      "weight": 5,
+      "flag": null,
+      "note": "**Weekly Response deadlines:** Each response is worth 5%, and your best 8 of the 11 responses count toward the 40%. Week 1 has no response. Responses are due by 11:59 pm Monday:"
+    },
+    {
+      "name": "Late responses are not accepted. For the other assignments, late work incurs a",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

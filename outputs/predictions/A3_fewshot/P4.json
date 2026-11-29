@@ -1,0 +1,102 @@
+{
+  "syllabus_id": "P4",
+  "course": {
+    "code": "EBC4181",
+    "title": "Entrepreneurial Finance",
+    "credits": null,
+    "university": "Maastricht"
+  },
+  "term": {
+    "name": "Course Period: 2",
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": "2025-10-28",
+    "end_date": "2025-12-12",
+    "date_format": "dmy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Tue",
+        "Fri"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Deborah Kaut",
+      "email": "deborah.kaut@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "instructor",
+      "name": "Dominique Lopez",
+      "email": "dominique.lopez@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "instructor",
+      "name": "Kermeen Mehta",
+      "email": "kermeen.mehta@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "coordinator",
+      "name": "Pomme Theunissen",
+      "email": "p.theunissen@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Case 1",
+      "type": "assignment",
+      "date_start": "2025-11-17",
+      "date_end": "2025-11-17",
+      "time": "23:59",
+      "weight": null,
+      "flag": null,
+      "note": "Group case (scientific poster), uploaded via Canvas. Part of the Case Studies category (30%), equally weighted with Case 2. Group grade. Late submission results in a grade of zero. Presentation in the tutorial on Tuesday 18-11 (about 20 minutes per subgroup)."
+    },
+    {
+      "name": "Case 2",
+      "type": "assignment",
+      "date_start": "2025-12-09",
+      "date_end": "2025-12-09",
+      "time": "23:59",
+      "weight": null,
+      "flag": null,
+      "note": "Group case (XFC case slide deck), uploaded via Canvas. Part of the Case Studies category (30%), equally weighted with Case 1. Group grade. Late submission results in a grade of zero. Subgroup presentations on Tuesday 09-12 (about 10 minutes each). Case materials must be purchased separately."
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "date_start": "2025-12-19",
+      "date_end": "2025-12-19",
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": "Closed book exam with several open-ended questions, lasting two hours, taken through TestVision. Taken on any day in the period; exact time and location in the student's schedule."
+    },
+    {
+      "name": "Attendance, participation (professionalism)",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Assessed on preparation, participation, facilitation and presentation effort, and professionalism. Must be at least 5.5 to pass."
+    }
+  ],
+  "notes": "Each of the three graded categories (Attendance and participation 20%, Case Studies 30%, Final Exam 50%) must be at least 5.5 to pass the course. Students may miss at most two tutorials; missing a third requires a course assignment, and missing more than three means repeating the course next year. A participation resit deadline is 10 April 2026, 23:59. Exam resit period is 7-10 April 2026; no resit is offered for the cases. Session times and locations are not stated in the syllabus."
+}

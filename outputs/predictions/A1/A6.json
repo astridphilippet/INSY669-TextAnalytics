@@ -1,0 +1,29 @@
+{
+  "syllabus_id": "A6",
+  "course": {
+    "code": "BCS430",
+    "title": null,
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": "Winter 2025",
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "hamid.shirdastian@ubishops.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [],
+  "notes": null
+}

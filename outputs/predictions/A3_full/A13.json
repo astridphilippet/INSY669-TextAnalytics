@@ -1,0 +1,68 @@
+{
+  "syllabus_id": "A13",
+  "course": {
+    "code": "BMG191",
+    "title": "Fundamentals of Workplace Preparation and Professional Development",
+    "credits": 1,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": "Winter 2024",
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": "2024-01-11",
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Marlene Canuel",
+      "email": "mcanuel@crcmail.net",
+      "office": null,
+      "office_hours": "by email"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Resume",
+      "type": "assignment",
+      "date_start": "2024-02-08",
+      "date_end": "2024-02-08",
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": "Two paper copies must be submitted in class."
+    },
+    {
+      "name": "Career Day",
+      "type": "participation",
+      "date_start": "2024-02-22",
+      "date_end": "2024-02-22",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Attendance is taken at the event. A second copy of the schedule places Career Day in Week 5 (February 8th) instead of Week 7; the syllabus is inconsistent on this date."
+    },
+    {
+      "name": "Labor Market overview group presentations",
+      "type": "presentation",
+      "date_start": "2024-02-29",
+      "date_end": "2024-02-29",
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": "Team presentations are scheduled in two sessions by program: Week 6 (February 15th) for Computer Science, Human Resources, Marketing, Business Analytics and Management; Week 8 (February 29th) for Information Technology, Finance, International Business, Accounting and Entrepreneurship. Groups submit a PowerPoint paper copy to the professor on presentation day. Grading per Annex B."
+    }
+  ],
+  "notes": "BMG191 is graded Pass (P) or Fail (F) and does not count toward degree credit or the cumulative average. There is no exam or test. Late submissions: maximum grace period of three days, then a penalty of 10% per day, and only with instructor permission. Week 4 (February 1st) has no class, for work on assessments. March break is March 7th (Week 9). Required attachment name format: Last name_First name_name of the work term_2024.doc. The course is mandatory for co-operative education students. Course schedule lists Week 1 as January 11th; end date and class meeting days/times are not stated."
+}

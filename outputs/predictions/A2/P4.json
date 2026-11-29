@@ -1,0 +1,52 @@
+{
+  "syllabus_id": "P4",
+  "course": {
+    "code": null,
+    "title": null,
+    "credits": null,
+    "university": "Maastricht"
+  },
+  "term": {
+    "name": null,
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [],
+  "deliverables": [
+    {
+      "name": "Attendance and participation (professionalism)",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Case studies (equally weighted average of Case 1 and Case 2)",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

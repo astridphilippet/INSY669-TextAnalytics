@@ -1,0 +1,80 @@
+{
+  "syllabus_id": "D7",
+  "course": {
+    "code": "MGSC673",
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Fall 2026",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "sameer.borwankar@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Assignments",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "email. Late submission will cause",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Individual Project",
+      "type": "project",
+      "date_start": "2026-11-06",
+      "date_end": "2026-11-06",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "date_start": "2026-12-02",
+      "date_end": "2026-12-02",
+      "time": null,
+      "weight": 45,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Deliverables: 4th Dec",
+      "type": "other",
+      "date_start": "2026-12-04",
+      "date_end": "2026-12-04",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

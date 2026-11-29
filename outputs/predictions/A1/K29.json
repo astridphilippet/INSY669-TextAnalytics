@@ -1,0 +1,100 @@
+{
+  "syllabus_id": "K29",
+  "course": {
+    "code": null,
+    "title": null,
+    "credits": null,
+    "university": "Queens"
+  },
+  "term": {
+    "name": "Fall 2026",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "debra.haak@queensu.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Participation and Engagement: Worth",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Introduction and Reflection Video",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 2,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Assignments",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 8,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Midterm examination: Worth 15 or",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final examination: Worth 60 or",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 75,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Optional Assignment: Worth",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 2,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Reflection Letter",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 2,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

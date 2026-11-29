@@ -1,0 +1,29 @@
+{
+  "syllabus_id": "K21",
+  "course": {
+    "code": null,
+    "title": null,
+    "credits": null,
+    "university": "UofT"
+  },
+  "term": {
+    "name": "Fall/Winter 2023",
+    "year": 2023,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "eco204y1y.a@course.utoronto.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [],
+  "notes": null
+}

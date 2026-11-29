@@ -1,0 +1,98 @@
+{
+  "syllabus_id": "K24",
+  "course": {
+    "code": "COMM 298",
+    "title": "Introduction to Finance",
+    "credits": 3,
+    "university": "UBC"
+  },
+  "term": {
+    "name": "2023W1",
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": "2024-01-08",
+    "end_date": "2024-04-12",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": "See Canvas Homepage"
+    },
+    {
+      "type": null,
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": "See Canvas Homepage"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Dr. Ruth Freedman",
+      "email": "ruth.freedman@sauder.ubc.ca",
+      "office": "HA 879",
+      "office_hours": "T 11am-1:30pm; W 12:30pm-2pm"
+    },
+    {
+      "role": "instructor",
+      "name": "Darren Degraaf",
+      "email": "darren.degraaf@sauder.ubc.ca",
+      "office": "DL 424",
+      "office_hours": "F 10am-1pm"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": "2024-03-02",
+      "date_end": "2024-03-02",
+      "time": "19:00",
+      "weight": 40,
+      "flag": null,
+      "note": "Closed book, online Canvas exam written in person in assigned UBC campus exam rooms; common across all sections of COMM 298. Students must bring own laptop and charger, calculator and student ID. Must be taken to pass the course (minimum weighted exam average of 38%). Students granted an academic concession take an alternative exam scheduled by the instructor."
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": "Closed book, online Canvas exam written in person on campus; focuses on material not examined on the midterm. Date and location to be scheduled by the Registrar (not stated in syllabus). Must be taken to pass the course. Students granted an academic concession take an alternative exam scheduled by the instructor."
+    },
+    {
+      "name": "Assignment 1",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Experiential case completed in groups; two components (Excel-based part or report, and class presentation) with equal weight. Excel part and presentation each marked out of 5 (10 marks total). Mandatory peer evaluation required to receive marks; grades may be recalibrated for individuals. Part of the Assignments group worth 20% total (weight not stated per assignment). Schedule lists 'Group Project I - Presentations' on Mon – Feb 12 (Mon/Wed schedule) or Tue – Feb 13 (Tue/Thu schedule); the syllabus does not explicitly link this to Assignment 1, so no date is assigned here."
+    },
+    {
+      "name": "Assignment 2",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Experiential case completed in groups; two components (Excel-based part or report, and class presentation) with equal weight. Mandatory peer evaluation required to receive marks; grades may be recalibrated for individuals. Part of the Assignments group worth 20% total (weight not stated per assignment). Schedule lists 'Group Project II - Presentations' on Mon – Apr 10 (Mon/Wed schedule) or Thu – Apr 11 (Tue/Thu schedule); the syllabus does not explicitly link this to Assignment 2, so no date is assigned here."
+    }
+  ],
+  "notes": "Sections 201-207 share the course; instructor Dr. Ruth Freedman teaches sections 201, 202, 206 and 207; Darren Degraaf teaches sections 203, 204 and 205. Class times and locations are on the Canvas Homepage. Two class schedules are given: one meets Mon/Wed and one Tue/Thu; the syllabus does not state which applies to which section. Co-requisites: COMM 293 and one of COMM 190, COMM 290 and one of COMM 295, ECON 301. Course is in-person; no recordings are distributed. Assessment: Midterm exam 40%, Final exam 40%, Assignments 20% (total 100%). To pass: overall weighted average of at least 50% and exam weighted average of at least 38% (0.5*Midterm + 0.5*Final). Assignments and cases are subject to reduction on peer review. Late or missing assignments receive no marks; groups may request reevaluation in writing. Winter Session Term 2 midterm break: February 19 to 23 inclusive, classes cancelled. Easter Monday holiday (class cancelled): Apr 1 in the Mon/Wed schedule or Apr 2 in the Tue/Thu schedule. Concessions must be submitted within 48 hours of the missed deadline via the webform. Exam accommodations through the CfA must be booked 7 days in advance for midterms and 7 days before the formal exam period for finals. The course follows UN Sustainable Development Goals 9, 12 and 13. Required reading: Berk, DeMarzo, Stangeland, Marosi and Harford (edition not fully stated in the extracted text)."
+}

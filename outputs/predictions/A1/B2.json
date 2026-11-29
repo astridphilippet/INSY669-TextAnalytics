@@ -1,0 +1,29 @@
+{
+  "syllabus_id": "B2",
+  "course": {
+    "code": null,
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Fall 2019",
+    "year": 2019,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "hope.weiler@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [],
+  "notes": null
+}

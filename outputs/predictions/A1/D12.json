@@ -1,0 +1,80 @@
+{
+  "syllabus_id": "D12",
+  "course": {
+    "code": "BUSA693",
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": null,
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "jonathan.guzzo@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "A",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 85,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "A",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 80,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "B+",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 75,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "B",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 70,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "B",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 65,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

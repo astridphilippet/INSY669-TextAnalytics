@@ -1,0 +1,50 @@
+{
+  "syllabus_id": "A5",
+  "course": {
+    "code": "BCS313",
+    "title": null,
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": null,
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "Hafid.agourram@ubishops.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Quality of the content",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 80,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Quality of the report",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

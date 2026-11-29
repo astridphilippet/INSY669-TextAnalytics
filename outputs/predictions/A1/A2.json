@@ -1,0 +1,70 @@
+{
+  "syllabus_id": "A2",
+  "course": {
+    "code": "BCS212",
+    "title": null,
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": "WINTER 2024",
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "Leila.Yousefi@ubishops.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Mid-Term Examination",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Online Quizzes",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Team Presentation",
+      "type": "presentation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Examination",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

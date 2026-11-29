@@ -1,0 +1,88 @@
+{
+  "syllabus_id": "P12",
+  "course": {
+    "code": "EBC1025/1026/1028",
+    "title": "Finance",
+    "credits": null,
+    "university": "Maastricht"
+  },
+  "term": {
+    "name": "Course Period: 5",
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": "2025-04-14",
+    "end_date": "2025-06-02",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "tutorial",
+      "days": [
+        "Wed",
+        "Fri"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    },
+    {
+      "type": "lecture",
+      "days": [],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "coordinator",
+      "name": "Rob Bauer",
+      "email": null,
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Written multiple-choice exam, digital (TestVision), 2 hours, 40 questions. Must obtain a grade of 5.5 or higher (passing norm 27/40, with guess correction). Required for the final grade. Resit offered in the resit period 7-11 July 2025."
+    },
+    {
+      "name": "Attendance",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "PASS/FAIL requirement. Sufficient attendance means at least 75% of the 12 group meetings (missing at most 3, including the game session). Failing leads to the course assignment."
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "PASS/FAIL requirement evaluated during tutorial meetings. Failing leads to the course assignment."
+    },
+    {
+      "name": "course assignment",
+      "type": "assignment",
+      "date_start": "2025-07-11",
+      "date_end": "2025-07-11",
+      "time": "23:59",
+      "weight": null,
+      "flag": null,
+      "note": "Resit of the attendance requirement; required for students who fail attendance or participation. Must be graded as pass before any other part of the grading is valid. Details published in week 5. Not a separate requirement for students who pass attendance and participation."
+    }
+  ],
+  "notes": "Grading requirements: (1) grade of 5.5 or higher on the written multiple-choice exam, (2) PASS on attendance, (3) PASS on participation. No percentage weights are stated. The company assignment is not graded, and the game 'The Bottom Line' is not exam relevant. Course coordinator contact email for course questions: financeyear1-sbe@maastrichtuniversity.nl (not a personal email). Exam dates are not stated in the syllabus. Exam materials: Chs. 1-7, 9-12 and 20 (up to 20.4) of the required book, in-person lectures, and all theory and practice tasks."
+}

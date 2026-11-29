@@ -1,0 +1,91 @@
+{
+  "syllabus_id": "K38",
+  "course": {
+    "code": "PSYCHOLOGY 332",
+    "title": "Introduction to Personality",
+    "credits": 3,
+    "university": "McGill"
+  },
+  "term": {
+    "name": null,
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Mon"
+      ],
+      "start_time": "14:35",
+      "end_time": "17:25",
+      "location": "McIntyre 522"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Richard Koestner",
+      "email": null,
+      "office": "2001 McGill College Avenue RM 1456",
+      "office_hours": "TBA"
+    },
+    {
+      "role": "TA",
+      "name": "James Avery",
+      "email": null,
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Xiaoyan Fang",
+      "email": null,
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Josephine Levy",
+      "email": null,
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": "2025-10-20",
+      "date_end": "2025-10-20",
+      "time": "14:35",
+      "weight": 50,
+      "flag": null,
+      "note": "Multiple-choice questions. Covers the McAdams book up to the end of chapter 5. Students with a verifiable conflict or medical excuse can take a make-up midterm on Oct 27th in McIntyre 522 from 4:35 PM to 5:55 PM."
+    },
+    {
+      "name": "final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": "Multiple-choice questions. Covers the final 6 lectures and the second half of the McAdams book. Not cumulative."
+    },
+    {
+      "name": "Psychology Department Subject Pool",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 2,
+      "flag": null,
+      "note": "Up to two points added to the final course grade for participating in experiments through the Psychology Department Subject Pool."
+    }
+  ],
+  "notes": "Required text: McAdams (2015), The art and science of personality development; the prologue and all chapters are covered. The first 2 chapters are posted on MyCourses for students who have difficulty getting the book. Prerequisite: PSYC 100 (or other Psychology courses), but this can be waived. Live lectures are 2 hours on Mondays; the syllabus gives conflicting times (2:35-5:25 scheduled, 2:35 to about 4:30 planned, and 2:25 to 4:30 in the Method section). A 50-minute recorded lecture on a McAdams chapter is posted to MyCourses on Wednesdays. Live lectures focus on personality structure and the Big 5 as a unit and are not directly based on the McAdams book. Lecture slides are posted on MyCourses before each class, and lectures are available on MyCourses unless technical problems occur. Office hours are TBA. Questions can also be sent to the TAs by email, but the syllabus advises posting questions on the discussion board unless they are personal. The course content and evaluation scheme are subject to change in extraordinary circumstances beyond the University's control. Policy statements cover the right to submit written work in English or French, the University Student Assessment Policy, academic integrity, copyright of instructor materials, and inclusive learning (Office of Student Access and Achievement)."
+}

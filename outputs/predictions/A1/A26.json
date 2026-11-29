@@ -1,0 +1,29 @@
+{
+  "syllabus_id": "A26",
+  "course": {
+    "code": "ECO102",
+    "title": null,
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": "Fall 2022",
+    "year": 2022,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "teyland@ubishops.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [],
+  "notes": null
+}

@@ -1,0 +1,70 @@
+{
+  "syllabus_id": "D11",
+  "course": {
+    "code": "RETL402",
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Winter 2022",
+    "year": 2022,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "mariejosee.lamothe@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Individual assignments",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 45,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Group presentation (20 min + Q&A)",
+      "type": "presentation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "o Peer assessment**",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "o Professor assessment",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

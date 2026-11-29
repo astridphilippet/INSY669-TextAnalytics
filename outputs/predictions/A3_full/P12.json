@@ -1,0 +1,78 @@
+{
+  "syllabus_id": "P12",
+  "course": {
+    "code": "EBC1025/1026/1028",
+    "title": "Finance",
+    "credits": null,
+    "university": "Maastricht"
+  },
+  "term": {
+    "name": "Course Period: 5",
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": "2025-04-14",
+    "end_date": "2025-06-02",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    },
+    {
+      "type": "tutorial",
+      "days": [
+        "Wed",
+        "Fri"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "coordinator",
+      "name": "Rob Bauer",
+      "email": null,
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Pass requirement: score of 27/40 needed for a 5.5. Digital multiple-choice exam (40 questions, 2 hours), on campus, closed book, non-programmable calculator allowed. Resit offered in the resit period, 7-11 July 2025. Exam weight not stated."
+    },
+    {
+      "name": "Attendance",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "PASS/FAIL requirement, not weighted. Attendance at 75% of group meetings (9 of 12) exempts the student from the course assignment. Missing more than three meetings requires the course assignment."
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "PASS/FAIL requirement, not weighted. Evaluated by tutors during tutorial meetings, including active contribution to the company assignment."
+    }
+  ],
+  "notes": "Tutorial and lecture times and locations are not stated. Lecture dates are given in the schedule (e.g., 14-April, 28-April, 19-May, 02-June) but the lecture weekday is not stated. Course period dates are taken from the first lecture (14-April) to the closing lecture (02-June) in the schedule. Only the course coordinator is named; tutors are not named. The course email address (financeyear1-sbe@maastrichtuniversity.nl) is a shared course address, not an individual's email, so the coordinator's email is left null. The company assignment (subgroup presentation) is not graded. The Bottom Line game is not exam relevant. Exam passing norm: 27/40 correct for a 5.5. Course assignment is the resit for the attendance requirement and is due 11 July 2025, 23:59; it must be passed if attendance or participation is failed. Grades for the exam are mapped from 1-40 points to a 1-10 scale, rounded down to 5. Required exam materials: book chapters 1-7, 9-12, and 20 (up to 20.4), in-person lectures, and all theory and practice tasks. Academic year is 2024-2025."
+}

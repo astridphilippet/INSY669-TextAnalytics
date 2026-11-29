@@ -1,0 +1,60 @@
+{
+  "syllabus_id": "K16",
+  "course": {
+    "code": "GE150",
+    "title": null,
+    "credits": null,
+    "university": "UofT"
+  },
+  "term": {
+    "name": null,
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "robert.barber@utoronto.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Term Test - Monday, July 14, 2025 – 2:10PM to 4PM",
+      "type": "exam",
+      "date_start": "2025-07-14",
+      "date_end": "2025-07-14",
+      "time": "14:10",
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Assignment - Due: On-Line – Monday, July 28, 2025",
+      "type": "assignment",
+      "date_start": "2025-07-28",
+      "date_end": "2025-07-28",
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Exam – August 15 to 21, 2025",
+      "type": "exam",
+      "date_start": "2025-08-15",
+      "date_end": "2025-08-15",
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

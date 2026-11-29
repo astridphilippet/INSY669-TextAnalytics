@@ -1,0 +1,71 @@
+{
+  "syllabus_id": "A7",
+  "course": {
+    "code": "BCS 450",
+    "title": "Business Technology and Analytics Capstone Project",
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": null,
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "start_time": "13:00",
+      "end_time": "14:30",
+      "location": "NIC 3115"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Dr. Hafid Agourram",
+      "email": "hafid.agourram@ubishops.ca",
+      "office": "Hamilton 2118",
+      "office_hours": "Wednesday 10:00-12:00"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Project proposal report and presentation",
+      "type": "project",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Proposal report including literature review (at least 5 pages) is submitted in weeks 6-7; formal proposal presented to the supervisor and then the host organization."
+    },
+    {
+      "name": "Project progress report and presentation",
+      "type": "project",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Work on progress report in weeks 8-10; oral presentation to the class of about 20 minutes; written report must include the temporary prototype, actions, and design of the solution."
+    },
+    {
+      "name": "Final project report and presentation",
+      "type": "project",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 60,
+      "flag": null,
+      "note": "Oral presentation of final report in weeks 11-14 (about 50 minutes per team); written final report must be at least twenty pages long and submitted at end of week 14."
+    }
+  ],
+  "notes": "Industry-based capstone project for final-semester BTA students. Students work in groups of three to resolve IT-based problems for an industry client, with student teams responsible for initiating actions from week 3 onward. No textbook is required; cases and readings will be distributed. Class participation is expected and students must attend on time; no participation grade is listed in the grading section. Generative AI tools may not be used for class activities or assessments without first checking with the instructor. If the University closes, the course will be delivered online at scheduled times, and any midterm and final exams will be invigilated using Proctorio (no exams are listed in the grading section). Students may submit written work in English or French, notifying the instructor by the Add/Drop deadline. The syllabus gives no term name, year, or dates."
+}

@@ -1,0 +1,102 @@
+{
+  "syllabus_id": "P4",
+  "course": {
+    "code": "EBC4181",
+    "title": "Entrepreneurial Finance",
+    "credits": null,
+    "university": "Maastricht"
+  },
+  "term": {
+    "name": "Course Period: 2",
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": "2025-10-28",
+    "end_date": "2025-12-12",
+    "date_format": "dmy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Tue",
+        "Fri"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Deborah Kaut",
+      "email": "deborah.kaut@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "instructor",
+      "name": "Dominique Lopez",
+      "email": "dominique.lopez@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "instructor",
+      "name": "Kermeen Mehta",
+      "email": "kermeen.mehta@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "coordinator",
+      "name": "Pomme Theunissen",
+      "email": "p.theunissen@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Attendance, participation (professionalism)",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Graded across four aspects: preparation, participation, facilitation/presentation preparation, and professionalism. Must reach at least 5.5 to pass; no dates given."
+    },
+    {
+      "name": "Case 1",
+      "type": "assignment",
+      "date_start": "2025-11-17",
+      "date_end": "2025-11-17",
+      "time": "23:59",
+      "weight": null,
+      "flag": null,
+      "note": "Scientific poster, uploaded via Canvas by each subgroup. Part of the 'Case Studies, weighted average (30%)' category, equally weighted with Case 2; group grade. Subgroups present results in the Tuesday 18-11 session (about 20 minutes). Late submission gets a grade of zero."
+    },
+    {
+      "name": "Case 2",
+      "type": "assignment",
+      "date_start": "2025-12-09",
+      "date_end": "2025-12-09",
+      "time": "23:59",
+      "weight": null,
+      "flag": null,
+      "note": "XFC case complete slide deck, uploaded via Canvas. Part of the 'Case Studies, weighted average (30%)' category, equally weighted with Case 1; group grade. Subgroups present solutions on Tuesday 09-12 (about 10 minutes). Late submission gets a grade of zero. No resit offered for cases."
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "date_start": "2025-12-19",
+      "date_end": "2025-12-19",
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": "Closed book, two hours, taken through TestVision, with several open-ended questions. Must reach at least 5.5 to pass. Exact time and location are in the student's schedule."
+    }
+  ],
+  "notes": "Course grade: Attendance and participation (professionalism) 20%; Case Studies, weighted average 30%; Final Exam 50%. A grade of at least 5.5 is required in each of the three categories. Attendance: mandatory; at most two tutorials may be missed. Missing a third requires a course assignment; missing more than three means repeating the course next year. A participation resit deadline is 10 April 2026, 23:59. Exam resit is offered in the period 7-10 April 2026 (format to be announced). Case studies cannot be resat. Case 2 materials must be purchased through the Harvard Business Review store (link given in the syllabus). All articles, both cases, and (guest) lectures are exam relevant. Plagiarism and AI-generated work are treated as fraud. Guest lectures: Stan ter Huurne (Collin Crowdfund) in Week 3 and Amber Vodegel (28X) in Week 6. Tutorial 5 covers Case 1 (How I built this), Tutorial 9 and 10 cover Case 2 (XFC). Week 7 includes a review session and Q&A on Friday 12-12. Schedule rows show Tuesday and Friday sessions each week, with no times or locations stated."
+}

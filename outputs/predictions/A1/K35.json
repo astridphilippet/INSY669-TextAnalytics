@@ -1,0 +1,120 @@
+{
+  "syllabus_id": "K35",
+  "course": {
+    "code": "PSYC215",
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": null,
+    "year": 2023,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "TA.ditakubin@gmail.com",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Optional On-line quiz : Sept 26",
+      "type": "exam",
+      "date_start": "2023-09-26",
+      "date_end": "2023-09-26",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Test 1: Thursday Oct 12 7pm",
+      "type": "exam",
+      "date_start": "2023-10-12",
+      "date_end": "2023-10-12",
+      "time": "19:00",
+      "weight": 25,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Test 2: Monday Nov 20 7pm",
+      "type": "exam",
+      "date_start": "2023-11-20",
+      "date_end": "2023-11-20",
+      "time": "19:00",
+      "weight": 25,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Exam: date to be announced",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "The",
+      "type": "other",
+      "date_start": "2023-09-20",
+      "date_end": "2023-09-20",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "If you miss one test then the other test will be worth",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 35,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "you missed both tests and you would then write a",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 100,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "will receive a 0 grade for one test and the final will count for",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 65,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Extra Credit Essay Worth",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 2,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

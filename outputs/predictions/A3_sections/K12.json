@@ -1,0 +1,100 @@
+{
+  "syllabus_id": "K12",
+  "course": {
+    "code": "NMC265H1F",
+    "title": "Archaeology In War Zones: Syria, Iraq, Afghanistan",
+    "credits": null,
+    "university": "UofT"
+  },
+  "term": {
+    "name": null,
+    "year": 2024,
+    "year_inferred": true,
+    "start_date": "2024-01-09",
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Tue"
+      ],
+      "start_time": "15:00",
+      "end_time": "17:00",
+      "location": "Room BF 215"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Lynn Welton",
+      "email": "lynn.welton@utoronto.ca",
+      "office": "Room 420, Bancroft Hall (4 Bancroft Avenue)",
+      "office_hours": "Tuesday 12-2 pm, or by appointment"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Responses to Readings",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 40,
+      "flag": "recurring",
+      "note": "Weekly short responses (three discussion points plus own thoughts). 5% each; top 8 of 11 weeks count. Late submissions not accepted."
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Half (5%) for attendance; half (5%) for active participation in class discussions."
+    },
+    {
+      "name": "Quiz",
+      "type": "exam",
+      "date_start": "2024-01-23",
+      "date_end": "2024-01-23",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": "Covers basic timelines and geography of the conflicts in Syria, Iraq and Afghanistan."
+    },
+    {
+      "name": "Bibliography",
+      "type": "assignment",
+      "date_start": "2024-03-05",
+      "date_end": "2024-03-05",
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Annotated preliminary bibliography for the final paper (Written Assignment)."
+    },
+    {
+      "name": "Written Assignment",
+      "type": "assignment",
+      "date_start": "2024-03-26",
+      "date_end": "2024-03-26",
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": "Paper on a threatened or damaged site in Syria, Iraq or Afghanistan (other Middle Eastern sites with prior approval). Covers site significance, previous archaeological work, and conservation or restoration work if applicable."
+    },
+    {
+      "name": "Online Final Test",
+      "type": "exam",
+      "date_start": "2024-04-01",
+      "date_end": "2024-04-07",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Open book, long answer written questions, completed online at any time during the final week; submission dates open April 1-5."
+    }
+  ],
+  "notes": "Late policy: contact instructor before the deadline to arrange; otherwise a 5% per day penalty applies. The syllabus contains unresolved drafting items (e.g., 'DON'T KNOW YET', 'Not Sure Yet', 'MISSING PAGE' notes in the additional readings), and the weekly dates differ between the main and additional reading lists (e.g., Week 5 Feb. 6 vs. Feb. 8; Week 9 Mar. 5 vs. Mar. 8). The year is not written; 2024 was inferred from the weekdays (Tuesdays). Course credits and university name are not stated. Term name is not stated (the course code ends in F)."
+}

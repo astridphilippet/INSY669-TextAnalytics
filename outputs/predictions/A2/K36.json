@@ -1,0 +1,60 @@
+{
+  "syllabus_id": "K36",
+  "course": {
+    "code": "LEA327",
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Fall 2025",
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "Julian.karaguesian@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Briefing Note, Part 1 (4-5 pages)",
+      "type": "other",
+      "date_start": "2025-11-07",
+      "date_end": "2025-11-07",
+      "time": null,
+      "weight": 35,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Elevator briefing (rapid verbal summary of the briefing note)",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 55,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

@@ -1,0 +1,80 @@
+{
+  "syllabus_id": "A10",
+  "course": {
+    "code": "BHR221",
+    "title": null,
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": null,
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "mteed@ubishops.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Quiz Mark 1 (PRE-MIDPOINT)",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Quiz Mark 1 (PRE-MIDPOINT) 10%: Best 3 Quizzes (1 through 6) from Sept 12 to Oct 23"
+    },
+    {
+      "name": "Quiz Mark 2 (POST-MIDPOINT)",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Quiz Mark 2 (POST-MIDPOINT) 10%: Best 3 Quizzes (7 through 13) from Oct 31 to Dec 4"
+    },
+    {
+      "name": "Live Case Study 1",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Thur | Nov 2 | Live Case Study 1 (10%) In-Class Only"
+    },
+    {
+      "name": "Live Case Study 2",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Thur | Nov 2 | Live Case Study 1 (10%) In-Class Only"
+    },
+    {
+      "name": "Weekly Quizzes",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

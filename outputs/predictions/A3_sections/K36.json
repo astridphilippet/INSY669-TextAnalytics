@@ -1,0 +1,78 @@
+{
+  "syllabus_id": "K36",
+  "course": {
+    "code": "Econ-316",
+    "title": "The Underground Economy",
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Fall 2025",
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "start_time": "13:05",
+      "end_time": "14:25",
+      "location": "Burnside 1B45"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Julian Karaguesian",
+      "email": "Julian.karaguesian@mcgill.ca",
+      "office": "LEA 327",
+      "office_hours": "Tuesdays and Thursdays 10:30-11:15am, 14:30-15:00"
+    },
+    {
+      "role": "TA",
+      "name": "Amirhossein Rafati Sahneh Saraei",
+      "email": "amirhossein.rafatisahnehsaraei@mail.mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "4-5-page briefing note, Part 1",
+      "type": "assignment",
+      "date_start": "2025-11-07",
+      "date_end": "2025-11-07",
+      "time": null,
+      "weight": 35,
+      "flag": null,
+      "note": "Briefing note in two parts; Part 1 is 35 per cent of final grade. Details/rubric to be posted."
+    },
+    {
+      "name": "Elevator briefing",
+      "type": "presentation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Part 2 of the briefing note: a rapid verbal summary of the briefing note."
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 55,
+      "flag": null,
+      "note": "Date, time and location TBC by Exams Office."
+    }
+  ],
+  "notes": "Course is taught in person; up to 15% of lectures (up to 4 90-minute lectures) could be delivered online via Zoom. The course has 26 classes, with 2-3 guest-speaker lectures. Lectures are organized in three parts: Part I (Lectures 1-9), Part II (Lectures 10-20), Part III (final 2-4 lectures). Required and suggested readings are TBC and will be presented in Lecture 1. Term paper instructions will be posted on myCourses in the first half of September 2025. Prerequisites: ECON-208 and ECON-209; contact the instructor for possible exceptions. Generative AI tools may be used for learning and practice but not for completing assignments, and their use for assignments is prohibited. Students may submit written work in English or French. Attendance is strongly recommended. The instructor will not respond by email to questions about course content or evaluation on myCourses or noted in class; such questions must be raised in class or during office hours."
+}

@@ -1,0 +1,80 @@
+{
+  "syllabus_id": "A21",
+  "course": {
+    "code": "BMK 340",
+    "title": "Product Strategy and Innovation",
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": "Winter 2026",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": "2026-01-13",
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Tue"
+      ],
+      "start_time": "17:30",
+      "end_time": "20:30",
+      "location": "NIC 110"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Jennifer Harvey, MSc, MBET, BES",
+      "email": "jharvey@ubishops.ca",
+      "office": null,
+      "office_hours": "By appointment only, on Wednesdays, in Norton 209 (email to request a meeting). Outside office hours, available on weekends by Teams."
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Assignment 1",
+      "type": "assignment",
+      "date_start": "2026-02-10",
+      "date_end": "2026-02-10",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": "Individual assignment with two options: Option A: Product Analysis (research the prototyping journey of an innovator developing a new product/service; final deliverable is a written report) and Option B: Prototyping Analysis (analysis of a randomly assigned existing or discontinued product with SWOT, PESTLE and FLOP analysis; the syllabus also describes a video presentation as the final deliverable). The Option B column text is partly garbled in the source."
+    },
+    {
+      "name": "Assignment 2",
+      "type": "presentation",
+      "date_start": "2026-03-24",
+      "date_end": "2026-03-24",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": "Team assignment (teams of 3 or 4) for all students. Students must select a poorly reviewed product and get instructor permission first. Deliverable is a 15 to 20 minute in-class presentation with a MOSCOW Analysis; slides or similar tools are required, no written report, and no reading from notes. The evaluation model gives the due window as Mar. 24 – 31."
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": "In-person final exam during the exam period. More details to be given later."
+    },
+    {
+      "name": "Attendance",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "One point per class attended, up to a maximum of 10 points; 13 classes in the semester. Academic integrity rules apply to attendance taking."
+    }
+  ],
+  "notes": "Prerequisite: BMK 214. Last day to withdraw with permission: Friday, March 13. No mandatory textbook; mandatory readings are uploaded to Moodle weekly. Optional recommended textbook: 'Innovation Management and New Product Development', 7th Edition, by Paul Trott (available at the campus bookstore). Late penalty: 10% per day for late assignments, waived only with a doctor's note. Winter Reading Week is March 2-6 (no class, Week 9). Use of AI tools is accepted for idea generation as a collaboration tool, provided it is cited in assignments. Plagiarism is not tolerated. The schedule is labelled tentative. The schedule lists Jan. 30 as a class date, which is a Friday, while all other class dates fall on Tuesdays."
+}

@@ -1,0 +1,135 @@
+{
+  "syllabus_id": "P29",
+  "course": {
+    "code": "EUS1011",
+    "title": "Ruling Europe: The Making and Unmaking of Political Orders since the French Revolution",
+    "credits": null,
+    "university": "Maastricht"
+  },
+  "term": {
+    "name": "Period 2",
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [],
+      "start_time": null,
+      "end_time": null,
+      "location": "on campus in Maastricht"
+    },
+    {
+      "type": "tutorial",
+      "days": [],
+      "start_time": null,
+      "end_time": null,
+      "location": "on campus in Maastricht"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Dr Camilo Erlichman",
+      "email": "c.erlichman@maastrichtuniversity.nl",
+      "office": "History Department, GG 80-82, 0002A",
+      "office_hours": "Appointments via e-mail only"
+    },
+    {
+      "role": "instructor",
+      "name": "Dr Karin van Leeuwen",
+      "email": null,
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "instructor",
+      "name": "Dr Pablo del Hierro",
+      "email": null,
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "instructor",
+      "name": "Jens Emmers",
+      "email": "jens.emmers@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "instructor",
+      "name": "Simone Gavazzi",
+      "email": "s.gavazzi@maastrichtuniversity.nl",
+      "office": "Philosophy Department, GG 76 1.13",
+      "office_hours": "Appointments via e-mail or during Open Office Hours every Friday from 9 to 11"
+    },
+    {
+      "role": "instructor",
+      "name": "Johan Hjelte",
+      "email": "j.hjelte@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "instructor",
+      "name": "Giannis Mavrogenis",
+      "email": "i.mavrogenis@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "instructor",
+      "name": "Levin Stein",
+      "email": "c.stein@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "instructor",
+      "name": "Dr Manuel Stoffers",
+      "email": "m.stoffers@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "instructor",
+      "name": "Félix Streicher",
+      "email": "f.streicher@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "instructor",
+      "name": "Max Tromp",
+      "email": "max.tromp@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Examination",
+      "type": "exam",
+      "date_start": "2022-12-22",
+      "date_end": "2022-12-22",
+      "time": "09:00",
+      "weight": null,
+      "flag": null,
+      "note": "Held at the MECC. Two parts: a primary source analysis (25% of exam grade) and an essay of 1000 to 1400 words (75% of exam grade). Course weight of the exam not stated."
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Tutor may award +0.5 or subtract 0.5 from the final course grade based on tutorial performance. Not a weighted percentage."
+    }
+  ],
+  "notes": "Course consists of 12 tutorials and 12 assignments over seven weeks. Week 1 is a preparation week with no tutorial meetings; Assignment 1 is discussed in the first tutorial in Week 2. Attendance at all lectures and tutorials is expected, and tutors keep attendance lists. Lectures and tutorials are generally held on campus in Maastricht; online teaching only in specific cases (e.g., some lectures for didactic reasons, or when a tutor or lecturer is in quarantine). There is no special Covid-related hardship procedure. Resit exam follows the same two-part model and takes place in Period 4 (date to be announced later). Students may request feedback on the exam from the grading tutor. Exam content covers all tutorials, lectures and compulsory readings. Specific class dates and times are not stated in this syllabus."
+}

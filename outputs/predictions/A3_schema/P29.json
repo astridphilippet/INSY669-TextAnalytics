@@ -1,0 +1,130 @@
+{
+  "syllabus_id": "P29",
+  "course": {
+    "code": "EUS1011",
+    "title": "Ruling Europe: The Making and Unmaking of Political Orders since the French Revolution",
+    "credits": null,
+    "university": "Maastricht"
+  },
+  "term": {
+    "name": "Period 2",
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Tue"
+      ],
+      "start_time": "08:30",
+      "end_time": "10:30",
+      "location": "Franz Palm Lecture Hall, School of Business and Economics (SBE), TS53 A-1.01"
+    }
+  ],
+  "people": [
+    {
+      "role": "coordinator",
+      "name": "Dr Camilo Erlichman",
+      "email": "c.erlichman@maastrichtuniversity.nl",
+      "office": "GG 80-82, 0002A",
+      "office_hours": "Appointments via e-mail only"
+    },
+    {
+      "role": "coordinator",
+      "name": "Simone Gavazzi",
+      "email": "s.gavazzi@maastrichtuniversity.nl",
+      "office": "GG 76 1.13",
+      "office_hours": "Appointments via e-mail or during Open Office Hours every Friday from 9 to 11: GG 76 1.13"
+    },
+    {
+      "role": "instructor",
+      "name": "Dr Karin van Leeuwen",
+      "email": null,
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "instructor",
+      "name": "Dr Pablo del Hierro",
+      "email": null,
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Jens Emmers",
+      "email": "jens.emmers@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Johan Hjelte",
+      "email": "j.hjelte@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Giannis Mavrogenis",
+      "email": "i.mavrogenis@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Levin Stein",
+      "email": "c.stein@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Dr Manuel Stoffers",
+      "email": "m.stoffers@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Félix Streicher",
+      "email": "f.streicher@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Max Tromp",
+      "email": "max.tromp@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Examination",
+      "type": "exam",
+      "date_start": "2022-12-22",
+      "date_end": "2022-12-22",
+      "time": "09:00",
+      "weight": null,
+      "flag": null,
+      "note": "Held at the MECC, 9.00-12.00. Part 1 (primary source analysis, 500-600 words) is 25% of the exam grade; Part 2 (essay, 1000-1400 words) is 75% of the exam grade. No weight toward the final course grade is stated. Year is not written in the date; 2022 is taken from the academic year 2022/2023."
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Tutor may award +0.5 to the final course grade for outstanding performance, or -0.5 for poor performance. Not a weighted percentage."
+    }
+  ],
+  "notes": "Lectures are on campus in Maastricht except lecture 1 (Week 1, online, pre-recorded). Week 1 is a preparation week with no tutorial meetings. The course has 12 tutorials and 12 assignments over seven weeks. Attendance at all tutorials and lectures is expected, and lecture and tutorial content is examined. Covid-19 notice: lectures and tutorials are on campus; some sessions may move online for didactic reasons or if a tutor or lecturer is in quarantine. Dr Camilo Erlichman is on partial parental leave during Period 2; questions should go to Simone Gavazzi. Resit exam takes place in Period 4, with the date to be announced later. Recording lectures or tutorials is forbidden. Course coordinator and tutor roles are listed in the Coordination and Tutors sections; Simone Gavazzi is also listed as a tutor."
+}

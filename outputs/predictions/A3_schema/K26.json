@@ -1,0 +1,79 @@
+{
+  "syllabus_id": "K26",
+  "course": {
+    "code": null,
+    "title": "Public Law 143",
+    "credits": null,
+    "university": "Queens"
+  },
+  "term": {
+    "name": "Fall",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Tue"
+      ],
+      "start_time": "10:00",
+      "end_time": null,
+      "location": "Rich Lab 104"
+    },
+    {
+      "type": "lecture",
+      "days": [
+        "Thu"
+      ],
+      "start_time": "14:30",
+      "end_time": null,
+      "location": "Rich Lab 104"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Jacob Weinrib",
+      "email": "jacob.weinrib@queensu.ca",
+      "office": "544 Sutherland Hall",
+      "office_hours": "Friday afternoon or by appointment; time and location of weekly office hours to be announced in class"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Show What You Know I",
+      "type": "exam",
+      "date_start": "2026-10-29",
+      "date_end": "2026-10-29",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": "Closed-book, in-class assessment covering the first half of the semester. Fail-safe: counts toward the final grade only if it improves the student's overall standing; if the final exam performance is stronger, the final grade is based on the final exam alone."
+    },
+    {
+      "name": "Show What You Know II",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 75,
+      "flag": null,
+      "note": "Three-hour, closed-book exam with a maximum word/character count. Students explain the significance of a few quotations chosen from multiple passages."
+    },
+    {
+      "name": "The Participation Bump",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Participation is not formally graded. Regular, thoughtful, and informed participation can raise the final grade for students on the cusp of a higher grade."
+    }
+  ],
+  "notes": "No textbook; course materials are posted on OnQ. Readings are short at first and lengthen over the term. Lecture slides are not provided in advance; slides and handouts are posted after each class, with audio recordings of lectures posted when available. Hard copies of cases and materials are required in class. Laptops, phones, tablets, and other internet-connected devices are not to be used during class. Use of generative AI writing tools such as ChatGPT in submitted work is not permitted. Email is for schedule, website, or personal questions; substantive course questions should be raised in class, after class, or in office hours. No substantive email replies or office hours within 48 hours of the exam. Course schedule for 'Review, Integration, and Exam Preparation' is listed as TBA."
+}

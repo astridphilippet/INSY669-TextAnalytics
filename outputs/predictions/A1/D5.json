@@ -1,0 +1,72 @@
+{
+  "syllabus_id": "D5",
+  "course": {
+    "code": "INSY684",
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": null,
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [],
+  "deliverables": [
+    {
+      "name": "Individual Assignment 1",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Group Project Dec 4",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 60,
+      "flag": null,
+      "note": "Final Group Project Dec 4 60%"
+    },
+    {
+      "name": "Presentations",
+      "type": "presentation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Week 7 - Module VII: Presentations"
+    },
+    {
+      "name": "Quiz (ML in production interview questions) Nov 20",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Quiz (ML in production interview questions) Nov 20 10%"
+    },
+    {
+      "name": "Class Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

@@ -1,0 +1,80 @@
+{
+  "syllabus_id": "K25",
+  "course": {
+    "code": "COMM394",
+    "title": null,
+    "credits": null,
+    "university": "UBC"
+  },
+  "term": {
+    "name": null,
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "steven.minns@sauder.ubc.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Current affairs presentation",
+      "type": "presentation",
+      "date_start": "2024-09-16",
+      "date_end": "2024-09-16",
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Debate (team, 6 debates)",
+      "type": "other",
+      "date_start": "2024-11-18",
+      "date_end": "2024-12-02",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "| Debate (team, 6 debates) | 20% | Debates run from the week of November 18 to December 2 (Debates 1-6), with two per class. Each team's date is set by a lottery. |"
+    },
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": "2024-10-22",
+      "date_end": "2024-10-22",
+      "time": "20:20",
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Class participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

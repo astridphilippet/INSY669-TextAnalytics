@@ -1,0 +1,102 @@
+{
+  "syllabus_id": "P4",
+  "course": {
+    "code": "EBC4181",
+    "title": "Entrepreneurial Finance",
+    "credits": null,
+    "university": "Maastricht"
+  },
+  "term": {
+    "name": "Course Period: 2",
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": "2025-10-28",
+    "end_date": "2025-12-12",
+    "date_format": "dmy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Tue",
+        "Fri"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "coordinator",
+      "name": "Pomme Theunissen",
+      "email": "p.theunissen@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Deborah Kaut",
+      "email": "deborah.kaut@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Dominique Lopez",
+      "email": "dominique.lopez@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Kermeen Mehta",
+      "email": "kermeen.mehta@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Attendance, participation (professionalism)",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Judged on preparation, participation, subgroup facilitation and case presentation, and professionalism. Must be at least 5.5 to pass. No dates given."
+    },
+    {
+      "name": "Case 1 How I built this",
+      "type": "assignment",
+      "date_start": "2025-11-17",
+      "date_end": "2025-11-17",
+      "time": "23:59",
+      "weight": null,
+      "flag": null,
+      "note": "One of two equally weighted case assignments making up the Case Studies component (30% total). Group grade. Presentation on 18-11 (about 20 minutes). Scientific poster (PDF) must be uploaded before 23:59 on 17-11 via Canvas, with an A3 printed copy for the tutorial. Late submissions receive zero."
+    },
+    {
+      "name": "Case 2 XFC",
+      "type": "assignment",
+      "date_start": "2025-12-09",
+      "date_end": "2025-12-09",
+      "time": "23:59",
+      "weight": null,
+      "flag": null,
+      "note": "One of two equally weighted case assignments making up the Case Studies component (30% total). Group grade. Complete case slide deck due after the tutorial. Subgroups present for about 10 minutes on 09-12. Late submissions receive zero. No resit offered for cases."
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "date_start": "2025-12-19",
+      "date_end": "2025-12-19",
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": "Closed book exam with several open-ended questions, lasting two hours, taken through TestVision. Exact time and location in the student schedule. Resit period 7-10 April 2026."
+    }
+  ],
+  "notes": "Course grade: Attendance and participation 20%, Case Studies (weighted average of two equally weighted cases) 30%, Final Exam 50%. A grade of at least 5.5 is required in each of the three categories. Students may miss at most two tutorials; a third missed tutorial requires a course assignment, and more than three missed meetings require repeating the course. A participation resit deadline is 10 April 2026, 23:59. Case 1 presentations are on 18-11. Case 2 materials must be purchased via the Harvard Business Review Store. Contact tutors by email first. The course is taught in English."
+}

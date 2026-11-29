@@ -1,0 +1,120 @@
+{
+  "syllabus_id": "K18",
+  "course": {
+    "code": null,
+    "title": null,
+    "credits": null,
+    "university": "UofT"
+  },
+  "term": {
+    "name": "Fall/Winter 2022",
+    "year": 2022,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "david.chemhuru@mail.utoronto.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Document analysis 3–5 pp",
+      "type": "other",
+      "date_start": "2022-10-23",
+      "date_end": "2022-10-23",
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Library skills exercise 1–2 pp",
+      "type": "other",
+      "date_start": "2022-11-04",
+      "date_end": "2022-11-04",
+      "time": null,
+      "weight": 2,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Term test 1 hr",
+      "type": "exam",
+      "date_start": "2022-11-17",
+      "date_end": "2022-11-17",
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Quantitative skills exercise 1 p",
+      "type": "other",
+      "date_start": "2022-01-20",
+      "date_end": "2022-01-20",
+      "time": null,
+      "weight": 1,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Essay outline 1–2 pp",
+      "type": "assignment",
+      "date_start": "2022-02-17",
+      "date_end": "2022-02-17",
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Term essay 5–7 pp",
+      "type": "assignment",
+      "date_start": "2022-03-17",
+      "date_end": "2022-03-17",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final exam 2 hrs",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Six map quizzes Online",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 2,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Tutorial participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

@@ -1,0 +1,60 @@
+{
+  "syllabus_id": "K7",
+  "course": {
+    "code": "RSM332",
+    "title": null,
+    "credits": null,
+    "university": "UofT"
+  },
+  "term": {
+    "name": null,
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "Alexandre.corhay@rotman.utoronto.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "NPV Review Quiz",
+      "type": "exam",
+      "date_start": "2024-09-22",
+      "date_end": "2024-09-22",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Term project",
+      "type": "project",
+      "date_start": "2024-11-26",
+      "date_end": "2024-11-26",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final test",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 37,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

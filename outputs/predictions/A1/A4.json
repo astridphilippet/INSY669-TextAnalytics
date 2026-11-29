@@ -1,0 +1,70 @@
+{
+  "syllabus_id": "A4",
+  "course": {
+    "code": "BCS220",
+    "title": null,
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": null,
+    "year": 2023,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "Hafid.agourram@ubishops.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Assignments (4)",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Short Team Presentation",
+      "type": "presentation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Midterm 1",
+      "type": "exam",
+      "date_start": "2023-10-18",
+      "date_end": "2023-10-18",
+      "time": null,
+      "weight": 35,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Midterm 2",
+      "type": "exam",
+      "date_start": "2023-12-06",
+      "date_end": "2023-12-06",
+      "time": null,
+      "weight": 35,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

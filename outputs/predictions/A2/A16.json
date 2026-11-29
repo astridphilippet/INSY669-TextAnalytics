@@ -1,0 +1,100 @@
+{
+  "syllabus_id": "A16",
+  "course": {
+    "code": "BMG221",
+    "title": null,
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": "Winter 2024",
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "jcollin@ubishops.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": "2024-02-21",
+      "date_end": "2024-02-21",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Term paper (team case study)",
+      "type": "assignment",
+      "date_start": "2024-04-11",
+      "date_end": "2024-04-11",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": "2024-04-14",
+      "date_end": "2024-04-25",
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": "| Final exam | 30% | Exam period: April 14 to April 25, 2024 (specific date not listed) |"
+    },
+    {
+      "name": "Assignments (3 randomly selected for grading)",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Class participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "The syllabus also says",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Assignments may be accepted up to three days late, with a",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

@@ -1,0 +1,79 @@
+{
+  "syllabus_id": "K26",
+  "course": {
+    "code": null,
+    "title": "Public Law 143",
+    "credits": null,
+    "university": "Queens"
+  },
+  "term": {
+    "name": "Fall",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Tue"
+      ],
+      "start_time": "10:00",
+      "end_time": null,
+      "location": "Rich Lab 104"
+    },
+    {
+      "type": "lecture",
+      "days": [
+        "Thu"
+      ],
+      "start_time": "14:30",
+      "end_time": null,
+      "location": "Rich Lab 104"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Jacob Weinrib",
+      "email": "jacob.weinrib@queensu.ca",
+      "office": "544 Sutherland Hall",
+      "office_hours": "Friday afternoon or by appointment; the time and location of weekly office hours will be announced in class"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Show What You Know I",
+      "type": "exam",
+      "date_start": "2026-10-29",
+      "date_end": "2026-10-29",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": "Closed-book, in class. Fail-safe: counts toward the final grade only if it improves the student's overall standing; if the final exam is stronger, the final grade is based on the final exam alone."
+    },
+    {
+      "name": "Show What You Know II",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 75,
+      "flag": null,
+      "note": "Three hours, closed-book, with a maximum word/character count. Multiple passages to choose from."
+    },
+    {
+      "name": "The Participation Bump",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Participation is not given a formal grade. Regular, thoughtful, and informed participation can raise the final grade when a student is on the cusp of a higher grade."
+    }
+  ],
+  "notes": "Students are asked not to use internet-connected devices during class sessions. The instructor will not provide slides in advance, except for accessibility-related exceptions. The instructor will not answer substantive emails about the course or hold office hours within 48 hours of the exam. The course covers Canadian public law, including unwritten constitutional principles, federalism, and the common law and statutory protections of individual rights. The syllabus lists the final review and exam preparation session as TBA."
+}

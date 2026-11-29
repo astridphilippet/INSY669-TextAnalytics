@@ -1,0 +1,70 @@
+{
+  "syllabus_id": "P12",
+  "course": {
+    "code": "EBC1025/1026/1028",
+    "title": "Finance",
+    "credits": null,
+    "university": "Maastricht"
+  },
+  "term": {
+    "name": "Course Period: 5",
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": "2025-04-14",
+    "end_date": "2025-06-02",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Mon"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    },
+    {
+      "type": "tutorial",
+      "days": [
+        "Wed",
+        "Fri"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "coordinator",
+      "name": "Prof. Dr. Rob Bauer",
+      "email": "financeyear1-sbe@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Written multiple-choice exam: 40 questions, 2 hours, digital (TestVision), on campus, closed book, non-programmable calculator. Must score 27/40 (grade 5.5) to pass; grade is calculated with a guess correction. Weight not stated as a percentage. Exam date not stated in the syllabus. Resit in the resit period 7-11 July 2025."
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "PASS/FAIL requirement, assessed during tutorial meetings, including active contribution to the company assignment. Failing it leads to the course assignment."
+    }
+  ],
+  "notes": "Passing the course requires: (1) a grade of 5.5 or higher on the written exam, (2) passing the attendance requirement (PASS/FAIL), and (3) passing the participation requirement (PASS/FAIL). Attendance: at least 9 of 12 meetings (11 tutorials plus 1 game session) needed to be exempt from the course assignment; more than 3 missed meetings means doing the course assignment, which is the resit of the attendance requirement and is due 11 July 2025, 23:59. The company assignment is not graded. The schedule is given for EBC1025 (lectures on Mondays, tutorials on Wednesdays and Fridays, first lecture 14-April, last session 02-June). For EBC1026, EBC1027 and EBC1028 tutorials are on Tuesdays and Thursdays, the first tutorial is 15-April and the last tutorial is 27-May. Tutorials are on campus only. The Bottom Line game is not exam-relevant but counts as a tutorial meeting. The exam covers the required literature (BDM Chapters 1-7, 9-12 and 20 up to 20.4), all in-person lectures, and all theory and practice tasks. Required book: Berk & DeMarzo, Corporate Finance, Pearson, sixth (global) edition."
+}

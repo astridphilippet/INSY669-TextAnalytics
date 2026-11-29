@@ -1,0 +1,32 @@
+{
+  "syllabus_id": "P25",
+  "course": {
+    "code": null,
+    "title": null,
+    "credits": null,
+    "university": "Maastricht"
+  },
+  "term": {
+    "name": null,
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [],
+  "deliverables": [
+    {
+      "name": "word count, we strongly advise you against a section length of",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

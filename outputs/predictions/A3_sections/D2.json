@@ -1,0 +1,150 @@
+{
+  "syllabus_id": "D2",
+  "course": {
+    "code": "CCOM 315-702",
+    "title": "Writing the Internet",
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Winter",
+    "year": 2022,
+    "year_inferred": false,
+    "start_date": "2022-01-05",
+    "end_date": "2022-04-06",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Wed"
+      ],
+      "start_time": "14:35",
+      "end_time": "17:25",
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Dr. Eric Powell",
+      "email": "eric.powell@mcgill.ca",
+      "office": null,
+      "office_hours": "By Appointment"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Twitter Bio",
+      "type": "assignment",
+      "date_start": "2022-01-16",
+      "date_end": "2022-01-16",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": "Returned Jan. 23. Twitter bio + APOS form receives written instructor feedback."
+    },
+    {
+      "name": "Video Introduction",
+      "type": "assignment",
+      "date_start": "2022-01-23",
+      "date_end": "2022-01-23",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": "Returned Jan. 30. Short 2-3 minute video posted in myCourses discussion thread."
+    },
+    {
+      "name": "WordPress “About” Page",
+      "type": "assignment",
+      "date_start": "2022-02-06",
+      "date_end": "2022-02-06",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": "Returned Feb. 13. First draft receives peer feedback; second draft + APOS form receives instructor feedback."
+    },
+    {
+      "name": "Blog Post #1 (How-to)",
+      "type": "assignment",
+      "date_start": "2022-02-13",
+      "date_end": "2022-02-13",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": "Returned Feb. 20. Upload APOS form with post. Schedule says due Sun. (Feb. 13)."
+    },
+    {
+      "name": "Blog Post #2 (Review)",
+      "type": "assignment",
+      "date_start": "2022-02-20",
+      "date_end": "2022-02-20",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": "Returned Feb. 27. Upload APOS form with post. Schedule says due Sun. (Feb. 20)."
+    },
+    {
+      "name": "Blog Post #3 (Backgrounder)",
+      "type": "assignment",
+      "date_start": "2022-03-13",
+      "date_end": "2022-03-13",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": "Returned Mar. 20. Upload APOS form with post. Schedule says due Sun. (Mar 13)."
+    },
+    {
+      "name": "Blog Post #4 (Open Letter)",
+      "type": "assignment",
+      "date_start": "2022-03-20",
+      "date_end": "2022-03-20",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": "Returned Mar. 27. Upload APOS form with post. Schedule says due Sun. (Mar. 20)."
+    },
+    {
+      "name": "Wikipedia Challenge",
+      "type": "assignment",
+      "date_start": "2022-04-03",
+      "date_end": "2022-04-03",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": "Returned at end of term. Completed worksheet with before-and-after screenshots uploaded to myCourses. Schedule says due Sun. (Apr. 03)."
+    },
+    {
+      "name": "WordPress Final Portfolio (includes Action Plan + Reflection Video)",
+      "type": "project",
+      "date_start": "2022-04-14",
+      "date_end": "2022-04-14",
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": "Returned at end of term. Final portfolios receive instructor feedback at the end of the term."
+    },
+    {
+      "name": "Engagement Assessment",
+      "type": "participation",
+      "date_start": "2022-04-14",
+      "date_end": "2022-04-14",
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": "Returned at end of term. Engagement Self-Assessment Form uploaded to myCourses; instructor gives written feedback and assigns final grade. Covers engagement such as Microblogging on Twitter using #ccom315."
+    },
+    {
+      "name": "Peer Group Interaction Assessment",
+      "type": "participation",
+      "date_start": "2022-04-14",
+      "date_end": "2022-04-14",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": "Returned at end of term. Each group member assesses themselves and peers on quality and frequency of feedback on blog drafts."
+    }
+  ],
+  "notes": "Course components are delivered remotely until further notice. There are no required synchronous class meetings; the Wednesday class time is listed, and optional informal Zoom sessions are offered, with synchronous meeting weeks that may change based on student input. Weekly materials are posted on myCourses each Monday, with assignments typically due on Sundays. No class on Mar. 2 (Reading Break). Late work is penalized 2% per day, including weekends; work more than 14 days late (including weekends) is not accepted, with case-by-case exceptions discussed by email in advance. The instructor offers extra flexibility in light of the COVID-19 pandemic. The official final grade is the one in Minerva."
+}

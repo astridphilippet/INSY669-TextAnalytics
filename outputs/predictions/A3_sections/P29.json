@@ -1,0 +1,121 @@
+{
+  "syllabus_id": "P29",
+  "course": {
+    "code": "EUS1011",
+    "title": null,
+    "credits": null,
+    "university": "Maastricht"
+  },
+  "term": {
+    "name": "Period 2",
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [],
+      "start_time": "09:00",
+      "end_time": "12:00",
+      "location": "MECC"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Dr Camilo Erlichman",
+      "email": "c.erlichman@maastrichtuniversity.nl",
+      "office": "History Department, GG 80-82, 0002A",
+      "office_hours": "Appointments via e-mail only"
+    },
+    {
+      "role": "instructor",
+      "name": "Simone Gavazzi",
+      "email": "s.gavazzi@maastrichtuniversity.nl",
+      "office": "Philosophy Department, GG 76 1.13",
+      "office_hours": "Appointments via e-mail or during Open Office Hours every Friday from 9 to 11"
+    },
+    {
+      "role": "TA",
+      "name": "Jens Emmers",
+      "email": "jens.emmers@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Simone Gavazzi",
+      "email": "s.gavazzi@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Johan Hjelte",
+      "email": "j.hjelte@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Giannis Mavrogenis",
+      "email": "i.mavrogenis@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Levin Stein",
+      "email": "c.stein@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Dr Manuel Stoffers",
+      "email": "m.stoffers@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Félix Streicher",
+      "email": "f.streicher@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Max Tromp",
+      "email": "max.tromp@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Exam",
+      "type": "exam",
+      "date_start": "2022-12-22",
+      "date_end": "2022-12-22",
+      "time": "09:00",
+      "weight": null,
+      "flag": null,
+      "note": "Two parts: a primary source analysis (25% of exam grade) and an essay of 1000-1400 words (75% of exam grade). Course-level weight not stated. Year taken from the academic year 2022/2023."
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Tutor may award +0.5 to the final course grade for outstanding performance or subtract 0.5 for poor performance. Assessed on PBL preparation, classroom contributions, and teamwork."
+    }
+  ],
+  "notes": "Course has 7 weeks with 12 tutorials and 12 assignments; Week 1 is a preparation week with no tutorial meetings. Lectures and tutorials are held on campus in Maastricht; some lectures may be online. Attendance at all lectures and tutorials is expected, and lecture content is examined. Exam is taken at the MECC on 22 December; all tutorial, lecture and compulsory reading content is examinable. Essay is 1000-1400 words and the exam software displays word count. Re-sit exam is in Period 4 (date to be announced). The assignments are not listed with separate grading weights. The course book is titled 'Ruling Europe: The Making and Unmaking of Political Orders since the French Revolution'; the course title itself is not separately stated. Lecture times and tutorial days/times are not given. Start and end dates of the period are not stated."
+}

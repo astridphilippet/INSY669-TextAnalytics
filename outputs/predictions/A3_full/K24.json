@@ -1,0 +1,98 @@
+{
+  "syllabus_id": "K24",
+  "course": {
+    "code": "COMM 298",
+    "title": "Introduction to Finance",
+    "credits": 3,
+    "university": "UBC"
+  },
+  "term": {
+    "name": "2023W1",
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": "2024-01-08",
+    "end_date": "2024-04-12",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": "See Canvas Homepage"
+    },
+    {
+      "type": null,
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": "See Canvas Homepage"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Ruth Freedman",
+      "email": "ruth.freedman@sauder.ubc.ca",
+      "office": "HA 879",
+      "office_hours": "T 11am-1:30pm; W 12:30pm-2pm"
+    },
+    {
+      "role": "instructor",
+      "name": "Darren Degraaf",
+      "email": "darren.degraaf@sauder.ubc.ca",
+      "office": "DL 424",
+      "office_hours": "F 10am-1pm"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": "2024-03-02",
+      "date_end": "2024-03-02",
+      "time": "19:00",
+      "weight": 40,
+      "flag": null,
+      "note": "In-person, closed book, online Canvas exam in assigned UBC campus exam rooms; common to all sections. Exam rooms to be announced later."
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": "In-person, closed book, online Canvas exam, common to all sections. Date and location to be scheduled by the Registrar; not stated in the syllabus."
+    },
+    {
+      "name": "Assignment 1",
+      "type": "assignment",
+      "date_start": "2024-02-12",
+      "date_end": "2024-02-12",
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Group experiential case with an Excel-based part/report and a class presentation (each marked out of 5). Both assignments together total 20% of the course; individual weight not stated. Mandatory peer evaluation required. Date taken from the Mon/Wed schedule entry 'Group Project I - Presentations', assumed to correspond to this assignment. The Tue/Thu schedule lists this presentation on Tue – Feb 13."
+    },
+    {
+      "name": "Assignment 2",
+      "type": "assignment",
+      "date_start": "2024-04-10",
+      "date_end": "2024-04-10",
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Group experiential case with an Excel-based part/report and a class presentation (each marked out of 5). Both assignments together total 20% of the course; individual weight not stated. Mandatory peer evaluation required. Date taken from the Mon/Wed schedule entry 'Group Project II - Presentations', assumed to correspond to this assignment. The Tue/Thu schedule lists this presentation on Thu – Apr 11."
+    }
+  ],
+  "notes": "Session/term is written as 2023W1, but the course duration and schedule dates are in 2024; year is recorded as 2024 from the written course dates. Class times are listed only as 'See Canvas Homepage.' The syllabus contains two class schedules: one on Mon/Wed and one marked '(Tue/Thu)'; it does not state which applies to which section, so meetings and assignment dates follow the Mon/Wed schedule where the two differ. Assignment grading: Midterm exam 40%, Final exam 40%, Assignments 20% (the two assignments share the 20%, with no individual weights stated), so the listed weights total 80% plus the shared 20%. Instructors: Ruth Freedman teaches sections 201, 202, 206, 207; Darren Degraaf teaches sections 203, 204, 205. Winter Session Term 2 midterm break: February 19 to 23 inclusive (classes cancelled). Easter Monday holiday: class cancelled (Apr 1 in Mon/Wed schedule; Apr 2 in Tue/Thu schedule). To pass, a student must achieve an overall minimum weighted average of 50% and a minimum weighted average of 38% on the exams (0.5*Midterm + 0.5*Final). Assignments are subject to peer review adjustments; a peer evaluation submission is a prerequisite for receiving assignment marks. No marks are granted for late or missing assignments. Co-requisites: COMM 293 and one of COMM 190, COMM 290 and one of COMM 295, ECON 301. Textbook: Berk, DeMarzo, Stangeland, Marosi and Harford (edition not stated)."
+}

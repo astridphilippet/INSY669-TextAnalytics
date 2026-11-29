@@ -1,0 +1,68 @@
+{
+  "syllabus_id": "A13",
+  "course": {
+    "code": "BMG 191",
+    "title": "Fundamentals of Workplace Preparation and Professional Development",
+    "credits": 1,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": "WINTER 2024",
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": "2024-01-11",
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lab",
+      "days": [],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Marlene Canuel, c.o.",
+      "email": "mcanuel@crcmail.net",
+      "office": null,
+      "office_hours": "by email"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Resume",
+      "type": "assignment",
+      "date_start": "2024-02-08",
+      "date_end": "2024-02-08",
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": "Two paper copies must be submitted in class. Grammatical errors deduct 0.5 points each, to a maximum of 5 points. Creativity is accepted if the document remains professional."
+    },
+    {
+      "name": "Career Day",
+      "type": "participation",
+      "date_start": "2024-02-22",
+      "date_end": "2024-02-22",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Graded on attendance, taken at the event. Students are encouraged to bring their resume and have their LinkedIn profile completed beforehand. The second schedule listing places Career Day under Week 5 (February 8th) with the 20% weight; the main schedule places it in Week 7 (February 22nd)."
+    },
+    {
+      "name": "Labor Market overview group presentations",
+      "type": "presentation",
+      "date_start": "2024-02-15",
+      "date_end": "2024-02-15",
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": "Group project in teams assigned by the professor, each researching an assigned field. Presentation in PowerPoint (paper copy) submitted to the professor on the day of the presentation. Graded per Annex B. Presentations are scheduled in two sessions: February 15th (Computer Science, Human Resources, Marketing, Business Analytics, Management) and February 29th (Information Technology, Finance, International Business, Accounting, Entrepreneurship)."
+    }
+  ],
+  "notes": "Course is graded Pass (P) or Fail (F) only and is not included in the cumulative average or degree credit count. No textbook; all required material is on Moodle. There is no exam or test. Late submissions: only with instructor permission, a grace period of up to three days, then a 10% penalty per day. Zero tolerance for electronic devices not required by the course; cell phone use may lead to removal from class. ChatGPT use in research must be mentioned in references. Attachment names must follow the format Last name_First name_name of the work term_2024. The syllabus gives no meeting days, times, or room, and no end date for the term."
+}

@@ -1,0 +1,81 @@
+{
+  "syllabus_id": "K27",
+  "course": {
+    "code": "LAW 193",
+    "title": "Torts",
+    "credits": null,
+    "university": "Queens"
+  },
+  "term": {
+    "name": "Fall Term, Winter Term",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": "2026-09-11",
+    "end_date": "2027-04-05",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Wed",
+        "Fri"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "hugo.choquette@queensu.ca",
+      "office": "Mac-Corry C529",
+      "office_hours": "Mondays 10:00–11:00 a.m. (virtual only—Zoom link here); Wednesdays"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm Examination",
+      "type": "exam",
+      "date_start": "2026-12-21",
+      "date_end": "2026-12-21",
+      "time": "13:00",
+      "weight": null,
+      "flag": null,
+      "note": "Weight is 10% or 25%: 25% if the grade on the midterm is higher than the grade on the final examination, otherwise 10%."
+    },
+    {
+      "name": "Final Examination",
+      "type": "exam",
+      "date_start": "2027-04-14",
+      "date_end": "2027-04-14",
+      "time": "13:00",
+      "weight": null,
+      "flag": null,
+      "note": "Weight is 55% or 40%, depending on the grade received on the midterm examination."
+    },
+    {
+      "name": "Judicial Opinion",
+      "type": "assignment",
+      "date_start": "2027-02-08",
+      "date_end": "2027-02-08",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": "The course evaluation lists 'Assignment – due Feb. 8, 2027' directly below the Judicial Opinion entry; the syllabus does not state explicitly whether this is the same item."
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": "Full-year course spanning Fall Term (from Sept. 11, 2026) and Winter Term. The class schedule is subject to change and was last updated October 8, 2026. Class page numbers refer to Tort Law: Cases and Commentary, 6th ed., unless otherwise noted. No class on Sept. 30 (National Day for Truth and Reconciliation), Nov. 4 and Nov. 6 (Fall Break), Nov. 11 (Remembrance Day), and Feb. 17 and Feb. 19 (Winter Break). Midterm Exam Review is Dec. 4; Final Exam Review is Apr. 2 and Apr. 5, 2027. Late assignments incur a penalty of 10% per day or part of day late, unless an appropriate request for academic consideration has been made. Use of generative AI tools such as ChatGPT is not permitted for any assessment unless specifically authorized in the assignment instructions; where authorized, such use must be properly acknowledged and cited. Students who are ill must inform the instructor by email before class. The syllabus includes a land acknowledgment for Queen's University. The instructor's name is not explicitly stated in the syllabus (only the email address is given), so it is left null."
+}

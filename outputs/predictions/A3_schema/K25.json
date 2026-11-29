@@ -1,0 +1,111 @@
+{
+  "syllabus_id": "K25",
+  "course": {
+    "code": "COMM 394",
+    "title": "Environment, Society and Government",
+    "credits": 3,
+    "university": "UBC"
+  },
+  "term": {
+    "name": "2024W1",
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": "2024-09-03",
+    "end_date": "2024-12-06",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "start_time": "08:00",
+      "end_time": "09:30",
+      "location": "HA 345"
+    },
+    {
+      "type": null,
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "start_time": "09:30",
+      "end_time": "11:00",
+      "location": "HA 345"
+    },
+    {
+      "type": null,
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "start_time": "15:30",
+      "end_time": "17:00",
+      "location": "HA 345"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Steven Minns",
+      "email": "steven.minns@sauder.ubc.ca",
+      "office": "HA270",
+      "office_hours": "Tuesdays 14:00-15:00"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Current affairs presentation",
+      "type": "presentation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": "recurring",
+      "note": "Pair or group of three; 2-3 minute summary of a news article published in the last 6 months; presentations begin in the third week of the course."
+    },
+    {
+      "name": "Debate",
+      "type": "presentation",
+      "date_start": "2024-11-18",
+      "date_end": "2024-12-02",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Team of approximately four members; one-hour debate; all team members receive the same mark. Debates run in the schedule weeks of November 18 through December 2."
+    },
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": "2024-10-22",
+      "date_end": "2024-10-22",
+      "time": "19:00",
+      "weight": 20,
+      "flag": null,
+      "note": "Mix of short and longer answer questions; cumulative basis for final exam per concession policy."
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": "Mix of short and longer answer questions; covers lectures, guest lecture and assigned readings."
+    },
+    {
+      "name": "Class participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Based on attendance, conduct, and frequency and quality of classroom contributions; iClicker Cloud use without attendance results in a score of zero for overall participation."
+    }
+  ],
+  "notes": "Prerequisites: one of COMM295, ECON201, ECON301. Co-requisite: COEC394. Sections 105, 106 and 109 share the same location and days. Classes are in person; there is no distribution of recordings. Generative AI (including ChatGPT) is not permitted. Late or missed assignments and presentations receive zero unless a formal academic concession is granted. Required textbook: James A. Brander (Editor), Government Policy, Business and Society, 6th edition (free digitally on Canvas). Required readings are a reading package on Canvas. Schedule is subject to change with class consultation. Debate topics are listed in the syllabus. The schedule lists no class on September 2 (UBC Imagine Day) and September 30; the midterm review session is on October 14 and the midterm break is the week of November 11."
+}

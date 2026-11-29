@@ -1,0 +1,80 @@
+{
+  "syllabus_id": "B17",
+  "course": {
+    "code": "FDSC 251",
+    "title": "Food Chemistry I",
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": null,
+    "year": 2023,
+    "year_inferred": true,
+    "start_date": "2023-01-17",
+    "end_date": "2023-04-04",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "start_time": "11:35",
+      "end_time": "12:55",
+      "location": "CC163"
+    },
+    {
+      "type": null,
+      "days": [
+        "Tue"
+      ],
+      "start_time": "14:30",
+      "end_time": "17:30",
+      "location": "MSB-031"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Dr. Ashraf A. Ismail",
+      "email": "Ashraf.Ismail@mcgill.ca",
+      "office": "MS3-068",
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": "2023-02-21",
+      "date_end": "2023-02-21",
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": "Held during the lab period at Centennial Center (ballroom)."
+    },
+    {
+      "name": "Laboratory reports",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 55,
+      "flag": null,
+      "note": "Includes questions on the lab component of the course."
+    }
+  ],
+  "notes": "Recommended textbook: Fennema's Food Chemistry, 4th ed., by Srinivasan Damodaran, Kirk Parkin and Owen R. Fennema (on reserve in library). Calendar description: a study of the chemistry of lipids, proteins, carbohydrates and water, and their relationship to food stability through degradative reactions and food processing. Lab schedule: (1A) Fundamental Laboratory Procedures, Tue Jan 17; (1B) Fundamental Laboratory Procedures, Tue Jan 24; (2A) Lipids, Tue Jan 31; (2B) Lipids, Tue Feb 7; (3A) Proteins/Protein Degradation, Tue Mar 14; (3B) Proteins/Protein Degradation, Tue Mar 21; (4A) Sugars and Water Activity, Tue Mar 28; (4B) Sugars and Water Activity, Tue Apr 4. Year is not written in the syllabus; 2023 was inferred from the weekdays. Start and end dates are the first and last scheduled sessions shown in the schedule. The syllabus states that students may submit written work in English or French, and that content and evaluation are subject to change in extraordinary circumstances."
+}

@@ -1,0 +1,42 @@
+{
+  "syllabus_id": "K38",
+  "course": {
+    "code": null,
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": null,
+    "year": 2015,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [],
+  "deliverables": [
+    {
+      "name": "Midterm exam:** Monday, October 20, 2025, 2:35-3:55 PM. Weight: **",
+      "type": "exam",
+      "date_start": "2025-10-20",
+      "date_end": "2025-10-20",
+      "time": "15:55",
+      "weight": 50,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final exam:** Date not specified. Weight: **",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

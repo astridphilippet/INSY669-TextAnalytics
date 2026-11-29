@@ -1,0 +1,71 @@
+{
+  "syllabus_id": "A7",
+  "course": {
+    "code": "BCS 450",
+    "title": "Business Technology and Analytics Capstone Project",
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": null,
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "start_time": "13:00",
+      "end_time": "14:30",
+      "location": "NIC 315"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Dr. Hafid Agouram",
+      "email": "Hafid.agouram@ubishops.ca",
+      "office": "Hamilton 218",
+      "office_hours": "Wednesday 10-12"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Project proposal report and presentation",
+      "type": "project",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Proposal report must include a literature review (at least 5 pages). Presentation of the formal proposal is at the end of week 6."
+    },
+    {
+      "name": "Project progress report and presentation",
+      "type": "project",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Oral presentation to the class of about 20 minutes; written report must include the temporary prototype, actions, and design of the solution."
+    },
+    {
+      "name": "Final project report and presentation",
+      "type": "project",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 60,
+      "flag": null,
+      "note": "Written final report is submitted at the end of week 14. Oral presentation gets about 50 minutes per team. Final report must be at least twenty pages and be a management report rather than an academic paper."
+    }
+  ],
+  "notes": "Projects are completed in groups of three students for an industry client organisation. Each student is expected to work about 10-12 hours per week (about 500 man-hours per team). Students must check with the instructor before using generative AI tools for any class activity or assessment; unauthorized use may be treated as academic dishonesty. Students may submit individual written work in English or French, but must notify the instructor of French by the Add/Drop deadline. The syllabus states that if the University is forced to close, the course will be delivered online and the midterm and final exams will be invigilated using Proctorio; no midterm or final exam appears in the grading breakdown. SAAS in-person exam arrangements and accommodation contacts are given in the syllabus. The university name is not written out in full in the syllabus text (only the ubishops.ca email domain appears), so it is left null. Course credits and the term name/year are not stated."
+}

@@ -1,0 +1,60 @@
+{
+  "syllabus_id": "B20",
+  "course": {
+    "code": "LSCI211",
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Fall 2016",
+    "year": 2016,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "Manjural.Haque@mail.mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Mid-Term Examination I",
+      "type": "exam",
+      "date_start": "2016-10-12",
+      "date_end": "2016-10-12",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Mid-Term Examination II",
+      "type": "exam",
+      "date_start": "2016-10-12",
+      "date_end": "2016-10-12",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Examination",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

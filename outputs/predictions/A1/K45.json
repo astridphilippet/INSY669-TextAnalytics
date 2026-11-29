@@ -1,0 +1,70 @@
+{
+  "syllabus_id": "K45",
+  "course": {
+    "code": null,
+    "title": null,
+    "credits": null,
+    "university": null
+  },
+  "term": {
+    "name": null,
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "fernando.saltiel@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Problem Sets",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Midterm Exam I",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": "Midterm Exam I (15%): The first midterm exam will be held in-class on Monday, February 5."
+    },
+    {
+      "name": "Midterm Exam II",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Midterm Exam II (20%): The first midterm exam will be held in-class on Monday, March 18."
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 45,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}
