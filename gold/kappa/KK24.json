@@ -1,0 +1,20 @@
+{
+  "syllabus_id": "K24",
+  "course": {"code": "COMM 298", "title": "Introduction to Finance", "credits": 3, "university": "UBC"},
+  "term": {"name": "2023W1", "year": 2024, "year_inferred": false, "start_date": "2024-01-08", "end_date": "2024-04-12", "date_format": "mdy"},
+  "meetings": [
+    {"type": "lecture", "days": ["Mon", "Wed"], "start_time": null, "end_time": null, "location": null},
+    {"type": "lecture", "days": ["Tue", "Thu"], "start_time": null, "end_time": null, "location": null}
+  ],
+  "people": [
+    {"role": "instructor", "name": "Dr. Ruth Freedman", "email": "ruth.freedman@sauder.ubc.ca", "office": "HA 879", "office_hours": "T 11am-1:30pm; W 12:30pm-2pm"},
+    {"role": "instructor", "name": "Darren Degraaf", "email": "darren.degraaf@sauder.ubc.ca", "office": "DL 424", "office_hours": "F 10am-1pm"}
+  ],
+  "deliverables": [
+    {"name": "Midterm Exam", "type": "exam", "date_start": "2024-03-02", "date_end": "2024-03-02", "time": "19:00", "weight": 40, "flag": null, "note": "7:00pm-9:00pm. Both exams must be taken to pass."},
+    {"name": "Final Exam", "type": "exam", "date_start": null, "date_end": null, "time": null, "weight": 40, "flag": null, "note": "Date set by the Registrar."},
+    {"name": "Assignment 1", "type": "assignment", "date_start": "2024-02-12", "date_end": "2024-02-13", "time": null, "weight": 10, "flag": null, "note": "Group case: Excel part or report (5 marks) and class presentation (5 marks). Presentation Feb 12 (Mon/Wed sections) or Feb 13 (Tue/Thu sections)."},
+    {"name": "Assignment 2", "type": "assignment", "date_start": "2024-04-10", "date_end": "2024-04-11", "time": null, "weight": 10, "flag": null, "note": "Group case: Excel part or report (5 marks) and class presentation (5 marks). Presentation Apr 10 (Mon/Wed sections) or Apr 11 (Tue/Thu sections)."}
+  ],
+  "notes": "Freedman teaches sections 201, 202, 206 and 207, Degraaf teaches 203, 204 and 205. Class times and rooms are on Canvas."
+}
