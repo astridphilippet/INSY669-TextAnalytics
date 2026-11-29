@@ -328,10 +328,10 @@ def time_column(values, help_):
 
 @st.cache_data(show_spinner=False)
 def _pdf_page(path, mtime, page):
-    """One page as PNG bytes, rendered sharp enough to zoom in."""
+    """One page as JPEG bytes, sharp enough to zoom in but light enough to show every page."""
     import io
     buf = io.BytesIO()
-    core.render_pdf_page(path, page, scale=2.5).save(buf, format="PNG")
+    core.render_pdf_page(path, page, scale=2.2).convert("RGB").save(buf, format="JPEG", quality=85)
     return buf.getvalue()
 
 
@@ -342,17 +342,19 @@ def show_pdf(c, key):
     path = core.find_pdf({"syllabus_id": sid}, PDF_DIRS)
     if path:
         n = core.pdf_page_count(path)
-        a, b, d = st.columns([1, 1, 1])
-        page = a.number_input("Page", 1, n, 1, key=key + "-page")
-        zoom = b.selectbox("Zoom", [100, 150, 200, 250], index=1, key=key + "-zoom", format_func=lambda z: f"{z}%")
+        b, d = st.columns([1, 1])
+        zoom = b.selectbox("Zoom", [100, 150, 200, 250], index=0, key=key + "-zoom", format_func=lambda z: f"{z}%")
         d.download_button("⬇️ Open PDF", path.read_bytes(), file_name=path.name, mime="application/pdf",
                           key=key + "-dl")
-        d.caption(f"{n} page(s)")
-        png = base64.b64encode(_pdf_page(str(path), path.stat().st_mtime, int(page))).decode()
-        # Scrollable frame: zoom past the width and scroll around the page.
-        st.markdown(f'''<div style="height:720px; overflow:auto; border:1px solid #e7e7e7; border-radius:8px;
-                    background:#f9f9f9"><img src="data:image/png;base64,{png}" style="width:{zoom}%; max-width:none;
-                    display:block"></div>''', unsafe_allow_html=True)
+        d.caption(f"{n} page(s) · scroll to read")
+        mtime = path.stat().st_mtime
+        pages = "".join(
+            f'<img src="data:image/jpeg;base64,{base64.b64encode(_pdf_page(str(path), mtime, i)).decode()}" '
+            f'style="width:{zoom}%; max-width:none; display:block; margin:0 auto 10px; box-shadow:0 1px 4px #0002">'
+            for i in range(1, n + 1))
+        # One scrollable frame with every page: scroll down to read, zoom in and scroll sideways if needed.
+        st.markdown(f'''<div style="height:760px; overflow:auto; border:1px solid #e7e7e7; border-radius:8px;
+                    background:#f3f3f3; padding:10px">{pages}</div>''', unsafe_allow_html=True)
     else:
         up = st.file_uploader("Attach the syllabus PDF to view it here", type="pdf", key=key + "-up",
                               help="Saved in demo/pdfs/ on this computer only (PDFs are never pushed to GitHub).")
@@ -521,8 +523,8 @@ st.markdown(f"""<div class="sam-tiles">
     <div class="sm">weeks with 3+ deadlines or 40%+ at stake</div></div>
 </div>""", unsafe_allow_html=True)
 
-t_agenda, t_cal, t_courses, t_grade, t_crunch = st.tabs(
-    ["🗒️ Agenda", "🗓️ Calendar", "📚 Courses", "🎯 Grades", "🔥 Crunch weeks"])
+t_agenda, t_courses, t_cal, t_grade, t_crunch = st.tabs(
+    ["🗒️ Agenda", "📚 Courses", "🗓️ Calendar", "🎯 Grades", "🔥 Crunch weeks"])
 
 # ---------------- agenda ----------------
 with t_agenda:
