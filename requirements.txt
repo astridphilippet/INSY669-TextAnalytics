@@ -24,3 +24,6 @@ streamlit
 
 # LLM client
 anthropic
+
+# For name matching
+rapidfuzz
