@@ -38,9 +38,11 @@ The full task list, syllabus assignments and status are in `SAM_Project_Tracker.
 
 ## Data
 
-- **143 syllabi** from McGill, Bishop's, UofT, Queen's, UBC and Maastricht, in Google Drive. **The PDFs are not in this repo** (they contain instructor contact details) and `*.pdf` is gitignored.
-- **Split:** 18 test syllabi (10 from schools never used in training: Queen's, UBC, 3 Maastricht; 8 from McGill, Bishop's and UofT), 40 training syllabi, 3 for the demo, and the rest unlabeled.
-- Test syllabi are labeled **by hand with no LLM help**, because the LLM approaches are evaluated against them.
+- 138 syllabi from McGill, Bishop's, UofT, Queen's, UBC and Maastricht. The PDFs are not in this repo (they contain instructor contact details) and `*.pdf` is gitignored.
+- Split: 19 test syllabi and 119 training syllabi (was 18 test, 40 training, 3 demo, rest unlabeled). Training syllabi have LLM pre-labels in `labels/prelabels/`, corrected by hand into `labels/train/`.
+- Test set: 7 syllabi come from schools never seen in training: Queen's (K26, K27, K28, K29, K30) and UBC (K24, K25). The other 12 are A7, A13, A16, B5, B10, B17, K5, K12, K36, P4, P12, P29.
+- Test syllabi are labeled by hand with no LLM help, because the LLM approaches are evaluated against them.
+- Demo: the demo uses courses D5, D7 and D16 (in `demo/courses/`). These are training syllabi in the current split. Confirm this is intended.
 
 ## Repo layout
 
@@ -48,13 +50,17 @@ The full task list, syllabus assignments and status are in `SAM_Project_Tracker.
 data/raw/          syllabus PDFs: local only, gitignored
 data/processed/    blocks.csv, split.csv (Astrid)
 labels/
-  prelabels/       LLM suggestions for the training syllabi (Alek)
+  prelabels/       LLM suggestions for the 119 training syllabi (Alek)
   train/           corrected training labels, one CSV per syllabus
   test/            hand labels, one CSV per syllabus
-  kappa/           second labels for K25, K27, K28, K29
-gold/              test gold records, one JSON per syllabus
-notebooks/         one notebook per person (see naming below)
-demo/              Streamlit demo app (Eglantine)
+  kappa/           second labels for the kappa check
+gold/
+  final/           test gold records, one JSON per syllabus (19 files)
+  kappa/           second labels for the kappa check (KK24 so far)
+notebooks/         EDA.ipynb (Astrid), 4_llm_pipeline_alek.ipynb (Alek)
+src/               extract.py, validate_output.py, dates.py, convert_gold.py, term_starts.csv
+demo/              Streamlit demo app (Eglantine): app.py, sam_core.py, sample data
+docs/              pipeline_contract.md, annotation_guide.md, design_roadmap.md
 ```
 
 More folders (`src/`, `outputs/`, `docs/`) are added when there is something to put in them.
