@@ -1,24 +1,129 @@
 {
-  "syllabus_id": "",
-  "course": {"code": "NUTR217", "title": "Application of Food Fundamentals", "credits": 4, "university": "McGill University"},
-  "term": {"name": "Winter 2018", "year": 2018, "year_inferred": false, "start_date": "2018-01-08", "end_date": null, "date_format": "mdy"},
+  "syllabus_id": "B10",
+  "course": {
+    "code": "NUTR217",
+    "title": "Application of Food Fundamentals",
+    "credits": 4,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Winter 2018",
+    "year": 2018,
+    "year_inferred": false,
+    "start_date": "2018-01-08",
+    "end_date": null,
+    "date_format": "mdy"
+  },
   "meetings": [
-    {"type": "class", "days": ["Mon"], "start_time": "11:35", "end_time": "14:25", "location": "CC1-163"},
-    {"type": "workshop (sec 002)", "days": ["Tue"], "start_time": "10:05", "end_time": "13:55", "location": "CC-215"},
-    {"type": "workshop (sec 003)", "days": ["Thu"], "start_time": "10:05", "end_time": "13:55", "location": "CC-215"}
+    {
+      "type": "class",
+      "days": [
+        "Mon"
+      ],
+      "start_time": "11:35",
+      "end_time": "14:25",
+      "location": "CC1-163"
+    },
+    {
+      "type": "workshop (sec 002)",
+      "days": [
+        "Tue"
+      ],
+      "start_time": "10:05",
+      "end_time": "13:55",
+      "location": "CC-215"
+    },
+    {
+      "type": "workshop (sec 003)",
+      "days": [
+        "Thu"
+      ],
+      "start_time": "10:05",
+      "end_time": "13:55",
+      "location": "CC-215"
+    }
   ],
   "people": [
-    {"role": "instructor", "name": "Dina Spigelski", "email": "Dina.spigelski@mcgill.ca", "office": "Rm. MS 3-039", "office_hours": "By appointment"},
-    {"role": "lab manager", "name": "Paul-Guy Duhamel", "email": "Paul-guy.duhamel@mcgill.ca", "office": null, "office_hours": null},
-    {"role": "TA", "name": "Abraham Anjarkouchian", "email": "Abraham.anjarkouchian@mail.mcgill.ca", "office": null, "office_hours": null},
-    {"role": "TA", "name": "Lucas Roldos Saibene", "email": "Lucas.roldos@mail.mcgill.ca", "office": null, "office_hours": null}
+    {
+      "role": "instructor",
+      "name": "Dina Spigelski",
+      "email": "Dina.spigelski@mcgill.ca",
+      "office": "Rm. MS 3-039",
+      "office_hours": "By appointment"
+    },
+    {
+      "role": "lab manager",
+      "name": "Paul-Guy Duhamel",
+      "email": "Paul-guy.duhamel@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Abraham Anjarkouchian",
+      "email": "Abraham.anjarkouchian@mail.mcgill.ca",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Lucas Roldos Saibene",
+      "email": "Lucas.roldos@mail.mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
   ],
   "deliverables": [
-    {"name": "Culinary workshop (lab performance, lab submissions, final workshop quiz)", "type": "workshop", "date_start": null, "date_end": null, "time": null, "weight": 20, "flag": "no_date", "note": "Lab performance 5, lab submissions 5, final culinary workshop quiz 10 (quiz on Apr 16). Each workshop is compulsory; a missed workshop gets zero. 1 mark is taken off the lab mark per lab missed and not redone. A B- on the total lab mark and 55% on the workshop quiz are required to pass."},
-    {"name": "In-class activities and MyCourses forum", "type": "participation", "date_start": null, "date_end": null, "time": null, "weight": 5, "flag": "no_date", "note": "Food Fun in the news forum: 1 mark for posting and 1 mark for a thoughtful comment on someone else's post."},
-    {"name": "Midterm World Foods Project", "type": "project", "date_start": null, "date_end": null, "time": null, "weight": 20, "flag": "multiple_dates", "note": "Team project. Milestones: instructions and team formation (Jan 8-12); dish allocation and date assignment (Jan 15-19); Purchase Order form to TA Abraham due Feb 16; class presentations Feb 26-Mar 2 and Mar 12-16; demonstrations Mar 12-16."},
-    {"name": "Recipe Proposal", "type": "assignment", "date_start": "2018-01-29", "date_end": null, "time": null, "weight": 5, "flag": "assumed_link", "note": "Recipe submitted for approval by Jan 29, per the revised schedule's World Foods Project deadline. The schedule does not name this item, so the link is assumed."},
-    {"name": "Final Examination", "type": "exam", "date_start": null, "date_end": null, "time": null, "weight": 50, "flag": "no_date", "note": "Covers all material discussed in class lectures. Date not given in the syllabus. A passing grade of 55% is required."}
+    {
+      "name": "Culinary workshop (lab performance, lab submissions, final workshop quiz)",
+      "type": "workshop",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Lab performance 5, lab submissions 5, final culinary workshop quiz 10 (quiz on Apr 16). Each workshop is compulsory; a missed workshop gets zero. 1 mark is taken off the lab mark per lab missed and not redone. A B- on the total lab mark and 55% on the workshop quiz are required to pass. Flag: no date."
+    },
+    {
+      "name": "In-class activities and MyCourses forum",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": "Food Fun in the news forum: 1 mark for posting and 1 mark for a thoughtful comment on someone else's post. Flag: no date."
+    },
+    {
+      "name": "Midterm World Foods Project",
+      "type": "project",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Team project. Milestones: instructions and team formation (Jan 8-12); dish allocation and date assignment (Jan 15-19); Purchase Order form to TA Abraham due Feb 16; class presentations Feb 26-Mar 2 and Mar 12-16; demonstrations Mar 12-16. Flag: multiple dates."
+    },
+    {
+      "name": "Recipe Proposal",
+      "type": "assignment",
+      "date_start": "2018-01-29",
+      "date_end": "2018-01-29",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": "Recipe submitted for approval by Jan 29, per the revised schedule's World Foods Project deadline. The schedule does not name this item, so the link is assumed. Flag: link to schedule assumed."
+    },
+    {
+      "name": "Final Examination",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": "Covers all material discussed in class lectures. Date not given in the syllabus. A passing grade of 55% is required. Flag: no date."
+    }
   ],
   "notes": "Required text: Brown, A. Understanding Food Principles and Preparation, 5th ed. (2015). Schedule is revised as of Jan 14 and subject to change. No class or lab Jan 22-26, no lab Feb 5-9 (Founder's Day week), reading week Mar 5-9, and no class Apr 2-6 (Easter). Culinary workshop quiz on Apr 16. Lab no. 2 TA is listed as TBA. The term end date is not stated. Students may attend only their assigned workshop section. Unprofessional workshop conduct earns one written warning; a second occurrence lowers the overall course grade by one whole grade point. All components must be completed to pass. Instructor email subject line must read NUTR217. Cell phones must be off in the classroom. Weights total 100."
 }
