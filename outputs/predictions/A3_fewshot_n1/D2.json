@@ -1,0 +1,150 @@
+{
+  "syllabus_id": "D2",
+  "course": {
+    "code": "CCOM315-702",
+    "title": "Writing the Internet",
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Winter 2022",
+    "year": 2022,
+    "year_inferred": false,
+    "start_date": "2022-01-05",
+    "end_date": "2022-04-06",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Wed"
+      ],
+      "start_time": "14:35",
+      "end_time": "17:25",
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Dr. Eric Powell",
+      "email": "eric.powell@mcgill.ca",
+      "office": null,
+      "office_hours": "By Appointment"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Twitter Bio",
+      "type": "assignment",
+      "date_start": "2022-01-16",
+      "date_end": "2022-01-16",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Video Introduction",
+      "type": "assignment",
+      "date_start": "2022-01-23",
+      "date_end": "2022-01-23",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "WordPress “About” Page",
+      "type": "assignment",
+      "date_start": "2022-02-06",
+      "date_end": "2022-02-06",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Blog Post #1 (How-to)",
+      "type": "assignment",
+      "date_start": "2022-02-13",
+      "date_end": "2022-02-13",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Blog Post #2 (Review)",
+      "type": "assignment",
+      "date_start": "2022-02-20",
+      "date_end": "2022-02-20",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Blog Post #3 (Backgrounder)",
+      "type": "assignment",
+      "date_start": "2022-03-13",
+      "date_end": "2022-03-13",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Blog Post #4 (Open Letter)",
+      "type": "assignment",
+      "date_start": "2022-03-20",
+      "date_end": "2022-03-20",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Wikipedia Challenge",
+      "type": "assignment",
+      "date_start": "2022-04-03",
+      "date_end": "2022-04-03",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": "Returned at end of term."
+    },
+    {
+      "name": "WordPress Final Portfolio (includes Action Plan + Reflection Video)",
+      "type": "project",
+      "date_start": "2022-04-14",
+      "date_end": "2022-04-14",
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": "Syllabus breakdown within the portfolio: Final Portfolio Action Plan 2.5%, new post 10%, revisions 10%, site design and navigability 2.5%, Reflection Video 5%. Returned at end of term."
+    },
+    {
+      "name": "Engagement Assessment",
+      "type": "participation",
+      "date_start": "2022-04-14",
+      "date_end": "2022-04-14",
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": "Students complete an Engagement Self-Assessment Form; instructor gives feedback and assigns the final grade. Returned at end of term."
+    },
+    {
+      "name": "Peer Group Interaction Assessment",
+      "type": "other",
+      "date_start": "2022-04-14",
+      "date_end": "2022-04-14",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": "Group members assess themselves and peers on quality and frequency of feedback. Returned at end of term."
+    }
+  ],
+  "notes": "All course components delivered remotely until further notice. No required synchronous class meetings; weekly materials posted on myCourses each Monday, with assignments typically due Sundays. Late work penalized 2% per day, including weekends; work more than 14 days late is not accepted, with exceptions possible by email with the instructor. Alternate instructor email listed: egpowell@gmail.com. Week 9 (Mar. 2) is a reading break with no class."
+}

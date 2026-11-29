@@ -1,0 +1,91 @@
+{
+  "syllabus_id": "K38",
+  "course": {
+    "code": "PSYC332",
+    "title": "Introduction to Personality",
+    "credits": 3,
+    "university": "McGill"
+  },
+  "term": {
+    "name": null,
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Mon"
+      ],
+      "start_time": "14:35",
+      "end_time": "17:25",
+      "location": "McIntyre 522"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Richard Koestner",
+      "email": null,
+      "office": "2001 McGill College Avenue RM 1456",
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "James Avery",
+      "email": null,
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Xiaoyan Fang",
+      "email": null,
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Josephine Levy",
+      "email": null,
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": "2025-10-20",
+      "date_end": "2025-10-20",
+      "time": "14:35",
+      "weight": 50,
+      "flag": null,
+      "note": "Covers the McAdams book up to the end of chapter 5. Students with a verifiable conflict or medical excuse can take a make-up midterm on Oct 27 at McIntyre 522, 4:35 PM to 5:55 PM."
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": "Covers the final 6 lectures and the second half of the McAdams book. Not cumulative."
+    },
+    {
+      "name": "Psychology Department Subject Pool participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": "optional",
+      "note": "Earn up to two points, added to the final course grade, by participating in experiments. Weight is points, not a percentage."
+    }
+  ],
+  "notes": "Unofficial syllabus dated Sep 2, 2025. Textbook: Dan McAdams, The art and science of personality development (2015). Live lectures run approximately 2:25 to 4:30 each week; one 50-minute recorded lecture per week is posted on MyCourses on Wednesdays. Course is subject to change in extraordinary circumstances beyond the University's control."
+}
