@@ -1,0 +1,95 @@
+{
+  "syllabus_id": "K24",
+  "course": {
+    "code": "COMM 298",
+    "title": "Introduction to Finance",
+    "credits": 3,
+    "university": "UBC"
+  },
+  "term": {
+    "name": "2023W1 (January-April 2024)",
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": "2024-01-08",
+    "end_date": "2024-04-12",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    },
+    {
+      "type": "lecture",
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Dr. Ruth Freedman",
+      "email": "ruth.freedman@sauder.ubc.ca",
+      "office": "HA 879",
+      "office_hours": "Tue 11:00-13:30; Wed 12:30-14:00"
+    },
+    {
+      "role": "instructor",
+      "name": "Darren Degraaf",
+      "email": "darren.degraaf@sauder.ubc.ca",
+      "office": "DL 424",
+      "office_hours": "Fri 10:00-13:00"
+    },
+    {
+      "role": "TA",
+      "name": null,
+      "email": null,
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": "2024-03-02",
+      "date_end": "2024-03-02",
+      "time": "19:00",
+      "weight": 40,
+      "flag": null,
+      "note": "Saturday, March 2, 2024, 7:00pm to 9:00pm. In person on campus; requires a laptop with Lockdown Browser. Required to pass."
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": "Date and location will be scheduled by the Registrar. Required to pass; the exam average (0.5 midterm plus 0.5 final) must be at least 38%. Flag: no date."
+    },
+    {
+      "name": "Assignments (two group cases)",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Group Project I presentations: Feb 12 (Mon section) or Feb 13 (Tue section). Group Project II presentations: Apr 10 (Mon/Wed) or Apr 11 (Tue/Thu). Each case has an Excel-based part and a class presentation; the syllabus does not split the 20% between them. Mandatory peer evaluations; missed or late assignments get no marks. Flag: date depends on section."
+    }
+  ],
+  "notes": "Two instructors: Dr. Ruth Freedman teaches sections 201, 202, 206 and 207; Darren Degraaf teaches 203, 204 and 205. The syllabus gives two class schedules (Mon/Wed and Tue/Thu) without saying which section follows which, so both are recorded as lecture meetings. Class times and rooms are on Canvas, so they are null. Classes are cancelled Feb 19-23 (midterm break) and on Easter Monday (Apr 1 or Apr 2 by schedule). To pass, the overall weighted average must be at least 50%, and both exams are required to pass. Generative AI is permitted only where the instructor specifies it. The midterm end time is taken from the syllabus's due text (9:00pm). Weights total 100."
+}
