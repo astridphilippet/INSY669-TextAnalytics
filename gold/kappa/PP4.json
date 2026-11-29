@@ -1,0 +1,73 @@
+{
+  "syllabus_id": "PP4",
+  "course": {
+    "code": "EBC4181",
+    "title": "Entrepreneurial Finance",
+    "credits": null,
+    "university": "Maastricht"
+  },
+  "term": {
+    "name": "Period 2",
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": "2025-10-28",
+    "end_date": "2025-12-12",
+    "date_format": "dmy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Tue",
+        "Fri"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [],
+  "deliverables": [
+    {
+      "name": "Attendance, participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Case 1",
+      "type": "assignment",
+      "date_start": "2025-11-17",
+      "date_end": "2025-11-17",
+      "time": "23:59",
+      "weight": 15,
+      "flag": null,
+      "note": "equally weighted average of the two cases handed in. In case you fail the cases, no resit is offered."
+    },
+    {
+      "name": "Case 2",
+      "type": "assignment",
+      "date_start": "2025-12-09",
+      "date_end": "2025-12-09",
+      "time": "23:59",
+      "weight": 15,
+      "flag": null,
+      "note": "equally weighted average of the two cases handed in. In case you fail the cases, no resit is offered. When it comes to case 2, we split the case over two sessions. The complete case solution is due on Tuesday 09-12 at 23:59 (after the tutorial). On Tuesday 09-12, all subgroups will present their solutions for about 10 minutes, and the remaining groups are expected to discuss how the outcomes are tackled."
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": "2025-12-15",
+      "date_end": "2025-12-19",
+      "time": null,
+      "weight": 50,
+      "flag": "tentative",
+      "note": "Your examination will take place on any day in the period between 15 and 19 December 2025. In case you fail the exam, a resit will be offered during the resit period for the courses of period 2: between 7 and 10 April 2026. In case you fail the cases, no resit is offered"
+    }
+  ],
+  "notes": "In order to pass the course you will have to achieve at least a grade of 5.5 in each of the three graded categories above. Failing one of the three categories will result in failing the course. In this case, your exam grade will be your final course grade."
+}

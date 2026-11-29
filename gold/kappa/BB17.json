@@ -1,0 +1,80 @@
+{
+  "syllabus_id": "BB17",
+  "course": {
+    "code": "FDSC 251",
+    "title": "Food Chemistry I",
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Winter",
+    "year": 2023,
+    "year_inferred": true,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "start_time": "11:35",
+      "end_time": "12:55",
+      "location": "CC163"
+    },
+    {
+      "type": "lab",
+      "days": [
+        "Tue"
+      ],
+      "start_time": "14:30",
+      "end_time": "17:30",
+      "location": "MSB-031"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Dr. Ashraf A. Ismail",
+      "email": "Ashraf.Ismail@mcgill.ca",
+      "office": "MS3-068",
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm Exam",
+      "type": "exam",
+      "date_start": "2023-02-21",
+      "date_end": "2023-02-21",
+      "time": "14:30",
+      "weight": 30,
+      "flag": null,
+      "note": "Centennial Center (ballroom)"
+    },
+    {
+      "name": "Laboratory reports",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": "recurring",
+      "note": "dates not in syllabus"
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 55,
+      "flag": null,
+      "note": "dates not in syllabus"
+    }
+  ],
+  "notes": null
+}
