@@ -22,4 +22,5 @@ matplotlib
 jupyter
 streamlit
 
-# LLM client: Alek adds the package for whichever LLM API the team uses.
+# LLM client
+anthropic
