@@ -1,0 +1,22 @@
+{
+  "course": {"code": "BCS 450", "title": "Business Technology and Analytics Capstone Project", "credits": null, "university": "Bishop's University"},
+
+  "term": {"name": null, "start_date": null, "end_date": null},
+
+  "meetings": [
+    {"type": null, "days": ["Mon", "Wed"], "start_time": "13:00", "end_time": "14:30", "location": "NIC 315"}
+  ],
+
+  "people": [
+    {"role": "instructor", "name": "Dr. Hafid Agourram", "email": "Hafid.agourram@ubishops.ca", "office": "Hamilton 218", "office_hours": "Wed 10:00-12:00"},
+    {"role": "TA", "name": null, "email": null, "office": null, "office_hours": null}
+  ],
+
+  "deliverables": [
+    {"name": "Project proposal report and presentation", "type": "project", "due_date": null, "due_time": null, "due_raw": "Oral Presentation of Formal Proposal at end of week 6. Submit the proposal report including the literature review (at least 5 pages)", "weight": 20},
+    {"name": "Project progress report and presentation", "type": "project", "due_date": null, "due_time": null, "due_raw": "Presentation of Progress Report at end of week 10", "weight": 20},
+    {"name": "Final project report and presentation", "type": "project", "due_date": null, "due_time": null, "due_raw": "Oral Presentation of Final Report at end of week 12. Submit written final report at end of week 14", "weight": 60}
+  ],
+
+  "notes": "Deadlines are given only as course weeks, so due_date is null for all items. Teams of three students. The written final report must be at least 20 pages. Generative AI tools need instructor approval before any use in class activities or assessments. Meeting type (lecture, lab, etc.) is not named in the syllabus, so it is null. Weights total 100."
+}
