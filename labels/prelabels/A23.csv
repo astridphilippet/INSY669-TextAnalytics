@@ -1,0 +1,294 @@
+block_id,text,llm_label,label,notes
+A23_0001,BMK 440,other,,
+A23_0002,Marketing Analytics,other,,
+A23_0003,Winter 2025,other,,
+A23_0004,INSTRUCTOR AND CONTACT INFORMATION,other,,
+A23_0005,"Instructor: Hamid Shirdastian, PhD E-mail: [EMAIL]",contact information,,
+A23_0006,Phone: (819)822-9600 Ext 2138 Office: H – 215,contact information,,
+A23_0007,Class Time,other,,
+A23_0008,"Office Hours: Thu 6:00 PM–7:00 PM Tue, Thu 7:00 PM – 8:29 PM",contact information,,
+A23_0009,and,other,,
+A23_0010,"Nicolls, Room 111",other,,
+A23_0011,Location:,other,,
+A23_0012,COURSE DESCRIPTION,other,,
+A23_0013,"In a world swamped with data, making informed business decisions is more crucial than ever.",other,,
+A23_0014,Mastering the art of analytics is not just an added skill but a necessity for professionals across all,other,,
+A23_0015,industries. Recognizing the right methodologies and adopting sound techniques is imperative to,other,,
+A23_0016,achieve the desired research objectives.,other,,
+A23_0017,This comprehensive course will change the way you think about data and its role in marketing and,other,,
+A23_0018,"decision making. Businesses, governments, and individuals create massive amounts of data as a",other,,
+A23_0019,"byproduct of their activities. Increasingly, decision-makers and systems rely on intelligent",other,,
+A23_0020,"technology to analyze data systematically and ultimately improve decision-making. In many cases,",other,,
+A23_0021,automating analytical and decision-making processes is necessary because of the volume of data,other,,
+A23_0022,and the speed with which new data are generated.,other,,
+A23_0023,In this course you will learn how data analysis technologies can be used to improve marketing,other,,
+A23_0024,"decision-making. The fundamental principles and techniques of data analytics are emphasized, and",other,,
+A23_0025,"real-world examples and cases are explored to place data analytics techniques in context, develop",other,,
+A23_0026,"data-analytic thinking, and illustrate that proper application is as much an art as it is a science. In",other,,
+A23_0027,"addition, we will work “hands-on” with data analytics software.",other,,
+A23_0028,"Upon completing the course, students will master conducting professional-level analysis and",other,,
+A23_0029,"assessing the value of others' analysis. They will become confident and competent professionals,",other,,
+A23_0030,making well-informed decisions based on solid analytics in today's complex business world.,other,,
+A23_0031,All authorized course material is posted on BMK 440 Moodle page and cannot be redistributed without the prior consent of the instructor.,other,,
+A23_0032,Evaluation Component | Due Date | Value,other,,
+A23_0033,Participation and in-Class Activities | Each session | 24%,participation,,
+A23_0034,Assignments | W3 and W7 | 6%,assignment,,
+A23_0035,Quizzes | W5 and W12 | 15%,exam,,
+A23_0036,Mid-Term Examination | W8 | 20%,exam,,
+A23_0037,Group Project | Final Exam Date | 25%,assignment,,
+A23_0038,Certifications (Hootsuite Platform and Google Analytics) | W10 and W11 | 10% + 15% Extra Course Credit*,assignment,,
+A23_0039,LEARNING OUTCOMES,other,,
+A23_0040,"Upon succeeding in this course, students will be able to complete the following tasks:",other,,
+A23_0041,✓ Approach marketing challenges analytically. You also will learn to think carefully and,other,,
+A23_0042,"systematically about whether and how data can improve marketing outcomes, and to make",other,,
+A23_0043,"better-informed decisions for marketing campaigns, personalization, and selling.",other,,
+A23_0044,✓ Interact competently on the topic of data analytics for business intelligence. Your foundation,other,,
+A23_0045,"on the basics of marketing data analytics processes, algorithms, and systems will be sufficient",other,,
+A23_0046,"to interact intelligently with business managers, expert data scientists, and consultants.",other,,
+A23_0047,✓ Execute hands-on experiences analyzing data using a tool-box approach (knowing multiple,other,,
+A23_0048,"tools to explore and answer a marketing challenge). In addition, you will be prepared to",other,,
+A23_0049,follow up on business ideas or opportunities you encounter.,other,,
+A23_0050,"✓ Apply emerging analytics methods such as text mining, network analysis, and web analytics",other,,
+A23_0051,to prepare yourself for optimized decision-making.,other,,
+A23_0052,COURSE MATERIALS AND READINGS,other,,
+A23_0053,Optional books,reading,,
+A23_0054,"1. Essentials of Marketing Analytics ISE (2024 Release ISE Edition) by Joseph F. Hair, Dana E.",reading,,
+A23_0055,"Harrison, Haya Ajjan - McGraw Hill",reading,,
+A23_0056,2. Marketing Metrics (4th Edition) by Neil BendlePaul W. FarrisPhillip PfeiferDavid Reibstein -,reading,,
+A23_0057,Pearson FT Press,reading,,
+A23_0058,✓ Harvard Business Publishing Education (HBPE): A/B Testing Tool + W12 articles,reading,,
+A23_0059,Coding platform,other,,
+A23_0060,Google Colab,other,,
+A23_0061,It is not necessary to have prior knowledge of Python coding in order to use Google Colab.,other,,
+A23_0062,The platform provides a user-friendly interface that allows users to write and execute code,other,,
+A23_0063,without needing to know the details of the Python language.,other,,
+A23_0064,COURSE EVALUATION,other,,
+A23_0065,The assessment and grading system are intended to reflect student learning and performance.,other,,
+A23_0066,* The potential extra course credit goes towards the exams (quizzes and mid-term). It might work for other components at the instructor’s discretion.,policy,,
+A23_0068,1. Participation and in-Class Activities (24%),participation,,
+A23_0069,"Students will be evaluated on their attendance, their participation in class discussions, and their",participation,,
+A23_0070,performance in in-class exercises. Every student is expected and encouraged to participate,participation,,
+A23_0071,"regularly in lectures, class discussions, etc., as requested by the instructor. A substantial amount of",participation,,
+A23_0072,the benefits of the course are dependent on your willingness to present your viewpoint and actively,participation,,
+A23_0073,"participate in extending others' ideas. For this reason, you must be prepared for every class by",participation,,
+A23_0074,"reading the course material, and articles and watching the videos. Each session, a group of students",participation,,
+A23_0075,should present to the class the assigned articles and videos and be the facilitator for related,participation,,
+A23_0076,"discussions (for week 1, everyone should be ready to give their viewpoints).",participation,,
+A23_0077,2. Assignments (6%),assignment,,
+A23_0078,"Besides in-class activities, which will be mostly done in groups, there are two individual",assignment,,
+A23_0079,assignments (each 3%).,assignment,,
+A23_0080,3. Quizzes (15%),exam,,
+A23_0081,Two quizzes assess students' understanding of the material. They will provide immediate feedback,exam,,
+A23_0082,"to students on their performance, allowing them to make adjustments and improve their",other,,
+A23_0083,understanding of the material.,other,,
+A23_0084,"Dates and materials: Quiz 1 on Week 5 (Feb 11) from W1 to W5 (Feb 6) inclusively, and Quiz 2 on",exam,,
+A23_0085,Week 12 (Apr 8) from W9 to W12 (Apr 3) inclusively.,exam,,
+A23_0086,4. Mid-Term Examination (20%),exam,,
+A23_0087,"The midterm exam will be held on W8 (Feb 27), and it includes multiple-choice questions as well as",exam,,
+A23_0088,"true/false questions. It covers the materials covered from W1 to W7, inclusively.",exam,,
+A23_0089,5. Group Project (25%),assignment,,
+A23_0090,You will work in teams on the assigned case to help address your client’s analytics objective. The,assignment,,
+A23_0091,project could provide students with hands-on experience in applying Marketing Analytics to real-,assignment,,
+A23_0092,world business challenges and opportunities.,assignment,,
+A23_0093,1. Understanding of Marketing Analytics Concepts: Did the group demonstrate a strong,assignment,,
+A23_0094,understanding of the key concepts and methodologies related to marketing and its business,assignment,,
+A23_0095,applications?,assignment,,
+A23_0096,"2. Data Analysis and Interpretation: Did the group appropriately analyze raw data, and",assignment,,
+A23_0097,interpret the data accurately?,assignment,,
+A23_0098,3. Creativity and Originality in Problem Solving: Did the group come up with original and,assignment,,
+A23_0099,creative ideas for solving business problems or identifying new opportunities using the,assignment,,
+A23_0100,analysis conducted?,assignment,,
+A23_0101,4. Presentation Skills: Did the group effectively communicate their ideas and findings through,assignment,,
+A23_0102,"the presentation, using clear and concise language and appropriate visual aids?",assignment,,
+A23_0103,"5. Teamwork and Collaboration: Did the group work effectively as a team, dividing tasks and",assignment,,
+A23_0104,"responsibilities appropriately, and demonstrating strong collaboration skills?",assignment,,
+A23_0106,Here are the five phases of the project:,assignment,,
+A23_0107,"I. Form the Team and Purchase the Case: Form a team of 4 members, purchase the",assignment,,
+A23_0108,assigned case via the course pack. (Due week 3),assignment,,
+A23_0109,Harvard Business Publishing Education (HBPE): List of the Cases for the Final Project,assignment,,
+A23_0110,II. Understand Analysis Objective and Conduct Preliminary Data Analysis: Establish the,assignment,,
+A23_0111,analysis plan and objectives that aligns with the case content. Engage in a thorough,assignment,,
+A23_0112,examination of the case and dataset. This will help you understand the case and the specific,assignment,,
+A23_0113,business problem your group aims to solve. (Due week 6),assignment,,
+A23_0114,"Group Project Midterm Evaluations: On week 8, we have time to work on the project in the class.",presentation,,
+A23_0115,Be prepared for a 10-min group presentation of where your project is and where it is heading to.,presentation,,
+A23_0116,"III. Execute Analysis Plan and Analyze Results: Execute the analysis plan, analyze the data,",assignment,,
+A23_0117,including cleaning the data and interpreting the results. (Due week 11),assignment,,
+A23_0118,IV. Develop Report and Prepare Presentation: Develop a comprehensive presentation,assignment,,
+A23_0119,"report that includes an overview of the problem, a description of the data, an analysis of the",assignment,,
+A23_0120,"results, recommendations and conclusions. Be prepared to answer questions and discuss",assignment,,
+A23_0121,any important considerations encountered during the project. (Due Final Exam Date),assignment,,
+A23_0122,"Since a significant portion of your final grade is based on teamwork, you must be prepared to invest",participation,,
+A23_0123,"a considerable amount of time working effectively, efficiently, and diligently with your teammates.",participation,,
+A23_0124,A TEAM MEMBER EVALUATION form must be completed confidentially by each team member and,participation,,
+A23_0125,submitted individually to your professor as instructed by the end of presentation date. Please note,participation,,
+A23_0126,"that your final grade can be affected by this peer evaluation process, i.e. the assessment of your",participation,,
+A23_0127,overall contribution to the group’s performance as judged by your group members. Note that this is,participation,,
+A23_0128,"a team assignment, and your instructor will not accept individual work.",assignment,,
+A23_0129,6. Two Certifications (5% Each + Potential 15% Extra Course Credit*),assignment,,
+A23_0130,Google Analytics Certification: Learn the basic features of Google Analytics including how to,assignment,,
+A23_0131,"create an account, implement tracking code, analyze basic reports, and set up goals and campaign",assignment,,
+A23_0132,tracking. It has five sections (37 activities) and after each activity it has an assessment. If you pass,assignment,,
+A23_0133,"its main assessment by 80%, you’ll get your free certification (Due week 10) – 5 extra course credit",assignment,,
+A23_0134,bonuses if you obtain your certification by March 19.,assignment,,
+A23_0135,Google Analytics Academy -> Google Analytics Certification,assignment,,
+A23_0136,Hootsuite Platform Certification Course: Hootsuite is trusted by 16+ million users in 175+,assignment,,
+A23_0137,countries and is the industry standard for social media management. With the Hootsuite Platform,assignment,,
+A23_0138,"Certification Course, you’ll develop the skills to use core Hootsuite products to their full potential,",assignment,,
+A23_0139,"boosting the impact of your social media efforts, driving results, and proving your ROI. (Due week",assignment,,
+A23_0140,11). See the Appendix to see how to obtain its 5%. Hootsuite Platform Certification Course,assignment,,
+A23_0141,"- If you want to get your Hootsuite Platform Certification (10 extra course credit), you could",assignment,,
+A23_0142,pay $99 USD for the exam. You’ll have 60 minutes to complete the 50-question exam (The,assignment,,
+A23_0143,minimum passing grade for the exam is 75%. You can take the exam for free several times.,assignment,,
+A23_0145,"WEEK
+Date | TOPICS | READINGS/LECTURES | ARTICLES/VIDEOS | Assignments/
+Project/Quiz",course schedule,,
+A23_0146,"W1,
+Jan 9
+Jan 14 | Course Introduction
+Introduction to
+Marketing Analytics | Essentials of Marketing
+Analytics: Chapter 1 | Article:
+Forbes: Incorporating Data and
+Analytics into Your Marketing Plan",course schedule,,
+A23_0147,"W2,
+Jan 16
+Jan 21 | Data Visualization | Essentials of Marketing
+Analytics: Chapter 4
+Part I | Video:
+Marketing Study Guide: What's the
+Difference Between a Perceptual Map
+and a Positioning Map?",course schedule,,
+A23_0148,"W3,
+Jan 23
+Jan 28 | Regression Analysis | Essentials of Marketing
+Analytics: Chapter 5
+Part I | Article:
+HBR: Is Your Marketing Strategy Based
+on the Right Data? | Assignment 1
+Group project
+phase I",course schedule,,
+A23_0149,"W4,
+Jan 30
+Feb 4 | Cluster Analysis | Essentials of Marketing
+Analytics: Chapter 8 | Article:
+LinkedIn: K-Means Clustering and Its
+Applications",course schedule,,
+A23_0150,"W5,
+Feb 6
+Feb 11 | Market Basket
+Analysis | Essentials of Marketing
+Analytics: Chapter 9
+Part I | Article:
+HBR: Using Analytics to Align Sales
+and Marketing Teams | Quiz 1",course schedule,,
+A23_0151,"W6,
+Feb 13
+Feb 18 | Text Analysis | Essentials of Marketing
+Analytics: Chapter 10
+Part I | Article:
+LinkedIn: From Speech to Insights:
+The Value of the Human Voice | Group project
+phase II",course schedule,,
+A23_0152,"W7,
+Feb 20
+Feb 25 | Social Network
+Analysis | Essentials of Marketing
+Analytics: Chapter 11
+Part I | Video:
+Case Study Solution: Who is the Right
+Influencer? A Social Network Analysis | Assignment 2",course schedule,,
+A23_0153,"W8,
+Feb 27 | Midterm
+Group Project
+Midterm Evaluations | Group project
+updates",course schedule,,
+A23_0154,"Mar 4
+Mar 6 | No Class – Reading Week",course schedule,,
+A23_0155,"W8,
+Mar 11 | Group Project
+Midterm Evaluations | Group project
+updates",course schedule,,
+A23_0156,"W9,
+Mar 13
+Mar 18 | Customer Analytics | Marketing Metrics:
+Chapter 5 | Article:
+HBR: Using Analytics to Prevent
+Customer Problems Before They Arise",course schedule,,
+A23_0157,"W10,
+Mar 20
+Mar 25 | Digital Marketing
+Analytics (I) | Essentials of Marketing
+Analytics: Chapter 12 | Article:
+HBR: Setting Better Sales Goals with
+Analytics | Google Analytics
+Certification",course schedule,,
+A23_0158,COURSE SCHEDULE,course schedule,,
+A23_0159,Mar 25 Analytics,course schedule,,
+A23_0161,"Marketing Metrics:
+Chapter 11 | FORBES: The Role of Data Analytics in
+Digital Marketing",course schedule,,
+A23_0162,"W11,
+Mar 27
+Apr 1 | Digital Marketing
+Analytics (II) | Essentials of Marketing
+Analytics: Chapter 12
+Marketing Metrics:
+Chapter 11 | Videos:
+Hootsuite: Social Media Metrics You
+Should Know
+Inbound Explained: Avoid These 10
+Common Mistakes in Digital Marketing | Hootsuite
+Certification
+Group project
+phase III",course schedule,,
+A23_0163,"W12,
+Apr 3
+Apr 8 | Implementing
+Marketing Analytics
+in the Age of AI
+Course Overview | HBPU:
+Why Marketing
+Analytics Hasn't Lived
+Up to Its Promise
+Implementing
+Marketing Analytics | Article:
+Forbes: When Good Data Analytics Is
+Bad (And How To Stop It) | Quiz 2
+Group project
+phase IV (on the
+final exam date)",course schedule,,
+A23_0164,"Tuesday, January 21, 2025, Midnight – Last day to add/drop courses",other,,
+A23_0165,IMPORTANT: This schedule could change depending on the situation and pace of learning.,course schedule,,
+A23_0166,Always refer to Moodle for an updated schedule.,course schedule,,
+A23_0167,AI POLICY,policy,,
+A23_0168,"I encourage the use of Generative AI tools (text, audio, video, and image generation platforms and",policy,,
+A23_0169,"models), in this class as they are essential in the modern world. Some assignments will specifically",policy,,
+A23_0170,necessitate the use of these tools. I am available to assist with these tools during office hours or after,policy,,
+A23_0171,class.,policy,,
+A23_0172,"Please be mindful of the limitations of these tools, such as ChatGPT:",policy,,
+A23_0173,✓ Providing minimal effort prompts will result in low-quality responses. It is crucial to,policy,,
+A23_0174,carefully craft your prompts to obtain satisfactory outcomes. This will require effort and,policy,,
+A23_0175,practice.,policy,,
+A23_0176,"✓ Do not blindly trust the information it provides. For example, if ChatGPT provides a number",policy,,
+A23_0177,"or fact, it is your responsibility to verify its accuracy either through your own knowledge or",policy,,
+A23_0178,by consulting other reliable sources. You will be held accountable for any errors or,policy,,
+A23_0179,omissions provided by the tool. It is most effective when used for topics you are familiar,policy,,
+A23_0180,with.,policy,,
+A23_0181,✓ AI is a powerful tool that must be used responsibly and acknowledged appropriately. At the,policy,,
+A23_0182,"end of any assignment that utilizes AI, include a paragraph detailing the purpose for which",policy,,
+A23_0183,you used the AI and the prompts that were employed to obtain the results. Failure to do so,policy,,
+A23_0184,constitutes a violation of academic honesty policies.,policy,,
+A23_0185,✓ Use discernment when deciding whether this tool is suitable for a particular task or,policy,,
+A23_0186,situation. Do not use it if it is not appropriate for the case or circumstance.,policy,,
+A23_0188,RIGHTS & RESPONSIBILITIES,policy,,
+A23_0189,"Make sure you are familiar with your latest rights and responsibilities. For example, under",policy,,
+A23_0190,"Academic Rights and Responsibilities, it says: “it is the student’s RESPONSIBILITY to be aware of and",policy,,
+A23_0191,"to respect the principle of academic honesty and the rules against plagiarism, as well as the",policy,,
+A23_0192,intellectual property rights of others.”,policy,,
+A23_0193,APPENDIX: SAMPLES of HOOTSUITE CONFIRMATION & GOOGLE LEARNING PLATFORM,other,,
+A23_0194,Below are examples of the screenshots you need to take to obtain your Hootsuite,assignment,,
+A23_0195,"certification credit for the course – If you decide to take the exam, the official certification is",assignment,,
+A23_0196,sufficient.,assignment,,
+A23_0198,Here is also what you see in the learning platform for Google Analytics Certification. No need for,assignment,,
+A23_0199,screenshots as you will get your credit and its bonus by showing your official certificate.,assignment,,

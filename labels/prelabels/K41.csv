@@ -1,0 +1,296 @@
+block_id,text,llm_label,label,notes
+K41_0001,Personnel | Role | Office Hours,contact information,,
+K41_0002,"Dr. Anna Weinberg | Instructor | Tuesday, 3 PM – 4 PM,
+2001 McGill College, 1407",contact information,,
+K41_0003,"Annie Zhou | Graduate Teaching Assistant | Thursday, 3-4 PM,
+2001 McGill College, TBD",contact information,,
+K41_0004,"Devyn Riddle | Graduate Teaching Assistant | Monday, 9-10 AM,
+2001 McGill College, TBD",contact information,,
+K41_0005,"Alex Argiros | Graduate Teaching Assistant | Friday, 10 -11 AM,
+2001 McGill College, TBD",contact information,,
+K41_0006,"Connie Yun | Graduate Teaching Assistant | Wednesday, 11:45AM -
+12:45PM,
+2001 McGill College, TBD",contact information,,
+K41_0007,[EMAIL] We check this email frequently and will respond,contact information,,
+K41_0008,within 24 hours if the email is received on a weekday. We do not guarantee responses to emails,contact information,,
+K41_0009,"When we want to communicate with everyone in the class, we will post an announcement o",other,,
+K41_0010,"MyCourses, so make sure you check the announcements section. In addition to course content,",other,,
+K41_0011,the MyCourses page has information on things like getting into clinical psychology graduate,other,,
+K41_0012,"school, getting into a research lab, and tips on note-taking and studying.",other,,
+K41_0013,PSY 337 – Introduction to Psychopathology,other,,
+K41_0014,Winter 2026,other,,
+K41_0015,"Communicating with Professor, TAs, and TEAM assistants: Please email us at",contact information,,
+K41_0016,s,contact information,,
+K41_0017,"sent to other addresses. When writing to us, use a salutation, introduce yourself, explain the",contact information,,
+K41_0018,"purpose of your email, ask questions as clearly as possible, and please be polite.",contact information,,
+K41_0019,"Required Text: Craighead, W.E., Miklowitz, D.J., & Craighead, L.W. (2017).",reading,,
+K41_0020,"Psychopathology: History, Diagnosis, and Empirical Foundations (3rd Ed.). Hoboken, NJ:",reading,,
+K41_0021,Wiley.,reading,,
+K41_0022,Available online via library E-Book:,reading,,
+K41_0023,https://mcgill.on.worldcat.org/oclc/971493687,reading,,
+K41_0024,See also additional article readings following the course outline and on MyCourses.,reading,,
+K41_0025,Meetings and Format: We will meet Tuesdays and Thursdays from 1:05 to 2:25 PM in McMed,other,,
+K41_0026,"522. Course meetings will be primarily lecture format, although there will be demonstrations and",other,,
+K41_0027,video examples of abnormal behavior and treatment techniques. Material will be presented in,other,,
+K41_0028,"class that is not covered in the readings. Likewise, content will be presented in the readings that",other,,
+K41_0029,"is not covered in class. In order to do well on the exams, it will be necessary to attend class",other,,
+K41_0030,diligently and keep abreast of the readings.,other,,
+K41_0031,This class is intended to provide an overview of major topics in the scientific study of clinical,other,,
+K41_0032,"psychology. Typically, we will cover diagnosis and classification, epidemiology, course, and the",other,,
+K41_0033,"genetic, neurobiological, and psychosocial factors implicated in the etiology, pathogenesis, and",other,,
+K41_0035,maintenance of various psychological disorders.,other,,
+K41_0036,Assessments:,other,,
+K41_0037,Midterm: We will have two midterms. These midterms will cover material from both the,exam,,
+K41_0038,lectures and the readings and will consist of approximately 50 multiple choice questions.,exam,,
+K41_0039,Each midterm will be worth 20% of your final grade.,exam,,
+K41_0040,One of the following three assignments: Design a research study; Psychoeducational,assignment,,
+K41_0041,two-minute video; Identify mental health misinformation online and rebut it (using data!).,assignment,,
+K41_0042,More information about these assignments on MyCourses. This assignment will be worth,assignment,,
+K41_0043,20% of your final grade.,assignment,,
+K41_0044,Peer Review of someone else’s special project. This assignment will be worth 5% of your,participation,,
+K41_0045,final grade.,participation,,
+K41_0046,Final: There will be a cumulative final. The final will cover material from both the,exam,,
+K41_0047,lectures and the readings from the whole semester. The final will be worth 35% of your,exam,,
+K41_0048,"total grade, unless you miss midterms, as noted above. The date of the final exam will be",exam,,
+K41_0049,set by the university. More information about the final will be forthcoming.,exam,,
+K41_0050,Rescheduling or Makeups: There will not be makeup exams in this course. If you miss one,policy,,
+K41_0051,"exam, the weight of that exam will be shifted to the final. If you miss BOTH midterm exams, the",policy,,
+K41_0052,weight of both exams will be added to the weight of the final exam (for a final exam worth 75%,policy,,
+K41_0053,of your grade). You do not have to provide Dr. Weinberg documentation for missing exams. This,policy,,
+K41_0054,policy is put in place because life can include unexpected incidents that are difficult and/or,policy,,
+K41_0055,"painful to document (e.g., the death of a family member, sexual assault)—in this way, students",policy,,
+K41_0056,experiencing these events can miss an exam without the additional stress of obtaining,policy,,
+K41_0057,documentation.,policy,,
+K41_0058,Students may request one two-day extension for either the project proposal or final project.,policy,,
+K41_0059,"Projects that are turned in late will still be accepted, but will be subject to a 5-percentage-points-",policy,,
+K41_0060,"per-day penalty (e.g., a project that is turned in on the 18th that would have gotten an 85% will",policy,,
+K41_0061,"now get an 80%, the same project turned in on the 19th would now get a 75%, etc).",policy,,
+K41_0062,"If you miss the final exam for a valid and officially documented reason, you must receive",policy,,
+K41_0063,permission to apply for a deferred exam. Permission is granted only by the Associate Dean,policy,,
+K41_0064,(Student Affairs) of your faculty.,policy,,
+K41_0065,EXTRA CREDIT OPPORTUNITIES:,other,,
+K41_0066,Optional library workshop on conducting a literature review (must be completed before,other,,
+K41_0067,February 26):,other,,
+K41_0068,You may earn 1% extra credit to your final grade by attending an online workshop led by science,other,,
+K41_0069,"librarians on how to conduct a literature review, and how to identify credible peer-reviewed",other,,
+K41_0070,sources. We will post more information on the schedule for these workshops as they become,other,,
+K41_0071,available.,other,,
+K41_0072,Optional Psychology Department Participant Pool participation:,other,,
+K41_0074,You may earn up to 2% extra credit to your final grade by participating in research through the,other,,
+K41_0075,McGill Psychology Department Participant Pool. Please,other,,
+K41_0076,see https://www.mcgill.ca/psychology/files/psychology/student_faq.pdf for further,other,,
+K41_0077,information. All questions/concerns about this credit should be addressed to the participant pool,other,,
+K41_0078,TA ([EMAIL]).,contact information,,
+K41_0079,Exam Procedures:,other,,
+K41_0080,During the exam: Students must remain in their seats for at least one hour after the start of the,policy,,
+K41_0081,"exam, and may not enter after an hour has passed.",policy,,
+K41_0082,Use of notes. No books or notes will be allowed at any time during the exams. You may use a,policy,,
+K41_0083,"translation dictionary; however, the individual(s) administering the exam reserve(s) the right to",exam,,
+K41_0084,"inspect your dictionary. Laptops, cell phones, and electronic devices must be stowed and remain",exam,,
+K41_0085,"off during the exam. If you need to ask a question, please stay in your seat and raise your hand,",exam,,
+K41_0086,and Dr. Weinberg or one of the teaching assistants will come and assist you.,exam,,
+K41_0087,"Plagiarism/cheating. McGill University values academic integrity. Therefore, all students must",policy,,
+K41_0088,"understand the meaning and consequence of cheating, plagiarism, and other academic offences",policy,,
+K41_0089,under the Code of Student Conduct and Disciplinary Procedures (see,policy,,
+K41_0090,www.mcgill.ca/students/srr/hones/ for more information). Cases of suspected cheating will be,policy,,
+K41_0091,reported to the Disciplinary Officer for your faculty and may result in a score of 0 on the exam or,policy,,
+K41_0092,"paper, failure of the course, or suspension or expulsion from the university.",policy,,
+K41_0093,"Use of AI: You may use generative artificial intelligence tools (e.g., ChatGPT, Gemini, Claude,",policy,,
+K41_0094,etc.) for learning and practicing the concepts in this course. These tools may NOT be used for,policy,,
+K41_0095,completing the special assignments in this course for the following reasons:,policy,,
+K41_0096,This whole assessment task requires students to demonstrate human knowledge and skill,policy,,
+K41_0097,acquisition without the assistance of AI. Recall that submitting AI-created work as one’s own,policy,,
+K41_0098,"is, fundamentally, dishonest. Many of you are in this class because you aspire to careers in",policy,,
+K41_0099,"mental health professions. Because of this, one of my top priorities in this class is to graduate",policy,,
+K41_0100,individuals of character who have a strong sense of ethics and can perform admirably in their,policy,,
+K41_0101,"chosen discipline, and who have mastered the material in this class of their own accord.",policy,,
+K41_0102,"Students are not permitted to take notes or photographs during exam review sessions, nor are",exam,,
+K41_0103,photographs or notes permitted during any exam itself.,exam,,
+K41_0104,Pre-Exam Review sessions: Two one-hour review sessions will be scheduled prior to the,other,,
+K41_0105,midterms and the final exam. These review sessions will be held online. Students must submit,other,,
+K41_0106,questions to the TEAM assistants prior to the review.,other,,
+K41_0107,"Post-Exam Reviews: After the midterm, the TAs will schedule exam review sessions to allow",other,,
+K41_0108,"you to review your exam. If you believe the question was scored incorrectly, tell the TAs, and",other,,
+K41_0109,"the TAs will let Professor Weinberg know, and she will investigate.",other,,
+K41_0110,Intellectual Property and distribution of material without permission: Instructor generated,policy,,
+K41_0111,"course materials (e.g., handouts, lecture slides, summaries, exam questions, etc.) are protected by",policy,,
+K41_0112,law and may not be copied or distributed in any form or in any medium without explicit,policy,,
+K41_0114,"distribute, share in any public domain, or sell material from this course. Additionally, non-",policy,,
+K41_0115,"authorized course materials (e.g., notes from other students, material from third-party",policy,,
+K41_0116,"websites) may not be accurate, relevant, or timely. The best bet is to watch lectures, take your",policy,,
+K41_0117,"own notes, and ask the instructor and/ or TAs your questions. Note: This does NOT mean you",policy,,
+K41_0118,should not share your notes with individual students from the course. If you can stud,policy,,
+K41_0119,"together, all the better!",policy,,
+K41_0120,A | A- | B+ | B | B- | C+ | C | D | F (Fail),other,,
+K41_0121,100-85 | 84-80 | 79-75 | 74-70 | 69-65 | 64-60 | 59-55 | 54-50 | 49-0,policy,,
+K41_0122,permission of the instructor. Online dissemination of course materials may result in lecture notes,policy,,
+K41_0123,no longer being posted and class recordings being disabled. You may not make personal,policy,,
+K41_0124,recordings of the instructor or the lectures without explicit permission from the instructor to do,policy,,
+K41_0125,so. Note that infringements of copyright can be subject to follow up by the University under the,policy,,
+K41_0126,"Code of Student Conduct and Disciplinary Procedures. In other words, you are not permitted to",policy,,
+K41_0127,"Material: We will have in-depth discussions of psychiatric disorders, as well as experiences that",other,,
+K41_0128,"contribute to the onset and maintenance of psychological symptoms, including physical and",other,,
+K41_0129,"sexual abuse, and poverty. We will also have in-depth discussions of phenomena like suicide,",other,,
+K41_0130,"substance use, non-suicidal self-injury, eating disorders, and hallucinations. Always keep in",other,,
+K41_0131,mind that many people in the class will have personal experience with the material being,other,,
+K41_0132,discussed.,other,,
+K41_0133,Empiricism: This class is a scientific examination of psychopathology and its treatment. Many,other,,
+K41_0134,"individuals will have personal experience (themselves, their friends, or their family) with",other,,
+K41_0135,emotional and behavioral difficulties and the mental-health system. This experience may provide,other,,
+K41_0136,the impetus for taking this class or may (usefully) be the basis of general questions and,other,,
+K41_0137,"hypotheses. However, the goal of this course is not the processing of personal experience in a",other,,
+K41_0138,"public forum, and students are asked not to discuss their personal experiences with mental health",other,,
+K41_0139,during lectures. Please contact Prof. Weinberg if you find the course content personally,other,,
+K41_0140,"upsetting, or if you would like more information about mental health treatment at McGill or in",other,,
+K41_0141,the community more broadly.,other,,
+K41_0142,"Grading. 20% midterm exam one, 20% midterm exam two, 20% special assignment, 5% peer",policy,,
+K41_0143,"review, 35% final exam",policy,,
+K41_0144,Regrades. If you believe you have not received the grade you deserved on your special,policy,,
+K41_0145,"assignment, you may request a re-grade from the professor by no later than April 9th. Keep in",policy,,
+K41_0146,"mind that your grade could either increase OR decrease during the re-grade, and the grade given",policy,,
+K41_0147,by the professor is the final grade for that assignment—even if it is lower than the original grade.,policy,,
+K41_0148,The following grading scale will be used:,policy,,
+K41_0150,Rounding of percentages will follow standard scientific conventions to two decimal places. For,policy,,
+K41_0151,"example, a score of 84.50 would be rounded up to 85 and receive a grade of “A.” A score of",policy,,
+K41_0152,84.49 would round to 84 and receive an A-.,policy,,
+K41_0153,"At the end of the semester, some students may be tempted to contact me and ask for an unearned",policy,,
+K41_0154,"increase in grade, either on an assignment, exam, or in the overall course. Please keep in mind",policy,,
+K41_0155,that it is academically dishonest to ask for such increases. It would also be academically,policy,,
+K41_0156,"dishonest of me to offer such increases to individual students and not the entire class, as well as",policy,,
+K41_0157,"unfair. That said, please do take advantage of the opportunities for extra credit!",policy,,
+K41_0158,This syllabus is subject to change at the discretion of the instructor. Please ensure that your,other,,
+K41_0159,"contact information on MyCourses is correct, as Prof. Weinberg will communicate changes to",other,,
+K41_0160,the schedule via MyCourses and in class announcements.,other,,
+K41_0161,Other Policy Statements,other,,
+K41_0162,"1. In accord with McGill University’s Charter of Students’ Rights, students in this course",policy,,
+K41_0163,have the right to submit in English or in French any written work that is to be graded.,policy,,
+K41_0164,"2. Instructor-generated course materials (e.g., handouts, lecture slides, summaries, exam",policy,,
+K41_0165,"questions, etc.) are protected by law and may not be copied or distributed in any form or",policy,,
+K41_0166,in any medium without explicit permission of the instructor. Note that infringements of,policy,,
+K41_0167,copyright can be subject to follow up by the University under the Code of Student,policy,,
+K41_0168,Conduct and Disciplinary Procedures.,policy,,
+K41_0169,3. As the instructor of this course I endeavor to provide an inclusive learning environment.,policy,,
+K41_0170,"However, if you experience barriers to learning in this course, do not hesitate to discuss",policy,,
+K41_0171,"them with me and/or the Office for Students with Disabilities, 514- 398-6009",policy,,
+K41_0172,"4. In the event of extraordinary circumstances beyond the University’s control, the content",policy,,
+K41_0173,and/or evaluation scheme in this course is subject to change.,policy,,
+K41_0174,5. Computers are allowed during class for the sole purpose of taking notes and opening,policy,,
+K41_0175,"assigned journal articles to reference during discussions. Please do not use the internet,",policy,,
+K41_0176,"instant messaging, and/or email during class. Students suspected of or observed to",policy,,
+K41_0177,be using their computers inappropriately will be asked to leave the class and will not,policy,,
+K41_0178,be re-admitted without discussing the matter with me.,policy,,
+K41_0179,6. Cell phones are not permissible in class. Leave them turned off in your bag. If you have,policy,,
+K41_0180,"particular situations that require these devices, discuss with me ASAP",policy,,
+K41_0182,Date | Topic | Reading/ Assignment,course schedule,,
+K41_0183,"Tue., Jan.
+6 | Introduction/ Conceptual Models",course schedule,,
+K41_0184,"Thu., Jan.
+8 | Assessment, Classification, and Diagnosis | Chapter 1
+Start chapters 2-4; excepting
+treatment information (covered in
+Ch. 2, pp 90-95; Ch. 3, pp 157-
+165; Ch. 4, pp 229-234)",course schedule,,
+K41_0185,"Tue., Jan.
+13 | Research Methods in Psychopathology | Continue chapters 2-4",course schedule,,
+K41_0186,"Thu., Jan.
+15 | Anxiety Disorders | Chapters 2-4
+Panic Disorder Case Study",course schedule,,
+K41_0187,"Tue., Jan.
+20 | Anxiety Disorders (cont) | Chapters 2-4",course schedule,,
+K41_0188,"Thu., Jan.
+22 | Obsessive Compulsive Disorders | Chapter 5, excepting treatment
+information (pp. 276-280)
+OCD Case Study",course schedule,,
+K41_0189,"Tue., Jan.
+27 | Trauma-related disorders | Chapter 6; excepting treatment
+information (pp. 309-318)
+PTSD Case Study",course schedule,,
+K41_0190,"Thu., Jan.
+29 | Mood disorders | Chapters 7 & 8; excepting
+treatment information (Ch 7, pp
+377-383; Ch 8, pp 434-443)
+MDD Case Study",course schedule,,
+K41_0191,"Tue., Feb. | NO CLASS",course schedule,,
+K41_0192,"Thu., Feb. | Mood disorders | Chapters 7 & 8",course schedule,,
+K41_0193,5 | Bipolar Case Study,course schedule,,
+K41_0194,"Tue., Feb.
+10 | Mood disorders | Chapters 7 & 8",course schedule,,
+K41_0195,"Thu., Feb.
+12 | MIDTERM ONE",exam,,
+K41_0196,"Tue., Feb.
+17 | Stress and Psychopathology | O’Connor et al., 2021
+McLaughlin et al., 2021
+**UPLOAD PROJECT
+PROPOSAL FOR PEER
+REVIEW***",assignment,,
+K41_0197,"Thu., Feb.
+19 | Non-Suicidal Self-Injury and Suicide | Klonsky et al., (2016)",course schedule,,
+K41_0198,"Tue., Feb.
+24 | Personality Disorders | Wright et al., 2022
+***PROVIDE PEER REVIEW
+FOR ANOTHER STUDENT**",participation,,
+K41_0199,COURSE SCHEDULE,other,,
+K41_0201,"Thu., Feb.
+26 | Personality Disorders: Borderline Personality Disorder | Chapter 14; excepting treatment
+information (pp. 741-745)
+BPD Case Study
+**Final Date to attend a library
+workshop on lit reviews for
+extra credit**",course schedule,,
+K41_0202,"Tue., Mar.
+3 | READING WEEK",course schedule,,
+K41_0203,"Tue., Mar.",course schedule,,
+K41_0204,"Thu., Mar.",course schedule,,
+K41_0205,"Tue., Mar.
+10 | Personality Disorders: Psychopathy and Antisocial
+Personality Disorder ***GUEST LECTURE*** | Chapter 15; excepting treatment
+information (pp. 795-797)
+ASPD Case Study",course schedule,,
+K41_0206,"Thu., Mar.
+12 | Drug/ Substance Use and Abuse | Chapter 11; excepting treatment
+information (pp. 569-574)
+AUD Case Study",course schedule,,
+K41_0207,"Tue., Mar.
+17 | Drug/ Substance Use and Abuse | Chapter 11
+AUD Case Study
+**CLASS PROJECTS DUE***",assignment,,
+K41_0208,"Thu., Mar.
+19 | ADHD | Hinshaw, (2018)",course schedule,,
+K41_0209,"Tue., Mar.
+24 | MIDTERM TWO",exam,,
+K41_0210,"Thu., Mar.
+26 | Eating Disorders | Chapter 12; excepting treatment
+information (pp. 621-631)
+Bulimia Case Study",course schedule,,
+K41_0211,"Tue., Mar.
+31 | Schizophrenia | Chapter 10; excepting treatment
+information (pp. 529-532)
+Schizophrenia Case Study",course schedule,,
+K41_0212,"Thu., Apr.
+2 | Schizophrenia | Chapter 10; excepting treatment
+information (pp. 529-532)
+Schizophrenia Case Study",course schedule,,
+K41_0213,"Tue., Apr.
+7 | Schizophrenia | Chapter 10; excepting treatment
+information (pp. 529-532)
+Schizophrenia Case Study",course schedule,,
+K41_0214,"Thu., Apr.
+9 | Conclusion/ Wrap-up/ Review",course schedule,,
+K41_0216,dimensional models of early experience: Thinking clearly about concepts and,reading,,
+K41_0217,"categories. Perspectives on Psychological Science, 16(6), 1463-1472.",reading,,
+K41_0218,ADDITIONAL READING LIST,reading,,
+K41_0219,Stress and Psychopathology,reading,,
+K41_0220,"O'Connor, D. B., Thayer, J. F., & Vedhara, K. (2021). Stress and health: A review of",reading,,
+K41_0221,"psychobiological processes. Annual review of psychology, 72, 663-688.",reading,,
+K41_0222,"McLaughlin, K. A., Sheridan, M. A., Humphreys, K. L., Belsky, J., & Ellis, B. J. (2021). The value of",reading,,
+K41_0223,d,reading,,
+K41_0224,Non-Suicidal Self-Injury and Suicide,reading,,
+K41_0225,"Klonsky, E. D., May, A. M., & Saffer, B. Y. (2016). Suicide, suicide attempts, and suicidal",reading,,
+K41_0226,"ideation. Annual review of clinical psychology, 12, 307-330.",reading,,
+K41_0227,Personality,reading,,
+K41_0228,"Wright, A. G., Ringwald, W. R., Hopwood, C. J., & Pincus, A. L. (2022). It’s time to replace the",reading,,
+K41_0229,"personality disorders with the interpersonal disorders. American Psychologist, 77(9), 1085.",reading,,
+K41_0230,ADHD,reading,,
+K41_0231,"Hinshaw, S. P. (2018). Attention deficit hyperactivity disorder (ADHD): controversy, developmental",reading,,
+K41_0232,"mechanisms, and multiple levels of analysis. Annual review of clinical psychology, 14(1), 291-",reading,,
+K41_0233,316.,reading,,

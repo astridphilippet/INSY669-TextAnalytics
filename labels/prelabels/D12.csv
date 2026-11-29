@@ -1,0 +1,317 @@
+block_id,text,llm_label,label,notes
+D12_0001,Course outline: BUSA 693 ― Analytics and Solution Consulting Practicum,other,,
+D12_0002,2026-2027,other,,
+D12_0003,General information,other,,
+D12_0004,Section 075:,other,,
+D12_0005,"Summer: August 14 & 21, 11:35-12:55 ARMST 060",course schedule,,
+D12_0006,"Fall: Fridays, 11:35-12:55 ARMST 265",course schedule,,
+D12_0007,Winter: TBD,course schedule,,
+D12_0008,Section 076:,other,,
+D12_0009,Summer: August 14 & 21: 13:05-14:25 ARMST 060,course schedule,,
+D12_0010,"Fall: Fridays, 8:35-9:55 ARMST 265",course schedule,,
+D12_0011,Course co- and pre-requisites: Students must participate in all required courses in the MMA program as,other,,
+D12_0012,described in the course catalogue. Credit will be received only if both BUSA 693N1 and BUSA,other,,
+D12_0013,693N2 are successfully completed in a twelve-month period.,other,,
+D12_0014,Number of credits: 3 credits for BUSA693N1 and 3 credits for BUSA693N2 --- 6 credits total,other,,
+D12_0015,Instructor information,other,,
+D12_0016,"Jonathan Guzzo, Sessional Lecturer — Section 075",contact information,,
+D12_0017,Email: [EMAIL],contact information,,
+D12_0018,"Office location / office hours: Wednesday, 17:30-18:30 in August, Armstrong Interview Rooms",contact information,,
+D12_0019,"Joshua Slive, Associate Professor (Teaching) — Section 076",contact information,,
+D12_0020,Email: [EMAIL],contact information,,
+D12_0021,"Office location / office hours: Tuesday and Thursday, 13:00-14:00, Bronfman 330",contact information,,
+D12_0022,Course overview,other,,
+D12_0023,"Data science teams working with a dedicated client to solve data/analytics challenges, including building",other,,
+D12_0024,an analytically accurate and technically automated solution.,other,,
+D12_0025,Learning outcomes,other,,
+D12_0026,"By the end of this course, you will be able to integrate the knowledge acquired in your MMA courses",other,,
+D12_0027,"across the pillars of advanced statistics, technology, and business strategy and apply that knowledge to",other,,
+D12_0028,a complex real-world analytics problem. This includes being able to:,other,,
+D12_0029,"• Understand client needs and translate business problems into defined data challenges, bridging",other,,
+D12_0030,the gap between data science and actionable business strategy.,other,,
+D12_0031,"• Choose optimal modelling strategies, evaluating both AI and conventional approaches to find",other,,
+D12_0032,robust solutions.,other,,
+D12_0033,"• Architect technical solutions that are consistent, scalable and automated while remaining",other,,
+D12_0035,aligned with end-user needs.,other,,
+D12_0036,• Communicate clearly about your project to a range of stakeholders.,other,,
+D12_0037,• Demonstrate problem-solving dexterity by adapting to both internal (your own team) and,other,,
+D12_0038,external (your client and environment) challenges that inevitably arise in complex projects.,other,,
+D12_0039,Instructional methods,other,,
+D12_0040,Most of the learning in this course comes from your work with your team and your clients. You will have,other,,
+D12_0041,"support from your instructors and from experienced coaches, combined with in-class sessions.",other,,
+D12_0042,• Projects are scoped to require approximately 200 hours of work for each student across two,other,,
+D12_0043,semesters (around 7.5 hours per week for each student for two 13-week semesters).,other,,
+D12_0044,• In-class instruction will take 80 minutes per week. This will include instruction on frameworks to,other,,
+D12_0045,help carry out the project and presentations of your work-in-progress to your colleagues. In some,other,,
+D12_0046,"weeks, the class time will be used for drop-in consultation with the instructor.",other,,
+D12_0047,• You will be assigned an experienced coach to provide ongoing feedback and guidance on your,other,,
+D12_0048,project.,other,,
+D12_0049,Expectations for student participation,participation,,
+D12_0050,"Active engagement in all aspects of the course is essential to your success. In your work, you will need to",participation,,
+D12_0051,effectively balance three interrelated sets of responsibilities:,participation,,
+D12_0052,• Your responsibility to your instructor to achieve the academic requirements of the course,participation,,
+D12_0053,• Your responsibility to your client to produce a solution that has business value,participation,,
+D12_0054,• Your responsibility to your teammates to work effectively together,participation,,
+D12_0055,"To succeed, you must exhibit a high level of professionalism in all your interactions. This means treating",participation,,
+D12_0056,"others with respect, being actively engaged in discussions, being on-time and meeting deadlines. For",participation,,
+D12_0057,"meetings with people outside McGill, this also means being appropriately dressed (usually either",participation,,
+D12_0058,business dress or “business casual”).,participation,,
+D12_0059,In-class material will generally not be recorded since active participation is essential for achieving,participation,,
+D12_0060,learning outcomes.,,,
+D12_0062,Class | Description,course schedule,,
+D12_0063,"Aug 14 | Introduction to the capstone project: objectives, expectations and deliverables",course schedule,,
+D12_0064,Aug 21 | Project roles and group dynamics,course schedule,,
+D12_0065,"Sept 4 | Interacting with your client: professionalism, business communication, etiquette",course schedule,,
+D12_0066,Sept 11 | Project Management: Developing a Statement of Work and Project Plan,course schedule,,
+D12_0067,Sept 18 | Project Management: Agile,course schedule,,
+D12_0068,"Sept 25 | Governance, Risk and Responsible AI 1",course schedule,,
+D12_0069,"Oct 2 | Governance, Risk and Responsible AI 2",course schedule,,
+D12_0070,Oct 9 | Reading Week,course schedule,,
+D12_0071,Oct 16 | Drop-in consultation (BSRM Hackathon),course schedule,,
+D12_0072,Oct 23 | Design thinking introduction & quiz/exercise,course schedule,,
+D12_0073,Oct 30 | Meeting with team leaders,course schedule,,
+D12_0074,Nov 6 | Drop-in consultation,course schedule,,
+D12_0075,Nov 13 | How to prepare individual progress reports & quiz/exercise,course schedule,,
+D12_0076,Nov 20 | Drop-in consultation,course schedule,,
+D12_0077,Nov 27 | Meeting with team leaders,course schedule,,
+D12_0078,Dec 4 | How to prepare peer feedback presentations & quiz/exercise,course schedule,,
+D12_0079,Winter 1 | Meeting with team Leaders,course schedule,,
+D12_0080,Winter 2 | Peer feedback presentations,course schedule,,
+D12_0081,Winter 3 | Peer feedback presentations,course schedule,,
+D12_0082,Winter 4 | Peer feedback presentations,course schedule,,
+D12_0083,Winter 5 | Peer feedback presentations,course schedule,,
+D12_0084,Winter 6 | Meeting with team Leaders,course schedule,,
+D12_0085,Winter 7 | Business communications 1,course schedule,,
+D12_0086,Winter 8 | Business communications 2,course schedule,,
+D12_0087,Winter 9 | Return to Design Thinking,course schedule,,
+D12_0088,Winter 10 | Putting a value on a project,course schedule,,
+D12_0089,Winter 11 | Intellectual Property,course schedule,,
+D12_0090,Winter 12 | Drop-in consultation,course schedule,,
+D12_0091,Winter 13 | Drop-in consultation,course schedule,,
+D12_0092,Course content,other,,
+D12_0093,"Classes will be once per week, 80 minutes each. The following schedule is tentative and subject to",other,,
+D12_0094,change.,other,,
+D12_0096,Assessment | Date | Weight | Type,other,,
+D12_0097,Exercises | Throughout the year | 20% | Individual (in-class and take-home),assignment,,
+D12_0098,Statement of Work | November 6 | 5% | Group,assignment,,
+D12_0099,"Individual progress report 1 | December 11 | 15% | Individual, including peer
+evaluation",assignment,,
+D12_0100,Peer feedback presentations | January-February | 10% | Group,presentation,,
+D12_0101,"Individual progress report 2 | March | 15% | Individual, including peer
+evaluation",assignment,,
+D12_0102,"Final client presentation &
+Report (45+15 min) | April | 25% | Group, with peer evaluation, client
+evaluation, coach evaluation",presentation,,
+D12_0103,"Final Executive Presentation
+(15+10 min) | April | 10% | Group, with cross-group peer
+evaluation",presentation,,
+D12_0104,Rubric,other,,
+D12_0105,"A (85%) | Concisely integrates the material presented in class in a clear and well-structured
+format. Shows how it can be effectively applied to improve the student’s capstone
+project. Displays creativity in making connections between different subjects and
+bringing in experience from outside the course.",other,,
+D12_0106,"A- (80%) | Concisely demonstrates a good understanding of the class material and links it to the
+student’s capstone project in a way that may be useful.",other,,
+D12_0107,"B+ (75%) | Reflects the class material and talks about the capstone project but either i) is poorly
+structured or over-long, or ii) doesn’t make strong connections with the material",other,,
+D12_0108,"B (70%) | Reflects the class material and talks about the capstone project but both i) is poorly
+structured or over-long, and ii) doesn’t make strong connections with the material",other,,
+D12_0109,"B- (65%) | Displays only a partial understanding of the class material. Difficult to understand the
+main messages. Little or no link to capstone project.",other,,
+D12_0110,<65% | Little understanding or integration of class material evident.,other,,
+D12_0111,Assessment,other,,
+D12_0112,A final mark is assigned at the end of the Winter 2027 semester for the entire 6-credit course.,policy,,
+D12_0113,Exercises,other,,
+D12_0114,Students are expected to attend all classes. Most classes will include short in-class exercises taking,assignment,,
+D12_0115,"around 10 minutes, reflecting on the material presented and applying it to your project work. There will",assignment,,
+D12_0116,be between 5 and 10 of these exercises during the year and they will not be pre-announced. Your lowest,assignment,,
+D12_0117,mark in each semester will be excluded. No make-up exercises will be provided.,assignment,,
+D12_0118,Statement of Work and Project Plan,other,,
+D12_0119,Groups will develop a Statement of Work followed by a Project Plan during the Fall Semester. These are,other,,
+D12_0120,"crucial elements in establishing clear communication between students, clients, coaches and instructors.",other,,
+D12_0122,We will spend time in class developing templates for these documents and understanding what makes,other,,
+D12_0123,them effective.,other,,
+D12_0124,Individual Progress Reports,other,,
+D12_0125,"Students will submit two progress reports, 3 to 5 pages each. These reports will focus on the student’s",assignment,,
+D12_0126,"own work, but will put it in the context of the broader project and identify challenges and risks to the",assignment,,
+D12_0127,success of the project. Students will also be asked to evaluate the contribution of their peers to the,assignment,,
+D12_0128,ongoing success of the project and this evaluation will be taken into account in the individual progress,assignment,,
+D12_0129,report marks. One class will be devoted to discussing the content of this report and expectations for its,assignment,,
+D12_0130,content.,assignment,,
+D12_0131,Peer Feedback Presentations,other,,
+D12_0132,"Groups will present their project, current progress and plans to their peers in-class. Presentations will be",presentation,,
+D12_0133,a maximum of 15 minutes long followed by 5-10 minutes of questions. Students must be careful not to,presentation,,
+D12_0134,disclose confidential information during these presentations.,presentation,,
+D12_0135,Marks will be assigned both for the quality of your own presentation and for the quality of the feedback,presentation,,
+D12_0136,"that you provide as a team to your colleagues. For each presentation, groups are expected to provide a",presentation,,
+D12_0137,"short reaction to the presentation, including positive elements and suggestions for improvement.",presentation,,
+D12_0138,Final Client Presentation,other,,
+D12_0139,Teams will prepare and present a PowerPoint presentation to their capstone clients. The presentation,presentation,,
+D12_0140,"shall cover the entire scope of the project and the contributions from each stream (Strategy, Modelling,",presentation,,
+D12_0141,"Architecture, etc.). Supporting materials such as procedures, technical schematics, videos, etc. do not",presentation,,
+D12_0142,need to be presented but should be properly cited. The presentation will take place on campus;,presentation,,
+D12_0143,coach(es) and supervising professor(s) will be in attendance.,presentation,,
+D12_0144,"The PowerPoint, and all supporting materials, we will be i) shared with the client and ii) submitted for",presentation,,
+D12_0145,"academic evaluation. In addition to the PPT and supporting materials, the academic submission will also",presentation,,
+D12_0146,include a detailed report describing the scope of the project and what was delivered.,presentation,,
+D12_0147,Final Executive Presentation,other,,
+D12_0148,Teams will prepare and present a 15-minute Executive Summary of their project to the supervising,presentation,,
+D12_0149,professor(s) and their peers. Each presentation will be followed by a 15-minute Q&A session. Each team,presentation,,
+D12_0150,will submit a single evaluation of each presentation according to a feedback template that they will be,presentation,,
+D12_0151,provided.,presentation,,
+D12_0152,Groups,other,,
+D12_0153,"During the first weeks of class, instructors will form groups of 4 to 6 six students. Groups will include",other,,
+D12_0154,students with diverse skills and experiences.,other,,
+D12_0155,"Initial roles will be assigned to students (see Annex). At the end of the fall semester, groups may apply",other,,
+D12_0156,to switch roles—or create new roles—within their teams. A case must be prepared and presented to,other,,
+D12_0157,supervising professor who will accept or reject proposal.,other,,
+D12_0159,Group dynamics,other,,
+D12_0160,Working with colleagues with diverse styles and experiences is both an opportunity and a challenge.,other,,
+D12_0161,Every member of the group is responsible for making the group work effectively. This includes treating,other,,
+D12_0162,"all team members with respect, communicating effectively and living up to your responsibilities in the",other,,
+D12_0163,"There will inevitably be challenges to overcome when collaborating with your team, your coach and",other,,
+D12_0164,your clients. Your first solution should be communicating openly to find approaches that improve,other,,
+D12_0165,collaboration. Your coaches can offer advice on improving team communication. If you encounter a,other,,
+D12_0166,"problem that may affect the success of your project, bring it to the attention of your instructor as soon",policy,,
+D12_0167,as possible to discuss possible solutions.,policy,,
+D12_0168,"If group problems cannot be solved, the instructors can take further actions, including removing group",policy,,
+D12_0169,members in a manner that might affect grades and academic standing.,policy,,
+D12_0170,McGill policy statements,other,,
+D12_0171,• Language of submission:,policy,,
+D12_0172,"In accord with McGill University’s Charter of Students’ Rights, students in this course have the right",policy,,
+D12_0173,to submit in English or in French written work that is to be graded.,policy,,
+D12_0174,"Conformément à la Charte des droits de l’étudiant de l’Université McGill, chaque étudiant a le droit",policy,,
+D12_0175,de soumettre en français ou en anglais tout travail écrit devant être noté.,policy,,
+D12_0176,"• Academic integrity : McGill University values academic integrity. Therefore, all students must",policy,,
+D12_0177,"understand the meaning and consequences of cheating, plagiarism and other academic offences",policy,,
+D12_0178,under the Code of Student Conduct and Disciplinary Procedures” (Approved by Senate on 29,policy,,
+D12_0179,January 2003) (See McGill’s guide to academic honesty for more information).,policy,,
+D12_0180,Other important information,other,,
+D12_0181,"• Equity, Diversity, and Inclusion: As the instructor of this course, I work to intentionally provide an",policy,,
+D12_0182,"inclusive learning environment. As such, I strive to include topics related to equity, diversity, and in-",policy,,
+D12_0183,clusion in the class; to use gender-neutral language where possible; to include diverse representation,policy,,
+D12_0184,in cases and class perspectives; and to include various ways to contribute to the course so all students,policy,,
+D12_0185,have a voice and space to contribute in their own ways. If you experience barriers to learning in this,policy,,
+D12_0186,"course, do not hesitate to discuss them with me and/or with the Office of Student Accessibility and",policy,,
+D12_0187,"Achievement, [PHONE]. If you experience or are aware of other EDI-related issues (e.g., mi-",policy,,
+D12_0188,"croaggressions, inappropriate language, harassment) in or out of class, please see the Desautels EDI",policy,,
+D12_0189,webpage for information on your options for reporting.,policy,,
+D12_0190,"• Wellness: If you are experiencing health or wellness challenges, please note that as a learner in our",other,,
+D12_0191,"faculty you have access to the following resources: the Wellness Hub medical clinic on campus, and",other,,
+D12_0192,"telehealth resources which offer online medical appointments: Dialogue (for domestic students), and",other,,
+D12_0193,Maple (for international students). You also have 24/7 access to mental health counselling through a,other,,
+D12_0194,"virtual Student Support Program, access to the counsellors at the Wellness Hub, and access to Local",other,,
+D12_0195,Wellness Advisors (LWAs) who serve your specific communities. Consult the full list of McGill LWAs,other,,
+D12_0197,"here. If you are concerned about yourself, or about another student, who is facing significant diffi-",other,,
+D12_0198,"culty or who is in crisis, please know you can discuss these concerns with a case manager at the Office",other,,
+D12_0199,of the Dean of Students - McGill University. The case manager will ensure that you are set up with,other,,
+D12_0200,the right support and resources to address the situation.,other,,
+D12_0201,• Artificial Intelligence tools and other external sources: You are expected to take advantage of many,policy,,
+D12_0202,"tools and sources in your work for this class. In line with McGill’s policy on academic integrity, you",policy,,
+D12_0203,must be absolutely clear about the source of all materials included directly or indirectly in work sub-,policy,,
+D12_0204,mitted to the client and the instructor. Any text copied from an external source or tool (including a,policy,,
+D12_0205,chatbot) must be surrounded by quotation marks and the source specifically provided. Any infor-,policy,,
+D12_0206,mation or idea that originated in an external source or tool (including a chatbot) must include a clear,policy,,
+D12_0207,"reference to the source. Overall, the reader must be able to easily identify and differentiate be-",policy,,
+D12_0208,tween original material and material sourced or adapted from other sources or tools.,policy,,
+D12_0210,Role | Summary | Responsibilities,other,,
+D12_0211,(Useful for CVs & LinkedIn),other,,
+D12_0212,"Team Leader /
+Project Manager
+This role is conducted
+by a student who
+also has another role
+(listed below). | Leads the project by coordinating
+stakeholders and team activities
+Ensure successful delivery through
+regular engagement with project
+sponsors and academic supervisors. | Provides overall leadership and direction for the project.
+Responsible for coordinating project activities and acting as the
+bridge between project sponsors and the student team.
+Will require regular touchpoints with supervising professor to
+report on team progress.",other,,
+D12_0213,"Solutions architect | Responsible for translating business
+requirements into technology design.
+Sometimes referred to as a strategist. | Defines project objectives based on business requirements and
+pain points. Tracks Key Performance Indicators (KPIs), calculating
+the economic benefit to the business, and addressing
+governance, risk and compliance topics. Works with other roles
+to maintain alignment with project objectives.",other,,
+D12_0214,"Modeler | Develops, validates, and deploys
+machine learning and analytical
+models. Often referred to as an ML
+Engineer when machine learning is
+used. | Designs, develops, and deploys analytical and machine learning
+solutions to address business challenges.
+Responsible for feature engineering, model selection, training,
+validation, performance testing, and optimization.
+Works closely with business experts to translate requirements
+into predictive, classification, optimization, or forecasting models
+while ensuring solutions are scalable, reliable, and explainable.",other,,
+D12_0215,"Data Engineer | Builds data pipelines, integrates data
+sources, and ensures data quality and
+availability. | Builds and maintains the data infrastructure required to support
+analytics and machine learning initiatives.
+Responsible for data acquisition, integration, transformation,
+quality assurance, and pipeline automation.
+Ensures that data is accurate, accessible, secure, and efficiently
+delivered to analytical models and reporting systems while
+supporting scalability and operational reliability.
+Security: Data engineers should address topics around securing
+the data pipelines, managing access controls, and ensuring
+compliance within databases.",other,,
+D12_0216,"UI Developer | Creates user-friendly interfaces and
+visual experiences for analytics and AI
+solutions. | Designs intuitive and engaging user interfaces that enable
+stakeholders to effectively interact with analytical insights and
+machine learning outputs.
+Responsible for user experience (UX) research, interface design,
+workflow optimization, wireframing, prototyping, and usability
+testing.
+Works closely with business users and developers to create
+solutions that are visually appealing, accessible, and aligned with
+user needs and business objectives.",other,,
+D12_0217,Annex: Project Roles,other,,
+D12_0219,"Data Scientist | Optional role that can be added when | Focuses more heavily on statistics, mathematics, and analyzing",other,,
+D12_0220,additional quantitative capacity is | data to solve business problems.,other,,
+D12_0221,deemed necessary.,other,,
+D12_0222,"AI Engineer | Optional role that can be added when
+more specialized AI capacity is deemed
+necessary. | Optional role that can be added when | Designs, integrates, deploys, and manages AI-powered solutions,",other,,
+D12_0223,"more specialized AI capacity is deemed | including generative AI, intelligent agents, and machine learning",other,,
+D12_0224,necessary. | applications.,other,,
+D12_0225,"AI vs ML Engineer: ML Engineer focuses on predictive analytics,",other,,
+D12_0226,"forecasting, optimization, and traditional machine learning",other,,
+D12_0227,"models, while AI Engineer typically focuses on broader AI",other,,
+D12_0228,capabilities.,other,,
+D12_0229,"Business Intelligence
+Developer | Optional role that can be added when | Extracts actionable insights to answer specific business
+questions. Bridges technical and strategic topics by thinking
+critically about how to optimize AI/analytics integration. | Extracts actionable insights to answer specific business",other,,
+D12_0230,additional business intelligence | questions. Bridges technical and strategic topics by thinking,other,,
+D12_0231,capacity is deemed necessary. | critically about how to optimize AI/analytics integration.,other,,
+D12_0232,"Supervising
+instructor | Provide executive guidance to
+students and teams and evaluate
+performance. | Defines framework for projects, selects projects and forms
+teams.
+Is available for consultation with individual students and groups
+throughout the year. Major challenges that threaten the success
+of the project should be brought to the instructor on a timely
+basis.
+Evaluates student and group work throughout the year according
+to the parameters of the course outline.",other,,
+D12_0233,"Project coach | Mentor, coach and guide | Meets regularly with student teams to provide advice and
+guidance on a range of issues, including technical issues and how
+to communicate with clients.",other,,
+D12_0234,"Client | Business collaborator that defines the
+project goals, provides necessary data,
+answers questions and provides
+feedback. | Provides project scope and success metrics. Provides data to
+build the proof-of-concept solution.
+Meets regularly (at least twice per month) with teams to provide
+guidance and feedback.
+Provides feedback to supervising instructor on project success
+and student performance.",other,,
+D12_0235,Business Intelligence,other,,
+D12_0236,Developer,other,,

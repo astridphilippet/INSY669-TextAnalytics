@@ -1,0 +1,251 @@
+block_id,text,llm_label,label,notes
+D10_0001,Managing Data Analytics Teams,other,,
+D10_0002,ORGB 660 – 075 (6544),other,,
+D10_0003,INSTRUCTOR: Chantal Westgate,contact information,,
+D10_0004,FALL 2026,other,,
+D10_0005,DAY: Tuesday,other,,
+D10_0006,OFFICE: 322,contact information,,
+D10_0007,Time/place: 2:35-5:25PM Armstrong 265,other,,
+D10_0008,TELEPHONE: [PHONE] cell and you can also text me,contact information,,
+D10_0009,OFFICE HOURS: By appointment only,contact information,,
+D10_0010,E-MAIL: [EMAIL],contact information,,
+D10_0011,OVERVIEW OF THE COURSE:,other,,
+D10_0012,"We have all had experiences working in groups, some great and others leaving much to be",other,,
+D10_0013,desired! Today we find ourselves crafting a global ‘new normal’ for working processes that will,other,,
+D10_0014,"likely be changed permanently. However, team-based idea generation, problem-solving and plan",other,,
+D10_0015,"execution will continue to be core to how work gets done. Consequently, learning how to be an",other,,
+D10_0016,"effective team-member and team-leader, whether working in-person or virtually has become even",other,,
+D10_0017,"more critical to ensuring long-term career resilience and success. Consequently, much of the work",other,,
+D10_0018,"in this class will be managed through small group interactions to provide hands-on experience,",other,,
+D10_0019,"within a safe zone of learning, to develop critical collaboration and communication skills that have",other,,
+D10_0020,become requisite to success in an enabled working world.,other,,
+D10_0021,"While managing team-members in the analytics domain presents its unique challenges, the added",other,,
+D10_0022,complexity of virtual teaming demands a strong understanding of the principles of effective team,other,,
+D10_0023,"design, launch and process-management. To be effective across functions, industries, and time",other,,
+D10_0024,"shifts across geographies; while respecting cultural differences, the success of our teaming",other,,
+D10_0025,experiences all depends on effectively aligning communication and technical skills. The,other,,
+D10_0026,"development of knowledge and abilities to successfully accomplish timely, meaningful and shared",other,,
+D10_0027,goals is the challenge and the defining focus for this course.,other,,
+D10_0028,"We will draw on research and your own practical experiences to understand how to create,",other,,
+D10_0029,"participate in, and manage analytics teams that can be efficient and effective. We will learn when",other,,
+D10_0030,"and how a team is the best alternative in a specific situation, and we will also learn about and",other,,
+D10_0031,reflect upon the personal contributions we can make as team members to the successful outcome,other,,
+D10_0032,of the work of analytics teams.,other,,
+D10_0033,"Leaving this course, you should be prepared to face an analytics-focused work environment in",other,,
+D10_0034,"which you are asked to collaborate with others to reach individual and organizational goals,",other,,
+D10_0035,"understand the challenges of participating in and/or leading teams, and apply concepts and tools",other,,
+D10_0036,in the effort to get the best out of work teams.,other,,
+D10_0037,LEARNING OBJECTIVES,other,,
+D10_0038,"By the end of this course, you should be able to:",other,,
+D10_0039, Summarize what teams are and common challenges of teams in the context of data analytics.,other,,
+D10_0040, Examine how both your own work preferences and those of your teammates can impact,other,,
+D10_0041,collaboration in your current team.,other,,
+D10_0042, Acknowledge different boundaries that can be present within a team.,other,,
+D10_0043, Implement strategies in your current team for effective collaboration across boundaries.,other,,
+D10_0044," Optimize current team processes by applying strategies related to team formation, team",other,,
+D10_0045,"norms, team roles, decision-making, conflict-management, and communication.",other,,
+D10_0046,myCourses will be used as our main platform in which you will have access to all learning materials,other,,
+D10_0047,"(slides, assignment rubrics, readings, videos, etc.) We will also use myCourses to upload assignments",other,,
+D10_0048,"and I will communicate all important information through emails, so please make sure to check your",other,,
+D10_0049,McGill emails daily.,other,,
+D10_0050,MCGILL POLICY AND ADDITIONAL STATEMENTS,other,,
+D10_0051,Academic Integrity:,policy,,
+D10_0052,"McGill University values academic integrity. Therefore, all students must understand the meaning",policy,,
+D10_0053,"and consequences of cheating, plagiarism and other academic offences under the Code of Student",policy,,
+D10_0054,and Disciplinary Procedures (see www.mcgill.ca/integrity for more information),policy,,
+D10_0055,L'université McGill attache une haute importance à l’honnêteté académique. Il incombe par,policy,,
+D10_0056,"conséquent à tous les étudiants de comprendre ce que l'on entend par tricherie, plagiat et autres",policy,,
+D10_0057,"infractions académiques, ainsi que les conséquences que peuvent avoir de telles actions, selon le",policy,,
+D10_0058,Code de conduite de l'étudiant et des procédures disciplinaires (pour de plus amples,policy,,
+D10_0059,"renseignements, veuillez consulter le site http://www.mcgill.ca/integrity/).",policy,,
+D10_0060,"Language of Submission: In accord with McGill University’s Charter of Students’ Rights, students in",policy,,
+D10_0061,this course have the right to submit in English or in French any written work that is to be graded.,policy,,
+D10_0062,AI: The use of artificial intelligence (generative AI) for the completion of assignments and/or exams,policy,,
+D10_0063,in this class is strictly prohibited. Any use of artificial intelligence or similar technology would imply a,policy,,
+D10_0064,"breach of academic integrity and, therefore, a violation of the McGill Code of Student Conduct.",policy,,
+D10_0065,"Though artificial intelligence can be beneficial in some contexts, the kind of work we do in this class",policy,,
+D10_0066,includes crafting original language to clearly convey your independent critical thinking. Its use in this,policy,,
+D10_0067,class will constitute cheating under the Code of Student Conduct.,policy,,
+D10_0068,Wellness: Student well-being is a priority for the University. All our health and wellness resources,other,,
+D10_0069,"have been integrated into a single Student Wellness Hub, your one-stop shop for everything related",other,,
+D10_0070,"to your physical and mental health. If you need to access services or get more information, visit the",other,,
+D10_0071,Virtual Hub at mcgill.ca/wellness-hub or drop by the Brown Student Services Building (downtown) or,other,,
+D10_0072,"Centennial Centre (Macdonald Campus). Within your faculty, you can also connect with your Local",other,,
+D10_0073,"Wellness Advisor (to make an appointment, visit mcgill.ca/lwa).",other,,
+D10_0074,"EDI: As the instructor of this course, I try to provide an inclusive learning environment. I work to",policy,,
+D10_0075,"include topics related to equity, diversity, and inclusion in the class; to use gender-neutral language",policy,,
+D10_0076,where possible; and to include diverse representation in cases and class perspectives. If you,policy,,
+D10_0077,"experience barriers to learning in this course, do not hesitate to discuss them with me and Student",policy,,
+D10_0078,Accessibility & Achievement.,policy,,
+D10_0079,Land acknowledgement: McGill University is on land which has long served as a site of meeting and,other,,
+D10_0080,"exchange amongst Indigenous peoples, including the Haudenosaunee and Anishinabeg nations. We",other,,
+D10_0081,acknowledge and thank the Indigenous peoples whose presence marks this territory on which,other,,
+D10_0082,peoples of the world now gather.,other,,
+D10_0083,COMPUTER USE & MOBILE PHONES IN CLASS,policy,,
+D10_0084,I enforce a zero-tolerance policy for laptop and mobile phone use in class. If you require your laptop,policy,,
+D10_0085,"for accessibility reasons, please do not hesitate to inform me. Recording any part of our classes",policy,,
+D10_0086,(audio or video) is strictly prohibited. Your phone must be set to silent and always stowed. If you,policy,,
+D10_0087,"must check your phone during class, please advise me ahead of time.",policy,,
+D10_0088,Self-Leadership Expectations,other,,
+D10_0089,This course is designed to develop leadership capabilities. An important aspect of leadership is self-,policy,,
+D10_0090,"leadership: taking responsibility for your learning, managing your commitments, reflecting on",policy,,
+D10_0091,"feedback, and engaging professionally with others. The following expectations are consistent with",policy,,
+D10_0092,these principles.,policy,,
+D10_0093,Ownership of Learning,other,,
+D10_0094,Students are expected to attend all classes and actively participate in course activities. While one,policy,,
+D10_0095,"absence may occur without penalty, students should recognize that each class includes lectures,",policy,,
+D10_0096,"discussions, examples, and experiential learning activities that contribute to the achievement of the",policy,,
+D10_0097,"course learning objectives. Missing class means missing learning opportunities, course context, and",policy,,
+D10_0098,insights that cannot always be captured in the course materials.,policy,,
+D10_0099,"Many in-class activities are discussion-based, reflective, or collaborative in nature and therefore",policy,,
+D10_0100,"cannot be replicated outside of class. As a result, missed participation activities, exercises, and in-",policy,,
+D10_0101,class assignments cannot be made up at a later date. Students are responsible for managing their,policy,,
+D10_0102,schedules and commitments to support regular attendance and engagement.,policy,,
+D10_0103,Ownership of Feedback,other,,
+D10_0104,"Effective leaders actively seek, reflect upon, and learn from feedback. Each assignment in this course",policy,,
+D10_0105,"includes feedback intended to support your development, strengthen your thinking, and improve",policy,,
+D10_0106,future performance. Students are expected to carefully review and reflect on the feedback received,policy,,
+D10_0107,before requesting a discussion about their grade.,policy,,
+D10_0108,Students who wish to discuss the grade received on an assignment must first schedule a meeting,contact information,,
+D10_0109,"with the course Teaching Assistant, Jordan Cowie. The purpose of this conversation is to review the",contact information,,
+D10_0110,"assignment requirements, grading criteria, and feedback provided.",contact information,,
+D10_0111,Students are expected to engage directly with the feedback they receive and to formulate their own,policy,,
+D10_0112,"reflections and questions. Using generative AI tools to interpret feedback, generate arguments, or",policy,,
+D10_0113,create responses intended to challenge a grade undermines the learning process and is inconsistent,policy,,
+D10_0114,with the self-reflection expected in a leadership course. Grade discussions should be based on the,policy,,
+D10_0115,"student's own analysis of the assignment, rubric, and feedback provided.",policy,,
+D10_0116,Professional Communication,other,,
+D10_0117,"A fundamental leadership skill is the ability to communicate professionally, especially when seeking",policy,,
+D10_0118,"clarification, receiving feedback, or expressing disagreement. Students are encouraged to ask",policy,,
+D10_0119,"questions and discuss concerns related to course content, assignments, feedback, or grading.",policy,,
+D10_0120,"However, all communications with classmates, the Teaching Assistant, and the Instructor must be",policy,,
+D10_0121,"respectful, constructive, and professional.",policy,,
+D10_0122,"Self-leadership requires openness to feedback, accountability for one's actions, and the ability to",policy,,
+D10_0123,engage in productive dialogue even when perspectives differ. Disagreement is a normal part of,policy,,
+D10_0124,learning; respectful communication is an expectation of the course and of professional leadership,policy,,
+D10_0125,practice.,policy,,
+D10_0126,Assessment Task | Contribution to,other,,
+D10_0127,Your Final Grade,other,,
+D10_0128,"Class contributions, engagement, and
+professionalism | 5%",participation,,
+D10_0129,Quizzes (2) | 45% (22.5% each),exam,,
+D10_0130,"Article Club Presentation (10%) & Follow-Up Email
+(5%) | 15%",presentation,,
+D10_0131,Team Project | 35%,assignment,,
+D10_0132,COURSE EVALUATIONS,other,,
+D10_0133,SUBMISSION POLICY,other,,
+D10_0134,"Please note that the quizzes, article club, and team projects will all take place during class sessions.",policy,,
+D10_0135,"If you are unable to attend class for an exceptional reason, please contact the instructor as soon as",policy,,
+D10_0136,possible to discuss makeup work.,policy,,
+D10_0137,1,other,,
+D10_0138,Module | Class Date | Topic | Deliverable | Assigned Readings,course schedule,,
+D10_0139,"1 | Tuesday
+September
+1st | Introduction to the Course and
+Introduction to Teams",course schedule,,
+D10_0140,"2 | Tuesday
+September
+8th | Setting Up Your Team for
+Success |  Article Club #1
+ Article Club #2
+ Article Club #3
+ Article Club #4 |  Read: Team
+work: Running
+a business is a
+team game --
+or is it?
+ Watch: How to
+turn a group of
+strangers into a
+team (13:07)
+ Watch: Teams
+Start with
+Human
+Connections
+(5:52)",course schedule,,
+D10_0141,"3 | Tuesday
+September
+15th | Teamwork Across Boundaries |  Article Club #5
+ Article Club #6
+ Article Club #7
+ Article Club #8 |  Read:
+Navigating the
+Cultural
+Minefield
+ Watch:
+Managing
+Cross Cultural
+Remote teams
+(13:14)
+ Watch: The
+Culture Map:
+The Future of
+Management
+(11:06)",course schedule,,
+D10_0142,"4 | Tuesday
+September
+22nd | Building Alignment in Hybrid
+Teams and Conflict
+Management | Quiz #1
+ Article Club #9
+ Article Club
+#10
+ Article Club
+#11 |  Read: What
+Psychological
+Safety Looks
+Like in a Hybrid
+Workplace.
+ Read: The
+Secrets of
+Great
+Teamwork",course schedule,,
+D10_0143,COURSE CALENDAR,other,,
+D10_0144,2,other,,
+D10_0145," Read: How
+people with
+different
+conflict styles
+can work
+together",course schedule,,
+D10_0146,"5 | Tuesday
+September
+29th | Say it Early: Conversations
+that Prevent Problems |  Article Club
+#12
+ Article Club
+#13
+ Article Club
+#14
+ Article Club
+#15 |  Read: Every
+Team Needs a
+Superfacilitator
+ Read: Stop
+Solving Your
+Team’s
+Problems for
+Them
+ Read: Find the
+Coaching in
+Criticism
+ Watch: Celeste
+Headlee: 10
+Ways to Have a
+Better
+Conversation
+(11:44)",course schedule,,
+D10_0147,"6 | Tuesday
+October 6th | Quiz 2 & Practice Team
+Project Case | Quiz #2
+ Article Club
+#16
+ Article Club
+#17
+ Article Club
+#18",course schedule,,
+D10_0148,"7 | Tuesday
+October 20th | Team Project Case |  Team project
+(in-class)",course schedule,,
+D10_0149,3,other,,
+D10_0150,4,other,,

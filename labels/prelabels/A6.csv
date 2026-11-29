@@ -1,0 +1,322 @@
+block_id,text,llm_label,label,notes
+A6_0001,BCS430,other,,
+A6_0002,Business Applications of Artificial Intelligence,other,,
+A6_0003,Winter 2025,other,,
+A6_0004,INSTRUCTOR AND CONTACT INFORMATION,other,,
+A6_0005,"Instructor: Hamid Shirdastian, PhD E-mail: [EMAIL]",contact information,,
+A6_0006,Phone: (819)822-9600 Ext 2138 Office: H – 215,contact information,,
+A6_0007,Class Time Mon – Wed 5:30 PM - 6:59 PM,other,,
+A6_0008,Office Hours: Wed 4:30 - 5:30 PM,contact information,,
+A6_0009,"and Library Learning Commons,",contact information,,
+A6_0010,Location: Room 002,other,,
+A6_0011,COURSE DESCRIPTION,other,,
+A6_0012,The fields of Artificial Intelligence (AI) and generative AI is poised to significantly transform various,other,,
+A6_0013,industries in the coming years. Recent projections indicate that AI could contribute up to $19.9,other,,
+A6_0014,"trillion to the global economy by 2030, accounting for approximately 3.5% of global GDP (IDC",other,,
+A6_0015,"2024). Furthermore, there is an acute AI skills shortage around the world: the demand for AI jobs is",other,,
+A6_0016,"measured in millions, while there are currently about 300,000 AI professionals worldwide,",other,,
+A6_0017,"according to another report. Not surprisingly, AI-related jobs are among the fastest growing and the",other,,
+A6_0018,most in-demand today.,other,,
+A6_0019,This course presents the principles of artificial intelligence (AI) through an exploration of its,other,,
+A6_0020,"history, capabilities, technologies, framework, and its future. AI applications in various industries",other,,
+A6_0021,will be reviewed through some case examples. Current trends in AI will be discussed and students,other,,
+A6_0022,will be encouraged to consider the potentials of AI to solve complex problems. This course will help,other,,
+A6_0023,"students to understand the implications of AI for business strategy, as well as the economic and",other,,
+A6_0024,societal issues it raises.,other,,
+A6_0025,The purpose of this course is to provide the students with a comprehensive introduction to the,other,,
+A6_0026,"recent developments in AI and generative AI through the coverage of fundamental AI concepts,",other,,
+A6_0027,"practical business applications, and hands-on experiences with modern AI frameworks.",other,,
+A6_0028,"By the end of the course, students will have a solid understanding of fundamental AI concepts,",other,,
+A6_0029,"practical business applications, and experience with contemporary AI tools, preparing them to",other,,
+A6_0030,navigate and contribute to the evolving AI landscape.,other,,
+A6_0031,All authorized course material is posted on BCS 430 Moodle page and cannot be redistributed without the prior consent of the instructor.,other,,
+A6_0032,Evaluation Component | Due Date | Value,other,,
+A6_0033,Participation and in-Class Activities | Each Session | 24%,participation,,
+A6_0034,"Assignments | The 2nd session of W3, W8, and W10 | 6%",assignment,,
+A6_0035,Quizzes | The 2nd session of W5 and W12 | 10%,exam,,
+A6_0036,Mid-Term Examination | The 1st session of W8 | 20%,exam,,
+A6_0037,Group Project | On the Final Exam Date (TBA) | 30%,assignment,,
+A6_0038,Two Certifications | The 2nd session of W7 and W11 | 10% + 10% Extra Course Credit*,assignment,,
+A6_0039,LEARNING OUTCOMES,other,,
+A6_0040,"Upon succeeding in this course, students will be able to complete the following tasks:",other,,
+A6_0041,"✓ Define Artificial Intelligence (AI), generative AI and explain its history and revolution",other,,
+A6_0042,✓ Identify the business applications of AI in business,other,,
+A6_0043,✓ Describe AI capabilities and the AI technologies,other,,
+A6_0044,✓ Execute and interpret supervised and unsupervised learning algorithms for business cases,other,,
+A6_0045,"✓ Learn about natural language processing, computer vision, and how bots and chatbots work",other,,
+A6_0046,✓ Discover how AI transformation happens through some case studies,other,,
+A6_0047,✓ Discuss the positive and negative societal impacts of AI and how the future looks like with AI,other,,
+A6_0048,COURSE MATERIALS AND READINGS,other,,
+A6_0049,Optional books,reading,,
+A6_0050,1. Data Science for Business: What you need to know about data mining and data-analytic,reading,,
+A6_0051,"thinking by Foster Provost, Tom Fawcett - O'Reilly Media (Chapters 1, 2, 3, 6, 10)",reading,,
+A6_0052,2. Artificial Intelligence: A Modern Approach (4th Edition) by Stuart Russell and Peter Norvig –,reading,,
+A6_0053,"Pearson (Chapters 1, 2, 23, 24, 25, 26, 27, 28)",reading,,
+A6_0054,Coding platform,other,,
+A6_0055,Google Colab,other,,
+A6_0056,It is not necessary to have prior knowledge of Python coding in order to use Google Colab.,other,,
+A6_0057,The platform provides a user-friendly interface that allows users to write and execute code,other,,
+A6_0058,without needing to know the details of the Python language.,other,,
+A6_0059,COURSE EVALUATION,other,,
+A6_0060,The assessment and grading system are intended to reflect student learning and performance.,other,,
+A6_0061,* The potential extra course credit goes towards the exams (quizzes and mid-term). It might work for other components at the instructor’s discretion.,policy,,
+A6_0063,Participation and in-Class Activities (24%),participation,,
+A6_0064,"Students will be evaluated on their attendance, their participation in class discussions, and their",participation,,
+A6_0065,performance in in-class exercises. Every student is expected and encouraged to participate,participation,,
+A6_0066,"regularly in lectures, class discussions, etc., as requested by the instructor. A substantial amount of",participation,,
+A6_0067,the benefits of the course are dependent on your willingness to present your viewpoint and actively,participation,,
+A6_0068,"participate in extending others' ideas. For this reason, you must be prepared for every class by",participation,,
+A6_0069,"reading the course material, and articles and watching the videos, and you will present in one",participation,,
+A6_0070,"session. Each session, a group of three students should present to the class the assigned articles and",participation,,
+A6_0071,"videos and be the facilitator for related discussions (for week 1, everyone should be ready for it).",participation,,
+A6_0072,Assignments (6%),assignment,,
+A6_0073,"Besides in-class activities, which will be mostly done in groups, there are three individual",assignment,,
+A6_0074,"assignments (2%, 2%, 2%).",assignment,,
+A6_0075,Quizzes (10%),exam,,
+A6_0076,Two quizzes assess students' understanding of the material. They will provide immediate feedback,exam,,
+A6_0077,"to students on their performance, allowing them to make adjustments and improve their",exam,,
+A6_0078,understanding of the material.,exam,,
+A6_0079,"Dates and materials: Quiz 1 on Week 5 (Feb 10) from W1 to W5 (Feb 5) inclusively, and Quiz 2 on",exam,,
+A6_0080,Week 12 (Apr 7) from W9 to W12 (Apr 2) inclusively.,exam,,
+A6_0081,Mid-Term Examination (20%),exam,,
+A6_0082,"The midterm exam will be held on W8 (Feb 26), and it includes multiple-choice questions as well as",exam,,
+A6_0083,"true/false questions. It covers the materials covered from W1 to W7, inclusively.",exam,,
+A6_0084,Group Project (30%),assignment,,
+A6_0085,You will work in teams on behalf of a client (chosen by yourself or assigned by the instructor) to,assignment,,
+A6_0086,help address that client’s research objective. The project could provide students with hands-on,assignment,,
+A6_0087,experience in applying AI technology to real-world business challenges and opportunities.,assignment,,
+A6_0088,1. Understanding of AI concepts: Did the group demonstrate a strong understanding of the key,assignment,,
+A6_0089,concepts and technologies related to AI and its business applications?,assignment,,
+A6_0090,2. Research and analysis: Did the group conduct thorough research and analysis of the,assignment,,
+A6_0091,"potential business applications of AI, including the benefits and challenges of the AI?",assignment,,
+A6_0092,3. Creativity and originality: Did the group come up with original and creative ideas for how AI,assignment,,
+A6_0093,could be used to solve business problems or create new opportunities?,assignment,,
+A6_0094,4. Presentation skills: Did the group effectively developed a high-quality solution and,assignment,,
+A6_0095,communicate their ideas and findings using clear language and appropriate visual aids?,assignment,,
+A6_0096,"5. Teamwork and collaboration: Did the group work effectively as a team, dividing tasks and",assignment,,
+A6_0097,responsibilities appropriately and demonstrating strong collaboration skills?,assignment,,
+A6_0099,I. Form the team and choose a topic: The first step in any group project is to form the team,assignment,,
+A6_0100,"(3 members per each group). Then, choose a topic that the group is interested in and that",assignment,,
+A6_0101,aligns with the course content. The topic must be approved by the instructor – due week 3.,assignment,,
+A6_0102,"II. Conduct research: The next step involves reading articles, watching videos, and talking to",assignment,,
+A6_0103,experts to learn about the current state of the field and the specific business problem that,assignment,,
+A6_0104,the group is trying to solve – due week 5.,assignment,,
+A6_0105,"III. Define the problem: Once the group has a good understanding of the topic, they should",assignment,,
+A6_0106,define the specific business problem that they are trying to solve. This will help them focus,assignment,,
+A6_0107,their efforts and ensure that their project is relevant and useful – due week 7.,assignment,,
+A6_0108,"Group Project Midterm Evaluations: On week 8, we have time to work on the project in the class. Be",presentation,,
+A6_0109,prepared for a 10-min group presentation of where your project is and where it is heading to.,presentation,,
+A6_0110,IV. Develop a solution: The next step is to develop a solution to the identified business,assignment,,
+A6_0111,"problem. This might involve designing an AI-powered system, creating a machine learning",assignment,,
+A6_0112,"model, or developing a natural language processing application – due week 10.",assignment,,
+A6_0113,"V. Test and refine the solution: Once the group has developed a solution, they should test it",assignment,,
+A6_0114,"to ensure that it is effective and meets the requirements of the project. If necessary, they",assignment,,
+A6_0115,should make adjustments and refinements to the solution until it is ready for presentation –,assignment,,
+A6_0116,due week 12.,assignment,,
+A6_0117,"VI. Prepare the presentation: The final step is to prepare the presentation, which should",presentation,,
+A6_0118,"include an overview of the problem, a description of the solution, and an analysis of the",presentation,,
+A6_0119,results. The group should also be prepared to answer questions about their work and to,presentation,,
+A6_0120,discuss any ethical considerations that arose during the project – due Final Exam date.,presentation,,
+A6_0121,"Since a significant portion of your final grade is based on teamwork, you must be prepared to invest",participation,,
+A6_0122,"a considerable amount of time working effectively, efficiently, and diligently with your teammates.",participation,,
+A6_0123,A TEAM MEMBER EVALUATION form must be completed confidentially by each team member and,participation,,
+A6_0124,submitted individually to your professor as instructed by the Final Exam date. Please note that your,participation,,
+A6_0125,"final grade can be affected by this peer evaluation process, i.e. the assessment of your overall",participation,,
+A6_0126,contribution to the group’s performance as judged by your group members. Note that this is a team,participation,,
+A6_0127,assignment and your instructor will not accept individual work.,participation,,
+A6_0128,Certifications (10% - Each 5%; Potential 10% Extra Course Credit*),assignment,,
+A6_0129,"Out of these four certifications, you need to choose two to complete. The courses offered by Deep",assignment,,
+A6_0130,Learning AI are both free to attend and to get the certificate – see appendix for a sample screenshot.,assignment,,
+A6_0131,(5 extra course credit per course upon submission of summary of the learnings).,assignment,,
+A6_0132,"The ones offered by Coursera are free to attend but if you wish to get the certificate, you need to",assignment,,
+A6_0133,pay $68. (5 extra course credit per certificate upon submission of the certificate),assignment,,
+A6_0134,1. AI Python for Beginners by Deep Learning AI 2. Reasoning with o1 by Deep Learning AI,assignment,,
+A6_0135,3. AI for Everyone by Coursera 4. Generative AI for Everyone by Coursera,assignment,,
+A6_0137,"WEEK
+Date | TOPICS | READINGS/LECTURES | ARTICLES/VIDEOS | Assignments/
+Project/Quiz",course schedule,,
+A6_0138,"W1,
+Jan 8
+Jan 13 | Course
+Introduction
+Introduction to
+Artificial
+Intelligence | Data Science for
+Business: Chapter 1
+Artificial Intelligence:
+Chapter 1 | Article(s):
+McKinsey & Company: The Economics of
+Artificial Intelligence
+Video(s):
+McKinsey & Company: AI Is Open for
+Business: An Interview with PayPal COO Bill
+Ready",course schedule,,
+A6_0139,"W2,
+Jan 15
+Jan 20 | Artificial
+Intelligence
+Applications | Data Science for
+Business: Chapter 2
+(pp. 19-23)
+Artificial Intelligence:
+Chapter 2 (pp 36-47) | Article(s):
+McKinsey & Company: How Artificial
+Intelligence and Data Add Value to Businesses
+MIT Sloan Management Review: What Leaders
+Get Wrong About Data-Driven Decisions
+Video(s):
+McKinsey & Company: How AI could
+Revolutionize Drug Discovery",course schedule,,
+A6_0140,"W3,
+Jan 22
+Jan 27 | Supervised vs.
+Unsupervised
+Learning | Data Science for
+Business: Chapter 3 | Article(s):
+Towards Data Science: From Correlation to
+Causation | Assignment 1
+Group project
+phase I",course schedule,,
+A6_0141,"W4,
+Jan 29
+Feb 3 | Other Types of
+Machine Learning | Article(s):
+Medium: Identifying Business Processes That
+Can Be Machine Learning-Enabled
+Forbes: 16 Valuable Benefits Machine
+Learning Can Bring To Small Businesses",course schedule,,
+A6_0142,"W5,
+Feb 5
+Feb 10 | Generative AI &
+Prompt
+Engineering | McKinsey & Company:
+What is generative AI?
+OpenAI Guide: Enhance
+results with prompt
+engineering strategies | Article(s):
+Bill Gates: The Age of AI Has Begun
+Sam Altman: Reflections - January 2025
+Ethan Mollick: Getting Started with AI: Good
+Enough Prompting
+Ethan Mollick: 15 Times to Use AI and 5 not to | Quiz 1
+Group project
+phase II",course schedule,,
+A6_0143,MIT Sloan Management Review: What Leaders,course schedule,,
+A6_0144,Get Wrong About Data-Driven Decisions,course schedule,,
+A6_0145,COURSE SCHEDULE,other,,
+A6_0147,"W6,
+Feb 12
+Feb 17 | Natural Language
+Processing | Data Science for
+Business: Chapter 10
+Artificial Intelligence:
+Chapter 23 and 24 | Article(s):
+Harvard Business Review: The Power of
+Natural Language Processing
+OpenAI: ChatGPT: Optimizing Language
+Models for Dialogue
+LinkedIn: Top Natural Language Processing
+Applications for Business
+Video(s):
+Google’s Duplex Assistant phone call blew my
+mind!",course schedule,,
+A6_0148,"W7,
+Feb 19
+Feb 24 | Computer Vision | Artificial Intelligence:
+Chapter 25 | Article(s):
+Forbes: Enterprise Use Cases for Computer
+Vision
+LinkedIn: How Computer Vision Adds value to
+Businesses | Group project
+phase III
+Certification 1",course schedule,,
+A6_0149,"W8,
+Feb 26 | Midterm",course schedule,,
+A6_0150,"Mar 3
+Mar 5 | Reading Week",course schedule,,
+A6_0151,"W8,
+Mar 10 | Group Project
+Midterm
+Evaluations | Assignment 2",course schedule,,
+A6_0152,"W9,
+Mar 12
+Mar 17 | Robots | Artificial Intelligence:
+Chapter 26 | Article(s):
+MIT Media: Will Robots Take Over? The True
+Problems in AI and Robotics",course schedule,,
+A6_0153,"W10,
+Mar 19
+Mar 24 | Group Project
+Catch Up | Group project
+phase IV
+Assignment 3",course schedule,,
+A6_0154,"W11,
+Mar 26
+Mar 31 | Artificial
+Intelligence
+Transformation | From Prediction to
+Transformation:
+Harvard Business
+Review | Article(s):
+Business Horizons: From AI to Digital
+Transformation: The AI Readiness Framework
+Business Horizons: Generative Artificial
+Intelligence in Small and Medium Enterprises:
+Navigating its Promises and Challenges | Certification 2",course schedule,,
+A6_0155,"W12,
+Apr 2
+Apr 7 | Ethics and
+Societal Impacts
+(Current and
+Future) | Artificial Intelligence:
+Chapter 27 and 28 | Article(s):
+Journal of Marketing Management: Black,
+White or Grey Magic? Our Future with
+Artificial Intelligence | Quiz 2
+Group project
+phase V",course schedule,,
+A6_0156,Business Horizons: From AI to Digital,course schedule,,
+A6_0157,Transformation: The AI Readiness Framework,course schedule,,
+A6_0158,"Journal of Marketing Management: Black,",course schedule,,
+A6_0159,White or Grey Magic? Our Future with,course schedule,,
+A6_0160,Artificial Intelligence,course schedule,,
+A6_0161,Future) Artificial Intelligence phase V,course schedule,,
+A6_0163,"Video(s):
+IBM: What is AI Ethics?
+TEDx: The Real Reason to be Afraid of
+Artificial Intelligence | Group project
+phase VI (on
+the final exam
+date)",course schedule,,
+A6_0164,Video(s):,course schedule,,
+A6_0165,IBM: What is AI Ethics?,course schedule,,
+A6_0166,TEDx: The Real Reason to be Afraid of,course schedule,,
+A6_0167,"Tuesday, January 21, 2025, Midnight – Last day to add/drop courses",course schedule,,
+A6_0168,IMPORTANT: This schedule could change depending on the situation and pace of learning.,course schedule,,
+A6_0169,Always refer to Moodle for an updated schedule.,course schedule,,
+A6_0170,AI POLICY,other,,
+A6_0171,"I encourage the use of Generative AI tools (text, audio, video, and image generation platforms and",policy,,
+A6_0172,"models), in this class as they are essential in the modern world. Some assignments will specifically",policy,,
+A6_0173,necessitate the use of these tools. I am available to assist with these tools during office hours or after,policy,,
+A6_0174,class.,policy,,
+A6_0175,"Please be mindful of the limitations of these tools, such as ChatGPT:",policy,,
+A6_0176,✓ Providing minimal effort prompts will result in low-quality responses. It is crucial to,policy,,
+A6_0177,carefully craft your prompts to obtain satisfactory outcomes. This will require effort and,policy,,
+A6_0178,practice.,policy,,
+A6_0179,"✓ Do not blindly trust the information it provides. For example, if ChatGPT provides a number",policy,,
+A6_0180,"or fact, it is your responsibility to verify its accuracy either through your own knowledge or",policy,,
+A6_0181,by consulting other reliable sources. You will be held accountable for any errors or,policy,,
+A6_0182,omissions provided by the tool. It is most effective when used for topics you are familiar,policy,,
+A6_0183,with.,policy,,
+A6_0184,✓ AI is a powerful tool that must be used responsibly and acknowledged appropriately. At the,policy,,
+A6_0185,"end of any assignment that utilizes AI, include a paragraph detailing the purpose for which",policy,,
+A6_0186,you used the AI and the prompts that were employed to obtain the results. Failure to do so,policy,,
+A6_0187,constitutes a violation of academic honesty policies.,policy,,
+A6_0188,✓ Use discernment when deciding whether this tool is suitable for a particular task or,policy,,
+A6_0189,situation. Do not use it if it is not appropriate for the case or circumstance.,policy,,
+A6_0190,RIGHTS & RESPONSIBILITIES,other,,
+A6_0191,"Make sure you are familiar with your latest rights and responsibilities. For example, under",policy,,
+A6_0192,"Academic Rights and Responsibilities, it says: “it is the student’s RESPONSIBILITY to be aware of and",policy,,
+A6_0193,"to respect the principle of academic honesty and the rules against plagiarism, as well as the",policy,,
+A6_0194,intellectual property rights of others.”,policy,,
+A6_0196,APPENDIX: SAMPLES of Deep Learning AI CONFIRMATION,other,,

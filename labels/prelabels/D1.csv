@@ -1,0 +1,401 @@
+block_id,text,llm_label,label,notes
+D1_0001,Virtual meetings available by appointment. To request an,contact information,,
+D1_0002,"appointment, contact the instructor between 9am and 9pm",contact information,,
+D1_0003,EST by phone at [PHONE] or e-mail the instructor.,contact information,,
+D1_0004,"In this master's level course, we will delve into the fundamental principles of data and database",other,,
+D1_0005,"management, essential for navigating today's analytics-driven business landscape. Efficiently",other,,
+D1_0006,storing and managing data is paramount for enterprises seeking to harness analytics to address,other,,
+D1_0007,business challenges and drive success.,other,,
+D1_0008,Our focus will primarily be on the relational database model using MySQL database. Throughout,other,,
+D1_0009,"the course, you will explore key concepts related to database technology, its applications in",other,,
+D1_0010,"managing large datasets, and opportunities to apply these concepts in practical scenarios. Topics",other,,
+D1_0011,"covered include entity-relationship (ER) modelling to design database, developing relational data",other,,
+D1_0012,"model based on ERD, SQL language to create and manage database, and database",other,,
+D1_0013,"management system (DBMS) concepts such as normalization, data integrity, and data",other,,
+D1_0014,"warehousing. Additionally, we will provide an overview of emerging trends in the field, specifically",other,,
+D1_0015,"we will learn about Graph Database using Neo4, which is a popular Graph Database.",other,,
+D1_0016,Get ready to embark on an enriching journey that will equip you with the essential knowledge and,other,,
+D1_0017,skills needed to excel in the dynamic field of data and database management.,other,,
+D1_0018,“McGill University is on land which has long served as a site of meeting and exchange,other,,
+D1_0019,"amongst Indigenous peoples, including the Haudenosaunee and Anishinabeg nations. We",other,,
+D1_0020,acknowledge and thank the diverse Indigenous people whose footsteps have marked this,other,,
+D1_0021,territory on which peoples of the world now gather.”,other,,
+D1_0022,INSY 661,other,,
+D1_0023,Database and Distributed Systems for Analytics,other,,
+D1_0024,Summer 2026,other,,
+D1_0025,Tue and Thu (Section 75: 11:35-2:25 PM; Section 76: 2:35-5:25 PM),course schedule,,
+D1_0026,"[Last edited: July 10, 2026]",other,,
+D1_0027,Instructor: Animesh,contact information,,
+D1_0028,Bronfman 566,contact information,,
+D1_0029,[EMAIL],contact information,,
+D1_0030,Office Hours: Wed (12.00 to 1:30pm) or by appointment,contact information,,
+D1_0031,Course Description,other,,
+D1_0032,1. Evaluate data needs in an organization and develop a conceptual model that captures the,other,,
+D1_0033,business requirements,other,,
+D1_0034,2. Make informed decisions in database design and data management,other,,
+D1_0035,"3. Design and develop a relational database (e.g., MySQL) to store data",other,,
+D1_0036,"4. Analyse data, using basic and advanced SQL queries",other,,
+D1_0037,"5. Create a graph database (e.g., Neo4j) to analyze complex relationships in data",other,,
+D1_0038," Connolly, T. M., & Begg, C. E. (2015). Database systems: A practical",reading,,
+D1_0039,"approach to design, implementation, and management. Pearson.",reading,,
+D1_0040," Hoffer, Venkataraman, and Topi. (2016). Modern database management",reading,,
+D1_0041,(12th ed.). Pearson. ISBN-13: 978-,reading,,
+D1_0042,1292101859. https://mcgill.on.worldcat.org/oclc/68622917,reading,,
+D1_0043," Watson, Richard. Data management: Databases and organizations (6th ed.,",reading,,
+D1_0044,"Open Edition), Prospect Press.",reading,,
+D1_0045,ASIN: B00E8HS8N2 https://www.richardtwatson.com/open/Reader/_book/,reading,,
+D1_0046,data-management-databases-and-analytics.html,reading,,
+D1_0047,Hardware/Software,other,,
+D1_0048,Required software includes the following:,other,,
+D1_0049, EdSTEM - free to use through myCourses (how-to instructions ),other,,
+D1_0050, Feedback Fruits - free to use through myCourses (how-to instructions ),other,,
+D1_0051, Neo4j Sandbox - free to use and tutorials available online,other,,
+D1_0052,Optional software/platform includes:,other,,
+D1_0053,Course Objectives,other,,
+D1_0054,"By the end of this course, you will be able to:",other,,
+D1_0055,Course Materials,other,,
+D1_0056,Optional,other,,
+D1_0057,Textbook,reading,,
+D1_0058, DBfiddle : MySQL testing environment,other,,
+D1_0059,Course Format,other,,
+D1_0060,"Class sessions will include lectures, discussions, computer demonstrations, and lab sessions.",other,,
+D1_0061,"Given the objectives of the course and the rapidly changing nature of this field, emphasis will be",other,,
+D1_0062,placed on the process of “learning how to learn” rather than on “memorizing” the contents.,other,,
+D1_0063,Course Requirements,other,,
+D1_0064,Class Participation,participation,,
+D1_0065,Students are expected to attend all classes and to be on time. All students are expected to do,participation,,
+D1_0066,the assigned readings before class and to participate in class discussions. Class participation,participation,,
+D1_0067,may also include pop quizzes and/or participation in online activities assigned to the class. If you,participation,,
+D1_0068,"cannot attend a class, please let me know. In that case, you can participate by going through the",participation,,
+D1_0069,"content covered during the class (by referring to the slides, watching the recorded class, and/or",participation,,
+D1_0070,talking to your peers) and providing a 1-2 page report summarizing the content covered.,participation,,
+D1_0071,Course Outline Page 2,other,,
+D1_0072,Week | Activity,other,,
+D1_0073,Week 3–4 | Individual work on project + submission to group,assignment,,
+D1_0074,Week 5 | Group meeting + final group submission,assignment,,
+D1_0075,Week 6 | Group member contributions evaluation (Feedback Fruits),participation,,
+D1_0076,Week 6 | Peer review of other group submissions (Feedback Fruits),participation,,
+D1_0077,"In addition to in-class participation, students are expected to participate on mycourses discussion",participation,,
+D1_0078,board to ask questions as well as answer questions related to the topics covered in each class.,participation,,
+D1_0079,Students can also engage with other content by sharing/liking valuable content.,participation,,
+D1_0080,Assignments,other,,
+D1_0081,There will be 2 assignments to be submitted on myCourses. They will consist of individual work.,assignment,,
+D1_0082,Instructions and deadlines for both of these assignments will be posted on MyCourses and,assignment,,
+D1_0083,provided during appropriate classes.,assignment,,
+D1_0084,Group Project,assignment,,
+D1_0085,A major objective of the course is to develop an understanding of designing a database system to,assignment,,
+D1_0086,store data and retrieve data to meet analytical requirements. Project teams will consist of 4-6,assignment,,
+D1_0087,students. The instructor will create the groups. The project would require you to conduct,assignment,,
+D1_0088,"conceptual data modeling, logical & physical database design, and create/manipulate data using",assignment,,
+D1_0089,SQL. The project grade is a team grade. In addition there will be a peer review process through,assignment,,
+D1_0090,which individual grades may be adjusted. Details of the project will be provided in class and,assignment,,
+D1_0091,posted on mycourses.,assignment,,
+D1_0092,The Group Capstone Project consists of four parts:,assignment,,
+D1_0093,1. Individual Work Submission to Group,assignment,,
+D1_0094,2. Group Synthesis & Final Submission,assignment,,
+D1_0095,3. Group Member Evaluation (FeedbackFruits),assignment,,
+D1_0096,4. Peer Review of other Group Submissions (FeedbackFruits),assignment,,
+D1_0097,"Together, these four parts form the overall grade for the Capstone Project.",assignment,,
+D1_0098,"In the Group Capstone Project, you will create a database and queries to meet the",assignment,,
+D1_0099,"requirements of a given organizational context (ACME Simulators). To succeed, you must",assignment,,
+D1_0100,demonstrate mastery of course content from Modules 1–4.,assignment,,
+D1_0101,"You will be assigned to a team of 4–6 students, but unlike traditional group work, this project",assignment,,
+D1_0102,"follows a progressive collaboration model: a) You will first work independently, b) then learn",assignment,,
+D1_0103,"from group peers, c) then collaborate to produce a stronger group solution.",assignment,,
+D1_0104,Project Timeline,assignment,,
+D1_0105,NOTE: Use of AI,policy,,
+D1_0106,The use of generative AI tools is permitted for the individual portion of this assignment. You must,policy,,
+D1_0107,be transparent about your use of AI and include appropriate acknowledgements or citations,policy,,
+D1_0108,consistent with McGill University’s academic integrity and citation guidelines. AI outputs should,policy,,
+D1_0109,be critically evaluated and must not be submitted as your own original work without proper,policy,,
+D1_0110,attribution.,policy,,
+D1_0111,Deliverable: A written project report (details will be provided in class and on mycourses) which,assignment,,
+D1_0112,"will include a) Requirements Analysis (ERD) and relations, b) DDL and DML to create Database",assignment,,
+D1_0113,"(Tables/Views) and queries. In additional, each team will submit a powerpoint/pdf slide deck (as if",assignment,,
+D1_0114,"they had to present their project to clients) where team members describe the requirements, the",assignment,,
+D1_0115,Course Outline Page 3,other,,
+D1_0116,Assignment 1 | 10%,assignment,,
+D1_0117,Assignment 2 | 10%,assignment,,
+D1_0118,Class Participation | 5%,participation,,
+D1_0119,Project | 15% | Group (randomly assigned),assignment,,
+D1_0120,In-class Exam | 20% | 6th Aug 2026,exam,,
+D1_0121,Final Exam | 40% | TBA,exam,,
+D1_0122,"ERD model and any alternatives models considered, explain the logic behind 1-2 most complex",assignment,,
+D1_0123,"queries, challenges faced, overall learnings etc.,.",assignment,,
+D1_0124,Course Web Site,other,,
+D1_0125," All handouts, grades, updates and news will be posted on MyCourses.",other,,
+D1_0126, Use the discussion forum to post your course related questions instead of e-mailing your,other,,
+D1_0127,"professor. This is more efficient than individual back-and-forth e-mail. However, if the",other,,
+D1_0128,"issue is urgent, personal/sensitive, or has not been answered on discussion forum,",other,,
+D1_0129,please email me.,other,,
+D1_0130," Before posting a question, make sure that you read the other questions that other",other,,
+D1_0131,"students have posted. Often, you will find the answer to your question there. Also, try to",other,,
+D1_0132,answer any open question if you think you know the answer.,other,,
+D1_0133, The use of the discussion board is restricted to course material and will be monitored.,other,,
+D1_0134,Evaluation Methods,other,,
+D1_0135,"Project would be graded by the instructor/TA, however, I may take peer (your colleagues’) input",assignment,,
+D1_0136,"as well. In that case, the overall grade for project will be a weighted combination of the peer and",assignment,,
+D1_0137,instructor/TA scores. Every effort is made to complete grading and record results within one,assignment,,
+D1_0138,"week, although schedule conflicts may sometimes delay grading.",assignment,,
+D1_0139,Peer Evaluation/Grading,participation,,
+D1_0140,a) Where will the Peer Evaluation activity take place (in class/out of class;,participation,,
+D1_0141,"online/offline)? – outside of the classroom using online tool – FeedbackFruits, which is",participation,,
+D1_0142,accessible through mycourses.,participation,,
+D1_0143,"b) To how many peers will students give feedback, and from how many will they",participation,,
+D1_0144,receive feedback? – Each student will grade other team’s projects (based on the project,participation,,
+D1_0145,"reports/deliverables). Guidelines (questions, rubrics, checklists, rating scales) will be",participation,,
+D1_0146,provided to perform these peer grading tasks.,participation,,
+D1_0147,c) Will the feedback be anonymous? Yes.,participation,,
+D1_0148,All the peer grading efforts will be counted towards class participation.,participation,,
+D1_0149,Final Grades,other,,
+D1_0150,The final course grades will be determined as follows:,policy,,
+D1_0151,1. A raw total score will be computed for each student in each major performance area.,policy,,
+D1_0152,2. A total score for each student will be computed by multiplying the raw scores in each area,policy,,
+D1_0153,by the grade weights.,policy,,
+D1_0154,"For overall grades, please refer to the Faculty Grading Policy.",policy,,
+D1_0155,Course Outline Page 4,other,,
+D1_0156,"Session | Date | Topics | HW
+Assigned | HW Due",other,,
+D1_0157,"1 | 14-July | Course Intro & Expectations; Why do we need
+DBMS? How DBMS Works?",course schedule,,
+D1_0158,"Attributes of Data; History of DBMS; Problems with
+Data Management Systems; Data Modelling
+(Entity, Attribute, Identifier, Relationship); Amazon
+DB Requirement; Database design (Conceptual,
+Logical and Physical Design - DDL) and Database
+Manipulation – DML (Introduction to SQL)",course schedule,,
+D1_0159,"2 | 16-July | Conceptual and Logical Modeling: Single Entity;
+SQL: DDL (Create Table, Primary Key; Insert Into),
+DML (INSERT, SELECT - WHERE, AND, IN, NOT
+IN, ORDER BY, LIKE, DISTINCT, NOT NULL, OR,
+NOT, BETWEEN, LIMIT) | HW #1",course schedule,,
+D1_0160,"3 | 21-July | Conceptual and Logical Modeling: Multiple
+Entities (relationships, cardinalities); SQL: DDL
+(Foreign Key, On Delete), DML
+(DELETE/UPDATE; SELECT – Inner join and outer
+join concepts)",course schedule,,
+D1_0161,4 | 23-July | Continued…. | HW #2,course schedule,,
+D1_0162,"5 | 28-July | SQL: Aggregate Functions (COUNT, AVG, SUM,
+MIN, MAX), Group By, Having, Subqueries",course schedule,,
+D1_0163,6 | 30-July | Continued … | HW #1,course schedule,,
+D1_0164,"7 | 4-Aug | SQL: Correlated Subqueries, Views, Union,
+Intersect",course schedule,,
+D1_0165,8 | 6-Aug | Midterm Exam (1 hour 30 min); class continues,course schedule,,
+D1_0166,after the exam,course schedule,,
+D1_0167,"9 | 11-Aug | Normalization; Practice Exercises (ERD,",course schedule,,
+D1_0168,"Normalization, SQL); Views",course schedule,,
+D1_0169,10 | 13-Aug | Graph Database | HW#2,course schedule,,
+D1_0170,11 | 18-Aug | Continued…,course schedule,,
+D1_0171,"12 | 20-Aug | Transaction Management; ACID, concurrency and
+locks | Project
+Submission",course schedule,,
+D1_0172,Indexing,course schedule,,
+D1_0173,"13 | 25-Aug | Data Warehouse | Peer
+Evaluations",course schedule,,
+D1_0174,"In the event of extraordinary circumstances beyond the University’s control, the content",policy,,
+D1_0175,and/or evaluation scheme in this course is subject to change.,policy,,
+D1_0176,Class Schedule,other,,
+D1_0177, This is a brief summary of the current plan for session-by-session topics and readings.,other,,
+D1_0178, This schedule may change so check on MyCourses for updates on topics and readings.,other,,
+D1_0179,Course Outline Page 5,other,,
+D1_0180,Final Exam Review,other,,
+D1_0181,TBA | Final Exam (3 hours duration),exam,,
+D1_0182,Course Policies,other,,
+D1_0183, Class Behavior,policy,,
+D1_0184, It is strongly suggested that you limit your absences. You are responsible for:,policy,,
+D1_0185, Everything that is covered in class & Course handouts,policy,,
+D1_0186, Materials in the notes and reading material posted/assigned on MyCourses.,policy,,
+D1_0187, All electronic devices (cell phones & beepers) must be turned off during class time.,policy,,
+D1_0188, Disruptive behavior (in spite of Instructor’s warnings) will not be tolerated. Your class,policy,,
+D1_0189,participation marks will be lowered if you are found to be constantly disrupting the class,policy,,
+D1_0190,or not following the “code of professional conduct in the classroom”.,policy,,
+D1_0191, Assignments and Exams,other,,
+D1_0192," All assignments and exams must include your name, student number and section",policy,,
+D1_0193,number (else you will lose marks!).,policy,,
+D1_0194," Late assignments will be assessed a late penalty of 20% per day, and assignments",policy,,
+D1_0195,over two days late will not be accepted.,policy,,
+D1_0196, Always make sure you have a backup of your assignments.,policy,,
+D1_0197," If you are not satisfied with the grading of an assignment or exam, you may request a",policy,,
+D1_0198,review within 1 week of grade posting.,policy,,
+D1_0199, Indicate in writing where and why you feel the marks are unjustified and give it back,policy,,
+D1_0200,to the instructor for re-grading. Note that the entire assignment or exam will be re-,policy,,
+D1_0201,graded and your grade can go up or down (or stay the same).,policy,,
+D1_0202, “The University Student Assessment Policy exists to ensure fair and equitable,policy,,
+D1_0203,academic assessment for all students and to protect students from excessive,policy,,
+D1_0204,workloads e.g. the timing of evaluation due dates and weighting of final,policy,,
+D1_0205,examinations.”,policy,,
+D1_0206, Academic Integrity,other,,
+D1_0207," McGill University values academic integrity. Therefore, all students must understand",policy,,
+D1_0208,"the meaning and consequences of cheating, plagiarism and other academic offences",policy,,
+D1_0209,under the Code of Student Conduct and Disciplinary Procedures (see,policy,,
+D1_0210,www.mcgill.ca/students/srr/honest for more information),policy,,
+D1_0211, Language of graded written work,other,,
+D1_0212," In accord with McGill University’s Charter of Students’ Rights, students in this",policy,,
+D1_0213,course have the right to submit in English or in French any written work that is to,policy,,
+D1_0214,be graded.,policy,,
+D1_0215," Commitment to Equity, Diversity and Inclusion",other,,
+D1_0216,"As the instructor of this course, I endeavor to provide an inclusive learning environment. I",policy,,
+D1_0217,"work to include topics related to Equity, Diversity and Inclusion in the class, to use gender",policy,,
+D1_0218,"neutral language where possible, and to include diverse representation in cases and class",policy,,
+D1_0219,"perspectives. If you experience barriers to learning in this course, do not hesitate to discuss",policy,,
+D1_0220,"them with me and Office for Students with Disabilities, [PHONE]. If you experience or",policy,,
+D1_0221,"are aware of other EDI-related issues (e.g., micro-aggressions, inappropriate language,",policy,,
+D1_0222,"harassment) in or out of class, please see the Desautels EDI webpage for information on",policy,,
+D1_0223,your options for reporting,policy,,
+D1_0224,Course Outline Page 6,other,,
+D1_0225, McGill Preparedness Planning,other,,
+D1_0226,"“In the event of extraordinary circumstances beyond the University’s control, the content",policy,,
+D1_0227,and/or evaluation scheme in this course is subject to change.”,policy,,
+D1_0228, Class Recording and Guest Lectures Via Zoom: I may record live classes and post it on,policy,,
+D1_0229,"mycourses, along with any relevant recorded videos. Since the class sessions may be",policy,,
+D1_0230,"recorded, your image, voice and name may be disclosed to classmates. Note that by",policy,,
+D1_0231,"remaining in sessions that are being recorded, you are agreeing to the recording.",policy,,
+D1_0232,o I remind everyone of their responsibility in ensuring that this video and,policy,,
+D1_0233,associated material are not reproduced or placed in the public domain.,policy,,
+D1_0234,This means that each of you can use it for your educational (and research),policy,,
+D1_0235,"purposes, but you cannot allow others to use it, by putting it up on the Internet or",policy,,
+D1_0236,by giving it or selling it to others who may also copy it and make it available.,policy,,
+D1_0237,"o “© Instructor-generated course materials (e.g., handouts, notes, summaries,",policy,,
+D1_0238,exam questions) are protected by law and may not be copied or distributed in,policy,,
+D1_0239,any form or in any medium without explicit permission of the instructor. Note,policy,,
+D1_0240,that infringements of copyright can be subject to follow up by the University,policy,,
+D1_0241,under the Code of Student Conduct and Disciplinary Procedures.”,policy,,
+D1_0242," For the guest speakers who cannot come to the class, we will use Zoom or MS Teams",other,,
+D1_0243,to bring such speakers to our classroom.,other,,
+D1_0244,Course Outline Page 7,other,,
+D1_0245,Code of Professional Conduct in the Classroom,policy,,
+D1_0246,Desautels Faculty of Management - McGill University,other,,
+D1_0247,"In preparing our students for careers in business, government, and non-profit organizations, it is",policy,,
+D1_0248,essential that we strive for the highest levels of professionalism. Central to that objective is the,policy,,
+D1_0249,development of a respectful and professional atmosphere in and around the classroom. It is,policy,,
+D1_0250,expected that both students and professors will treat each other as well as visitors to the Faculty,policy,,
+D1_0251,"with respect and consideration. In order to foster such an environment, the following is expected",policy,,
+D1_0252,of all parties:,policy,,
+D1_0253,Communal Responsibilities:,policy,,
+D1_0254, Classroom Preparation: Students and professors must come to class prepared for that,policy,,
+D1_0255,day’s topic and ready to engage themselves.,policy,,
+D1_0256," Timeliness: Both students and professors should arrive before the official start of class,",policy,,
+D1_0257,such that the professor then begins class on time. It is the responsibility of the professor,policy,,
+D1_0258,"to then end class on time, thus not causing students to be late for their next class.",policy,,
+D1_0259," Food: Individuals should be discreet in the bringing of food into the classroom, and it is",policy,,
+D1_0260,the responsibility of each person to properly dispose of any waste they may create so as,policy,,
+D1_0261,not to detract from the development of a professional atmosphere.,policy,,
+D1_0262,Student Responsibilities:,policy,,
+D1_0263, Electronics: Electronics should only be used in support of the classroom experience.,policy,,
+D1_0264,"Towards this end, the following policies hold:",policy,,
+D1_0265, Cell phones/blackberries should be turned completely “Off” (Using the “Silent”,policy,,
+D1_0266,mode is not sufficient). At no time should someone during the course of the class,policy,,
+D1_0267,"engage in making/receiving phone calls, sending/receiving SMS’s/emails, using",policy,,
+D1_0268,"cameras, or surfing the internet with such devices.",policy,,
+D1_0269," The use of computers is at the discretion of the professor, and should be made",policy,,
+D1_0270,"clear by him/her. If they are allowed, they should only be used to support that",policy,,
+D1_0271,"day’s material (i.e., taking notes, using the web as directed by the",policy,,
+D1_0272,"professor). Checking email, surfing the web for non-class related topics,",policy,,
+D1_0273,"chatting on the net, or working on other projects are not acceptable forms of",policy,,
+D1_0274,behavior.,policy,,
+D1_0275," All other forms of electronics (i-pods, MP3 players, PDAs, etc), should also be",policy,,
+D1_0276,maintained in the “Off” position.,policy,,
+D1_0277, Newspapers/Other Material: No one should be reading newspapers or other material,policy,,
+D1_0278,not related to that day’s class.,policy,,
+D1_0279, Leaving Class: Students should not be walking in and out of class to attend to other,policy,,
+D1_0280,matters.,policy,,
+D1_0281,Professor Responsibilities:,policy,,
+D1_0282," Class Cancellation: If a professor cancels a class, he/she must reschedule it with proper",policy,,
+D1_0283,notice to all students. The Area Coordinator and Associate Dean Academic should be,policy,,
+D1_0284,notified of such cancellations.,policy,,
+D1_0285," Returning Assignments: Assuming their assignments are turned in on time, students are",policy,,
+D1_0286,entitled to have their coursework returned within a reasonable amount of time and be,policy,,
+D1_0287,provided with appropriate feedback.,policy,,
+D1_0288, Final Grade Submission: Professors are required to submit final grades in accordance,policy,,
+D1_0289,with university-designated deadlines.,policy,,
+D1_0290,Course Outline Page 8,other,,
+D1_0291,Appendix,other,,
+D1_0292,Class Participation Grading Rubric,participation,,
+D1_0293,Course Outline Page 9,other,,
+D1_0294,Database Design and Implementation Project – Grading Rubric,assignment,,
+D1_0295,Outstanding | Adequate | Not Adequate,other,,
+D1_0296,"Conceptual Model
+(Overall ER Model) | Logically designed the
+database design exhibiting a
+firm understanding of ERD
+notation
+Completely and accurately
+designed the ER model.
+Correctly interpreted all the
+Business Rules and created
+all necessary relations
+correctly indicating the
+maximum cardinalities.
+40 points | Exhibited a partial
+understanding of database
+design using ERD
+Some minor inaccuracies in
+the ER model. Correctly
+Interpreted most Business
+Rules and created most of
+the necessary relations
+with some mistakes in the
+cardinalities.
+20 points | Exhibited minimal
+understanding of
+database design using
+ERD
+Inaccurate design that
+poses a serious challenge
+to the database goals.
+20 points",assignment,,
+D1_0297,"Logical Model | Created all of the tables
+defined in project
+requirements
+Correctly created PK and FK.
+20 points | Created most of the tables
+defined in project
+requirements
+Some PK and FK are
+wrong/missing.
+10 points | Missed one or more
+critical tables that are
+must to model project
+requirements.
+5 points",assignment,,
+D1_0298,"Implementation
+(DDL) | Created all tables properly
+using correct DDL SQL
+statements
+Completely populated
+tables with correct data
+elements reflecting the ERD
+design.
+10 points | Created most of the tables
+properly using correct DDL
+SQL statements.
+Populated tables with
+majority of data elements
+outlined in the ERD design.
+5 points | Created tables properly
+using DDL SQL statements
+with significant errors.
+Populated tables with
+minimal data elements
+defined in project the ERD
+design.
+1 points",assignment,,
+D1_0299,"Queries/Views
+(DML) | Created relevant queries
+properly. All of the 5
+selected queries are
+extremely challenging,
+interesting and useful.
+60 points | Relevant queries partially
+correct. Most of the 5
+selected queries are
+moderately challenging,
+interesting and useful.
+20 points | Most Queries incorrect.
+Most of the 5 selected
+queries are not
+challenging, interesting
+and useful.
+10 points",assignment,,
+D1_0300,Project Grading Rubric,assignment,,
+D1_0301,Course Outline Page 10,other,,

@@ -1,0 +1,377 @@
+block_id,text,llm_label,label,notes
+D3_0001,Fatih Nayebi,contact information,,
+D3_0002,Armstrong - 255,contact information,,
+D3_0003,[PHONE],contact information,,
+D3_0004,[EMAIL],contact information,,
+D3_0005,INSY 695 75/76 - Advanced Topics in Information Systems:,other,,
+D3_0006,Enterprise Data Science & ML in Production I,other,,
+D3_0007,75: 01/09 to 02/21 08:35 - 11:25 & 02/28 08:35 – 09:55,course schedule,,
+D3_0008,76: 01/09 to 02/21 14:35 - 17:25 & 02/28 14:35 - 15:55,course schedule,,
+D3_0009,"(Revised on December 20, 24)",other,,
+D3_0010,Instructor Tutors,other,,
+D3_0011,Name: Necmiye Genc & Adrian Alarcon Delgado,contact information,,
+D3_0012,Class room /room: Bronfman – room: 423,contact information,,
+D3_0013,Telephone: -,contact information,,
+D3_0014,Email: TBD,contact information,,
+D3_0015,Course Summary,other,,
+D3_0016,INSY 695 75 Enterprise Data Science & Machine Learning in Production I,other,,
+D3_0017,• Enterprise Artificial Intelligence Strategy,other,,
+D3_0018,• Enterprise Data Science,other,,
+D3_0019,o R&D Approach,other,,
+D3_0020,o End-to-end Data Science Lifecycle,other,,
+D3_0021,o Data Science Best Practices,other,,
+D3_0022,• Feature Engineering,other,,
+D3_0023,• Feature Subset Selection & Dimensionality Reduction,other,,
+D3_0024,• An introduction to Distributed Data Systems,other,,
+D3_0025,• An introduction to NoSQL Data Stores & Big Data Files,other,,
+D3_0026,• The State Of The Art (SOTA) Machine Learning,other,,
+D3_0027,o Supervised Learning,other,,
+D3_0028,o Unsupervised Learning,other,,
+D3_0029,o Semi and Self Supervised Learning,other,,
+D3_0030,• Special Topics in Machine Learning & Deep Learning,other,,
+D3_0031,INSY 695 – Advanced Topics in Information Systems: Enterprise Data Science & ML in Production I - Winter 2024 Page 1 of 12,other,,
+D3_0032,Context,other,,
+D3_0033,"Today's modern enterprises utilize distributed cloud architectures, sustainable data science best practices and employ",other,,
+D3_0034,the best talents to achieve great results on their AI investments. It is crucial for students to understand and articulate,other,,
+D3_0035,the required key concepts in order to become successful in enterprise data science and machine learning,other,,
+D3_0036,engineering. This course enables and empowers students to play a pivotal role in enterprises by providing fundamental,other,,
+D3_0037,"concepts and best practices of a sustainable and world class data science, machine learning, and AI strategy.",other,,
+D3_0038,Overview,other,,
+D3_0039,"Built considering real-life project work and data science use cases, this course covers fundamental concepts and best",other,,
+D3_0040,"practices required to implement sustainable, scalable and enterprise grade artificial intelligence (AI), data science, and",other,,
+D3_0041,machine learning (ML) products.,other,,
+D3_0042,It answers questions such as:,other,,
+D3_0043,o How does an AI platform/practice operate within a major organization?,other,,
+D3_0044,o How to leverage concepts/outputs of ML / DL and how to adopt AI across the enterprises,other,,
+D3_0045,"After completion of the course, students should have an understanding of concepts like: AI and data science strategy,",other,,
+D3_0046,"data-driven organization, data architecture and cloud native infrastructure, distributed data systems, NoSQL data stores",other,,
+D3_0047,"and big data files, batch and stream processing, enterprise data science, real-world ML in production, ML Engineering,",other,,
+D3_0048,"AutoML, model explainability, fairness and bias in ML, and securing AI solutions.",other,,
+D3_0049,Objective,other,,
+D3_0050,It is now widespread for enterprises to accumulate a lot of data to better understand their clients and to gain a significant,other,,
+D3_0051,"competitive advantage in the market. To process and leverage the big data, enterprises require a well-defined strategy,",other,,
+D3_0052,"multiple roles (e.g. product manager, business translator, data analyst, data engineer, data scientist, MLOps engineer,",other,,
+D3_0053,"ML engineer), a robust infrastructure, automated, scalable, available and performant AI solutions. No matter what role",other,,
+D3_0054,"you end up assuming in your career, it is important to have an understanding of the overall architecture and process.",other,,
+D3_0055,"To appreciate how enterprises release AI products as efficiently as possible, we will cover how enterprises utilize an agile",other,,
+D3_0056,approach to data science by leveraging best practices/tools such as AutoML and by adopting DataOps and MLOps,other,,
+D3_0057,"practices that automate, track and reproduce data science experiments. As the biggest challenges in enterprises are related",other,,
+D3_0058,"to the change management and are human centric, model explainability and interpretability can help the adoption of AI",other,,
+D3_0059,products while fairness and security practices ensure created models are not biased and are secure against attacks.,other,,
+D3_0060,Course Material,other,,
+D3_0061,1. Lecture notes,reading,,
+D3_0062,Presentation decks that will be used for lectures will be distributed via myCourses.,reading,,
+D3_0063,"Additional material such as guides, and cheat sheets will be distributed via myCourses as well.",reading,,
+D3_0064,"2. Texts (Recommended, i.e., not required):",reading,,
+D3_0065,Recommended readings include selected chapters from books:,reading,,
+D3_0066,"1. Martin Kleppmann, Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems,",reading,,
+D3_0067,"ISBN-13: 978-1449373320, Chapters: 5, 6, and 7.",reading,,
+D3_0068,"2. Aurélien Géron, Ha nds-On Machine Learning with Scikit-Learn, Keras, and TensorFlow: Concepts, Tools, Techniques to Build",reading,,
+D3_0069,Intelligent Systems (3rded). ISBN-13: 978-149203264 9 .,reading,,
+D3_0070,INSY 695 – Advanced Topics in Information Systems: Enterprise Data Science & ML in Production I - Winter 2024 Page 2 of 12,other,,
+D3_0071,"3. Hutter, F., Kotthoff, L., & Vanschoren, J. (2019). Automated machine learning: methods, systems, challenges. Retrieved from",reading,,
+D3_0072,https://www.automl.org/book/,reading,,
+D3_0073,"4. Ghristoph Molnar, Interpretable Machine Learning, Retrieved from",reading,,
+D3_0074,https://christophm.github.io/interpretable-ml-book/,reading,,
+D3_0075,"5. Barocas, S., Hardt, M., Narayanan, A., Fairness and Machine Learning: Limitations and opportunities, Retrieved from",reading,,
+D3_0076,https://fairmlbook.org/,reading,,
+D3_0077,And recommended articles (papers) from arXiv or NeurIPS proceedings:,reading,,
+D3_0078,"1. Yu, B., & Kumbier, K. (2019). Veridical Data Science. 1–13. Retrieved from http://arxiv.org/abs/1901.08152",reading,,
+D3_0079,"2. Schölkopf, B. (2019). Causality for Machine Learning. 1–20. Retrieved from http://arxiv.org/abs/1911.10500",reading,,
+D3_0080,"3. Li, Q., Wen, Z., Wu, Z., Hu, S., Wang, N., & He, B. (2019). Federated Learning Systems: Vision, Hype and Reality for Data",reading,,
+D3_0081,Privacy and Protection. 1–15. Retrieved from http://arxiv.org/abs/1907.09693,reading,,
+D3_0082,"4. Gijsbers, P., Vanschoren, J., & Olson, R. S. (2017). Layered TPOT: Speeding up tree-based pipeline optimization. CEUR",reading,,
+D3_0083,"Workshop Proceedings, 1998. Retrieved from https://arxiv.org/abs/1801.06007",reading,,
+D3_0084,"5. Elsken, T., Metzen, J. H., & Hutter, F. (2019). Neural architecture search: A survey. Journal of Machine Learning Research,",reading,,
+D3_0085,"20, 1–21. Retrieved from https://arxiv.org/abs/1808.05377",reading,,
+D3_0086,"6. Mehrabi, N., Morstatter, F., Saxena, N., Lerman, K., & Galstyan, A. (2019). A Survey on Bias and Fairness in Machine",reading,,
+D3_0087,Learning. Retrieved from http://arxiv.org/abs/1908.09635,reading,,
+D3_0088,"7. Rauber, J., Brendel, W., & Bethge, M. (2017). Foolbox: A Python toolbox to benchmark the robustness of machine learning models.",reading,,
+D3_0089,Retrieved from http://arxiv.org/abs/1707.04131,reading,,
+D3_0090,"8. Papernot, N., Faghri, F., Carlini, N., Goodfellow, I., Feinman, R., Kurakin, A., … McDaniel, P. (2016). Technical Report on",reading,,
+D3_0091,the CleverHans v2.1.0 Adversarial Examples Library. 1–12. Retrieved from http://arxiv.org/abs/1610.00768,reading,,
+D3_0092,"9. Madry, A., Makelov, A., Schmidt, L., Tsipras, D., & Vladu, A. (2018). Towards deep learning models resistant to adversarial",reading,,
+D3_0093,"attacks. 6th International Conference on Learning Representations, ICLR 2018 - Conference Track Proceedings, 1–28.",reading,,
+D3_0094,Retrieved from https://arxiv.org/abs/1706.06083v4,reading,,
+D3_0095,"10. Moritz, P., Nishihara, R., Wang, S., Tumanov, A., Liaw, R., Liang, E., … Stoica, I. (2017). Ray: A Distributed Framework for",reading,,
+D3_0096,Emerging AI Applications. Retrieved from http://arxiv.org/abs/1712.05889,reading,,
+D3_0097,"11. Chollet, F. (2019). On the Measure of Intelligence. 1–64. Retrieved from http://arxiv.org/abs/1911.01547",reading,,
+D3_0098,"12. Lake, B. M., Ullman, T. D., Tenenbaum, J. B., & Gershman, S. J. (2017). Building machines that learn and think like people.",reading,,
+D3_0099,"Behavioral and Brain Sciences, 40(2012), 1–58. Retrieved from https://arxiv.org/abs/1604.00289",reading,,
+D3_0100,"13. Roelofs, R., Miller, J., Hardt, M., Fridovich-keil, S., Schmidt, L., & Recht, B. (2019). A Meta-Analysis of Overfitting in",reading,,
+D3_0101,"Machine Learning. Nips, (NeurIPS). Retrieved from https://papers.nips.cc/paper/9117-a-meta-analysis-of-overfitting-",reading,,
+D3_0102,in-machine-learning,reading,,
+D3_0103,"14. Oprescu, M., Syrgkanis, V., & Wu, Z. S. (2018). Orthogonal Random Forest for Causal Inference. Retrieved from",reading,,
+D3_0104,http://arxiv.org/abs/1806.03467,reading,,
+D3_0105,"15. Yang, Y., Caluwaerts, K., Iscen, A., Tan, J., & Finn, C. (2019). NoRML: No-Reward Meta Learning. Retrieved from",reading,,
+D3_0106,http://arxiv.org/abs/1903.01063,reading,,
+D3_0107,"3. myCourses website: Students are responsible for checking the website regularly for announcements, assignments and",policy,,
+D3_0108,supplementary material. We consider posting information in the MyCourses website to be sufficient notice for you to be held,policy,,
+D3_0109,responsible for it.,policy,,
+D3_0110,4. Software: The course will involve extensive use of the following platform / tools / frameworks:,other,,
+D3_0111,• Microsoft Azure: The cloud provider,other,,
+D3_0112,• Docker: The containerization engine,other,,
+D3_0113,• Kubernetes: The container orchestration platform,other,,
+D3_0114,"• Databricks (Apache Spark): Available as a resource on Azure or as a community edition, for free at:",other,,
+D3_0115,INSY 695 – Advanced Topics in Information Systems: Enterprise Data Science & ML in Production I - Winter 2024 Page 3 of 12,other,,
+D3_0116,Assignment | Due Date | Weight,other,,
+D3_0117,"Individual Assignment 1
+An end-to-end Machine Learning project with your own selected use case
+and dataset (e.g. https://github.com/ageron/handson-
+ml2/blob/master/02_end_to_end_machine_learning_project.ipynb) | Consult myCourses | 20%",assignment,,
+D3_0118,"Individual Assignment 2
+Causal inference for your selected use case and dataset | Consult myCourses | 20%",assignment,,
+D3_0119,https://community.cloud.databricks.com,other,,
+D3_0120,• PyChram: Python and Data Science IDE – Available for academic use to students and teachers at:,other,,
+D3_0121,https://www.jetbrains.com/student/,other,,
+D3_0122,"• Python Dev Tools: pipenv, pytest, black, mypy, flake8, pytest-cov, pipenv-setup",other,,
+D3_0123,"• Open-source Python Data Science Stack: Numpy, Scipy, Pandas, Scikit-Learn, Keras, TensorFlow –",other,,
+D3_0124,Can be installed / run on the Databricks or installed via pipenv / pip / conda and run locally in PyCharm,other,,
+D3_0125,or Jupyter Notebooks,other,,
+D3_0126,• H2O.ai AutoML: Can be installed via pipenv / pip / conda and run locally in PyCharm or Jupyter,other,,
+D3_0127,Notebooks,other,,
+D3_0128,• H2O.ai Sparkling Water AutoML: Installed / run on the Databricks,other,,
+D3_0129,"• Other AutoML python packages such as TPOT and AutoKeras, installed / run locally or on",other,,
+D3_0130,Databricks,other,,
+D3_0131,• LIME and SHAP explainability libraries: Installed / run locally or on Databricks,other,,
+D3_0132,• EconML: A python package for ML-based heterogeneous treatment effects estimation (causal,other,,
+D3_0133,"inference), can be installed / run locally or on Databricks.",other,,
+D3_0134,• Confluent (Apache Kafka): Available as a resource on Azure or other major cloud providers:,other,,
+D3_0135,https://www.confluent.io/confluent-cloud,other,,
+D3_0136,Note: This service is not free and requires a valid credit card to be activated. Confluent provides up to,other,,
+D3_0137,$50 USD off the bill each calendar month for the first three months which should be sufficient for the,other,,
+D3_0138,course. Please use the provided resources carefully to not exceed the free usage limits. In case you do,other,,
+D3_0139,"not have a credit card or not willing to subscribe, you can install confluent locally.",other,,
+D3_0140,We post guides / cheat sheets / reference urls for the above tools/libraries/frameworks on myCourses. Please download them in,other,,
+D3_0141,advance if you require additional material.,other,,
+D3_0142,Course Evaluation,other,,
+D3_0143,Grading will be according to the guidelines of the Desautels Faculty of Management. It will be based on three individual,policy,,
+D3_0144,"assignments, one group final assignment and class participation. The distribution of grades is given below:",policy,,
+D3_0145,INSY 695 – Advanced Topics in Information Systems: Enterprise Data Science & ML in Production I - Winter 2024 Page 4 of 12,other,,
+D3_0146,"Final Group Project
+Final presentation: 15%, final submission: 30% | Presentation: Consult
+myCourses
+Final Submission: Consult
+myCourses | 45%",assignment,,
+D3_0147,Class Participation | 15%,participation,,
+D3_0148,Assignments,other,,
+D3_0149,1. There will be 2 individual assignments. All assignments are mandatory and will count toward your final grade.,policy,,
+D3_0150,"You will have enough time to complete and submit each assignment and in average, it would take around 5 to",policy,,
+D3_0151,7 hours to complete each assignment.,policy,,
+D3_0152,"2. For the group project, you will work in a team of 5-7 students. You may form the teams on your own. You",policy,,
+D3_0153,may select the use case and dataset. You will have 6 weeks in total for the project. Once you have formed a,policy,,
+D3_0154,"team, sign up your team on myCourses. The group membership should remain unchanged throughout the",policy,,
+D3_0155,"project, unless there is a truly compelling reason to do so. All the project activities should be logged in GitHub.",policy,,
+D3_0156,3. Assignments are due to be submitted to myCourses by 11:30 PM on the due date.,policy,,
+D3_0157,Group project submission,assignment,,
+D3_0158,"o Notebook: Jupyter / Databricks notebook that includes the code, diagrams, graphs, and markdown",assignment,,
+D3_0159,documentation. You must submit an electronic copy of the notebook (.ipynb or .dbc) as well as the html,assignment,,
+D3_0160,version with the results before the due date. The electronic submission should list the names of all group,assignment,,
+D3_0161,members. You should submit only one copy of the electronic files for each group.,assignment,,
+D3_0162,o Dataset: Used raw dataset as a csv or json file.,assignment,,
+D3_0163,Please note that experiment should be reproducible using the submitted raw dataset and notebook. This means that all the data,assignment,,
+D3_0164,"transformations, preparation, visualization, modeling, and evaluation should be done in the notebook.",assignment,,
+D3_0165,Individual assignments,assignment,,
+D3_0166,o You will submit the individual assignments on myCourses.,assignment,,
+D3_0167,o Submissions for individual assignment 1 and individual assignment 2 should include notebook and dataset. You,assignment,,
+D3_0168,should decide for your use case and dataset and communicate with the instructor and tutors as soon as possible,assignment,,
+D3_0169,to receive feedbacks.,assignment,,
+D3_0170,o Submission for individual assignment 2 should include a pdf document that explains the approach and depicts,assignment,,
+D3_0171,the outcome.,assignment,,
+D3_0172,Please note that following the best practices introduced in the course while working on your assignments is important.,assignment,,
+D3_0173,Our expectations from you,other,,
+D3_0174,o Preparation: You should review class lecture notes for both the previous and current day’s lecture ahead of,other,,
+D3_0175,class.,other,,
+D3_0176,"o Participation: Active participation and meaningful discussions contribute significantly to effective learning,",participation,,
+D3_0177,"and therefore will be encouraged, and earn grades in this class. Please come prepared to engage in class",participation,,
+D3_0178,"discussions, answer questions posed by the instructor or your colleagues. You should expect to answer “cold",participation,,
+D3_0179,"calls” from your instructor. Contributions are appreciated, and your grade will depend on the quality of your",participation,,
+D3_0180,contribution more significantly than the quantity.,participation,,
+D3_0181,INSY 695 – Advanced Topics in Information Systems: Enterprise Data Science & ML in Production I - Winter 2024 Page 5 of 12,other,,
+D3_0182,o Time: Please recognize the importance of advance preparation and begin now to level-load your course,other,,
+D3_0183,time-input.,other,,
+D3_0184,Our commitment to you,other,,
+D3_0185,"o Time: We will be at class each session and will spend time with you in person, and via e-mail as necessary to",other,,
+D3_0186,make sure you understand our favorite subject.,other,,
+D3_0187,o Preparation: We will be prepared to discuss the topics in each lecture as well as relevant questions you,other,,
+D3_0188,"raise, subject to time constraints. We will also be prepared to discuss each assignment and the principles",other,,
+D3_0189,"it illustrates. All relevant questions are welcome, in class or outside.",other,,
+D3_0190,"o Honor: We will live by Desautels Faculty of Management Honor Policy, using this class as a forum to",policy,,
+D3_0191,"practice courtesy, respect and the highest ethical standards.",policy,,
+D3_0192,Course Outline,other,,
+D3_0193,"The following pages list a lecture-by-lecture outline of the entire course. The learning objectives, readings and",other,,
+D3_0194,"assignments for each lecture are listed. We will attempt to stick to this schedule as much as possible, though the",other,,
+D3_0195,instructions reserve the right to modify the contents of the lectures depending on the evolution of the course. Sufficient,other,,
+D3_0196,notice will be given for any changes.,other,,
+D3_0197,INSY 695 – Advanced Topics in Information Systems: Enterprise Data Science & ML in Production I - Winter 2024 Page 6 of 12,other,,
+D3_0198,"Week 1 - Module I: Enterprise AI Strategy
+Enterprise Data Science",course schedule,,
+D3_0199,"Course overview and AI Strategy
+Learning objectives:
+o Understand course structure and expectations
+o Overview of Data as a Business
+o Brief overview of a Data Strategy
+o Brief overview of Data Governance and Management concepts
+o An introduction to AI team organization
+o An introduction to AI roles
+o An introduction to AI operating model and agile processes
+Texts (recommended reading):
+o Rashed Haq, Enterprise Artificial Intelligence Transformation, ISBN-13: 978-1119665939, chapters: 7
+and 11.",course schedule,,
+D3_0200,"Week 2 - Module II: Enterprise Data Science
+Enterprise Data Science",course schedule,,
+D3_0201,"Enterprise Data Science
+Learning objectives:
+o Agility and Data Science
+o Data & AI Product Management
+o R&D Approach for Data Science
+o ulyEnd-to-end Data Science Lifecycle
+o Data Science Best Practices
+Texts (recommended reading):
+o Yu, B., & Kumbier, K. (2019). Veridical Data Science. 1–13. Retrieved from
+http://arxiv.org/abs/1901.08152
+o Aurelien Geron, Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow, ISBN-13: 978-
+1492032649, chapters: 1 and 2.",course schedule,,
+D3_0202,INSY 695 – Advanced Topics in Information Systems: Enterprise Data Science & ML in Production I - Winter 2024 Page 7 of 12,other,,
+D3_0203,"Week 3 - Module II: Feature Engineering & Dimensionality Reduction
+Enterprise Data Science",course schedule,,
+D3_0204,"Feature Engineering
+Learning objectives:
+o Date & Time Data Feature Engineering
+o Time Series Data
+o Polynomial Features
+o Statistical Features
+o Categorical Features
+o Automated Feature Engineering
+Texts (recommended reading):
+o Andriy Burkov, Machine Learning Engineering, ISBN-13: 978-1999579579, chapters: 4.
+o Abhishek Thakur, Approaching (Almost) any Machine Learning Problem, ISBN-13: 978-9390274437,
+Feature Engineering
+Feature Subset Selection & Dimensionality Reduction
+Learning objectives:
+o Collinearity
+o Mutual Information
+o Lasso Regression
+o Recursive Feature Elimination & RFECV
+o Principal Component Analysis (PCA)
+o Uniform Manifold Approximation & Projection (UMAP)
+o t-Distributed Stochastic Neighboring Embedding (t-SNE)
+o Tree-based Feature Selection
+o Feature Importance
+Texts (recommended reading):
+o Aurelien Geron, Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow, ISBN-13: 978-
+1492032649, chapters: 8.
+o Abhishek Thakur, Approaching (Almost) any Machine Learning Problem, ISBN-13: 978-9390274437,
+Feature Selection",course schedule,,
+D3_0205,INSY 695 – Advanced Topics in Information Systems: Enterprise Data Science & ML in Production I - Winter 2024 Page 8 of 12,other,,
+D3_0206,"Week 4 - Module IV: SOTA Supervised Learning
+Enterprise Data Science & ML in Production I",course schedule,,
+D3_0207,"The State Of The Art (SOTA) Classification Models
+Learning objectives:
+o Binary Classification
+o Multi-Class Classification
+o Multi-Label Classification
+o Multi-Output Classification
+o Model Evaluation
+o Ensemble Learning
+o Random Forest
+o XGBoost
+o LightGBM
+o Stacking
+Texts (recommended reading):
+o Aurelien Geron, Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow, ISBN-13: 978-
+1492032649, chapters: 3, 6, and 7.
+The State Of The Art (SOTA) Regression Models
+Learning objectives:
+o Linear Regression
+o Non-Linear Regression
+o Model Evaluation
+o Deep Learning
+o AdaNet
+o TabNet
+o MorphNet
+o Stacking",course schedule,,
+D3_0208,INSY 695 – Advanced Topics in Information Systems: Enterprise Data Science & ML in Production I - Winter 2024 Page 9 of 12,other,,
+D3_0209,"Week 5 - Module V: SOTA Unsupervised Learning
+Enterprise Data Science & ML in Production I",course schedule,,
+D3_0210,"The State Of The Art (SOTA) Unsupervised Learning
+Learning objectives:
+o Clustering
+o K-Means
+o Hierarchical Clustering
+o DBSCAN & HDBSCAN
+o Time Series Clustering
+o Gaussian Mixtures
+o Gaussian Mixture Models (GMM)
+o Bayesian GMM
+o Anomaly Detection
+o Novelty Detection
+o Deep Embedded Clustering (DEC)
+Texts (recommended reading):
+o Aurelien Geron, Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow, ISBN-13: 978-
+1492032649, chapter: 9.
+o Ankur A. Patel, Hands-On Unsupervised Learning Using Python, ISBN-13: 978-1492035640, chapters: 4, 5,
+and 13.
+o Junyuan Xie et al., Unsupervised Deep Embedding for Clustering Analysis. Retrieved from
+https://arxiv.org/abs/1511.06335
+Special Topics in Machine Learning
+Learning objectives:
+o A brief introduction to Causal Inference
+Texts (recommended reading):
+o Schölkopf, B. (2019). Causality for Machine Learning. 1–20. Retrieved from
+http://arxiv.org/abs/1911.10500",course schedule,,
+D3_0211,INSY 695 – Advanced Topics in Information Systems: Enterprise Data Science & ML in Production I - Winter 2024 Page 10 of 12,other,,
+D3_0212,"Week 6 - Module VI: SOTA Semi & Self Supervised Learning
+Enterprise Data Science & ML in Production I",course schedule,,
+D3_0213,"The State Of The Art (SOTA) Semi-Supervised Learning
+Learning objectives:
+o Clustering for Semi-Supervised Learning
+o Active Learning
+Texts (recommended reading):
+o Aurelien Geron, Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow, ISBN-13: 978-
+1492032649, chapter: 9.
+o Ankur A. Patel, Hands-On Unsupervised Learning Using Python, ISBN-13: 978-1492035640, chapters: 9.
+The State Of The Art (SOTA) Self-Supervised Learning
+Learning objectives:
+o Autoencoders
+o Undercomplete Autoencoders
+o Stacked Autoencoders
+o Variational Autoencoders
+o Self-Supervised Representation Learning
+Texts (recommended reading):
+o Aurelien Geron, Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow, ISBN-13: 978-
+1492032649, chapter: 17.
+o Ankur A. Patel, Hands-On Unsupervised Learning Using Python, ISBN-13: 978-1492035640, chapters: 7
+and 8.
+o Lilian Weng, Self-Supervised Representation Learning: Retrieved from https://lilianweng.github.io/lil-
+log/2019/11/10/self-supervised-learning.html
+Special Topics in Machine Learning & Deep Learning
+Learning objectives:
+o A brief introduction to Reinforcement Learning (RL)
+Texts (recommended reading):
+o Aurelien Geron, Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow, ISBN-13: 978-
+1492032649, chapter: 18.
+o Richard S. Sutton et al., Reinforcement Learning: An Introduction – Second Edition, ISBN-13: 978-
+0262039246.",course schedule,,
+D3_0214,INSY 695 – Advanced Topics in Information Systems: Enterprise Data Science & ML in Production I - Winter 2024 Page 11 of 12,other,,
+D3_0215,"Week 7 - Module VII: Presentations
+Enterprise Data Science & ML in Production I",course schedule,,
+D3_0216,"Project presentations
+o Each group will present their project (15 minutes)
+o Discussions, and Q&A about projects",presentation,,
+D3_0217,"1. ""McGill University values academic integrity. Therefore, all students must understand the meaning and consequences of cheating,",policy,,
+D3_0218,plagiarism and other academic offences under the Code of Student Conduct and Disciplinary Procedures (see,policy,,
+D3_0219,https://www.mcgill.ca/students/srr/honest for more information),policy,,
+D3_0220,"""L'université McGill attache une haute importance à l’honnêteté académique. Il incombe par conséquent à tous les étudiants de",policy,,
+D3_0221,"comprendre ce que l'on entend par tricherie, plagiat et autres infractions académiques, ainsi que les conséquences que peuvent",policy,,
+D3_0222,"avoir de telles actions, selon le Code de conduite de l'étudiant et des procédures disciplinaires (pour de plus amples renseignements,",policy,,
+D3_0223,veuillez consulter le site https://www.mcgill.ca/students/srr/honest,policy,,
+D3_0224,"2. ""In accord with McGill University’s Charter of Students’ Rights, students in this course have the right to submit in English or",policy,,
+D3_0225,in French any written work that is to be graded.” (approved by Senate on 21 January 2009 - see also the section in this document,policy,,
+D3_0226,on Assignments and evaluation.),policy,,
+D3_0227,"3. ""Instructor generated course materials (e.g., handouts, notes, summaries, exam questions, etc.) are protected by law and may not",policy,,
+D3_0228,be copied or distributed in any form or in any medium without explicit permission of the instructor. Note that infringements of,policy,,
+D3_0229,copyright can be subject to follow up by the University under the Code of Student Conduct and Disciplinary Procedures.,policy,,
+D3_0230,"""Conformément à la Charte des droits de l’étudiant de l’Université McGill, chaque étudiant a le droit de soumettre en français",policy,,
+D3_0231,"ou en anglais tout travail écrit devant être noté (sauf dans le cas des cours dont l’un des objets est la maîtrise d’une langue).""",policy,,
+D3_0232,INSY 695 – Advanced Topics in Information Systems: Enterprise Data Science & ML in Production I - Winter 2024 Page 12 of 12,other,,
