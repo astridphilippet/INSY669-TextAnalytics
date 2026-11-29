@@ -1,5 +1,5 @@
 {
-  "syllabus_id": "K24",
+  "syllabus_id": "KK24",
   "course": {"code": "COMM 298", "title": "Introduction to Finance", "credits": 3, "university": "UBC"},
   "term": {"name": "2023W1", "year": 2024, "year_inferred": false, "start_date": "2024-01-08", "end_date": "2024-04-12", "date_format": "mdy"},
   "meetings": [
