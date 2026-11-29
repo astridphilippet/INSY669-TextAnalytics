@@ -1,0 +1,18 @@
+{
+  "syllabus_id": "",
+  "course": {"code": "BCS 450", "title": "Business Technology and Analytics Capstone Project", "credits": null, "university": "Bishop's University"},
+  "term": {"name": null, "year": null, "year_inferred": false, "start_date": null, "end_date": null, "date_format": "mdy"},
+  "meetings": [
+    {"type": null, "days": ["Mon", "Wed"], "start_time": "13:00", "end_time": "14:30", "location": "NIC 315"}
+  ],
+  "people": [
+    {"role": "instructor", "name": "Dr. Hafid Agourram", "email": "Hafid.agourram@ubishops.ca", "office": "Hamilton 218", "office_hours": "Wed 10:00-12:00"},
+    {"role": "TA", "name": null, "email": null, "office": null, "office_hours": null}
+  ],
+  "deliverables": [
+    {"name": "Project proposal report and presentation", "type": "project", "date_start": null, "date_end": null, "time": null, "weight": 20, "flag": "week_only", "note": "Oral presentation of formal proposal at end of week 6. Proposal report, including a literature review of at least 5 pages, is listed in the same week 6 row."},
+    {"name": "Project progress report and presentation", "type": "project", "date_start": null, "date_end": null, "time": null, "weight": 20, "flag": "week_only", "note": "Presentation of progress report at end of week 10."},
+    {"name": "Final project report and presentation", "type": "project", "date_start": null, "date_end": null, "time": null, "weight": 60, "flag": "week_only", "note": "Oral presentation of final report at end of week 12. Written final report due end of week 14. Written report must be at least 20 pages."}
+  ],
+  "notes": "Deadlines are given only as course weeks, so all dates are null. Teams of three students. The syllabus says to check with the instructor before using generative AI tools for class activities or assessments. Meeting type (lecture, lab, etc.) is not named in the syllabus, so it is null. Weights total 100."
+}
