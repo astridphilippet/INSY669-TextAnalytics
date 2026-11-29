@@ -145,6 +145,109 @@ def card(row):
       <div class="sam-right"><div class="sam-when">{e(when)}</div><div class="sam-rel">{e(rel)}</div></div></div>"""
 
 
+# ---------------- review & fix (human in the loop) ----------------
+FLAG_OPTIONS = ["", "optional", "tentative", "recurring"]
+MEETING_TYPES = ["", "lecture", "lab", "tutorial", "seminar"]
+
+
+def _blank(v):
+    return v is None or (isinstance(v, float) and pd.isna(v)) or (isinstance(v, str) and not v.strip())
+
+
+def _clean(v):
+    return None if _blank(v) else (v.strip() if isinstance(v, str) else v)
+
+
+def _iso(v):
+    if _blank(v):
+        return None
+    if hasattr(v, "isoformat"):
+        return v.isoformat()[:10]
+    return str(v)[:10]
+
+
+def edit_course(c):
+    """Edit term dates, class times and graded items, then save back to the course file."""
+    k = f"edit-{core.code(c)}-{c.get('_path')}"
+    term = c["term"]
+    st.caption("Fix anything the extraction got wrong. Add rows at the bottom of a table; delete a row by "
+               "selecting it (left edge) and pressing Delete or the bin icon.")
+    st.markdown("**Term**")
+    term_df = st.data_editor(pd.DataFrame([{
+        "Term": term.get("name") or "",
+        "Starts": core._date(term.get("start_date")),
+        "Ends": core._date(term.get("end_date")),
+    }]), hide_index=True, key=k + "-term", column_config={
+        "Starts": st.column_config.DateColumn(format="YYYY-MM-DD"),
+        "Ends": st.column_config.DateColumn(format="YYYY-MM-DD")})
+
+    st.markdown("**Classes**")
+    meet_df = st.data_editor(pd.DataFrame([{
+        "Type": m.get("type") or "",
+        "Days": ", ".join(m.get("days") or []),
+        "Start": m.get("start_time") or "",
+        "End": m.get("end_time") or "",
+        "Location": m.get("location") or "",
+    } for m in c["meetings"]], columns=["Type", "Days", "Start", "End", "Location"]),
+        hide_index=True, num_rows="dynamic", key=k + "-meet", column_config={
+            "Type": st.column_config.SelectboxColumn(options=MEETING_TYPES),
+            "Days": st.column_config.TextColumn(help="e.g. Mon, Wed"),
+            "Start": st.column_config.TextColumn(help="24h HH:MM, e.g. 14:35"),
+            "End": st.column_config.TextColumn(help="24h HH:MM, e.g. 15:55")})
+
+    st.markdown("**Graded items**")
+    del_df = st.data_editor(pd.DataFrame([{
+        "Name": d.get("name") or "",
+        "Type": d.get("type") or "",
+        "Date": core._date(d.get("date_start")),
+        "Until": core._date(d.get("date_end")),
+        "Time": d.get("time") or "",
+        "Weight %": float(d["weight"]) if core._num(d.get("weight")) else None,
+        "Flag": d.get("flag") or "",
+        "Note": d.get("note") or "",
+    } for d in c["deliverables"]], columns=["Name", "Type", "Date", "Until", "Time", "Weight %", "Flag", "Note"]),
+        hide_index=True, num_rows="dynamic", key=k + "-del", column_config={
+            "Type": st.column_config.SelectboxColumn(options=sorted(core.DELIVERABLE_TYPES)),
+            "Date": st.column_config.DateColumn(format="YYYY-MM-DD"),
+            "Until": st.column_config.DateColumn(format="YYYY-MM-DD", help="Last day, for ranges like 'Week 7'. Leave empty for a single date."),
+            "Time": st.column_config.TextColumn(help="24h HH:MM"),
+            "Weight %": st.column_config.NumberColumn(min_value=0, max_value=100, format="%g"),
+            "Flag": st.column_config.SelectboxColumn(options=FLAG_OPTIONS)})
+    total = pd.to_numeric(del_df["Weight %"], errors="coerce").fillna(0).sum()
+    st.caption(f"Weights add up to {total:g}%" + (" ✅" if abs(total - 100) < 0.5 else " ⚠️ (not 100%)"))
+
+    new = dict(c)
+    t = term_df.iloc[0]
+    new["term"] = {**term, "name": _clean(t["Term"]), "start_date": _iso(t["Starts"]), "end_date": _iso(t["Ends"])}
+    new["meetings"] = [{
+        "type": _clean(r["Type"]),
+        "days": [x.strip()[:3].title() for x in str(r["Days"] or "").replace(";", ",").split(",") if x.strip()],
+        "start_time": _clean(r["Start"]), "end_time": _clean(r["End"]), "location": _clean(r["Location"]),
+    } for _, r in meet_df.iterrows() if not all(_blank(r[x]) for x in meet_df.columns)]
+    deliverables = []
+    for _, r in del_df.iterrows():
+        if all(_blank(r[x]) for x in del_df.columns):
+            continue
+        start = _iso(r["Date"])
+        deliverables.append({
+            "name": _clean(r["Name"]), "type": _clean(r["Type"]),
+            "date_start": start, "date_end": _iso(r["Until"]) or start,
+            "time": _clean(r["Time"]),
+            "weight": None if _blank(r["Weight %"]) else (int(r["Weight %"]) if float(r["Weight %"]).is_integer() else float(r["Weight %"])),
+            "flag": _clean(r["Flag"]), "note": _clean(r["Note"]),
+        })
+    new["deliverables"] = deliverables
+
+    if c.get("_path"):
+        if st.button("💾 Save changes", key=k + "-save", type="primary"):
+            core.save_course(new, c["_path"])
+            st.success(f"Saved to {Path(c['_path']).name}. Refreshing…")
+            st.rerun()
+    else:
+        st.download_button("⬇️ Download corrected JSON", core.save_course(new),
+                           file_name=f"{new.get('syllabus_id') or core.code(c)}.json", mime="application/json", key=k + "-dl")
+
+
 # ---------------- header ----------------
 st.title("📅 SAM")
 st.markdown('<div class="sam-sub">Student Agenda Maker: every deadline, class and grade rule from your syllabi, in one place.</div>',
@@ -369,3 +472,10 @@ with t_courses:
                 with st.expander(f"⚠️ {len(warnings)} thing(s) to double-check"):
                     for w in warnings:
                         st.write("• " + w)
+
+    st.markdown("---")
+    st.subheader("✏️ Review & fix")
+    st.caption("Extraction isn't perfect. Check a course against its syllabus and correct it here: "
+               "the calendar, crunch weeks and grade calculator update as soon as you save.")
+    fix = st.selectbox("Course to review", [core.code(c) for c in active], key="fix-course")
+    edit_course(next(c for c in active if core.code(c) == fix))

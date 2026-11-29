@@ -22,9 +22,11 @@ def load_course(source, fallback_code=None):
     """Load one course from a file path or a JSON string.
     The course code falls back to syllabus_id, then to fallback_code (e.g. the file name)."""
     p = Path(str(source))
+    path = None
     if len(str(source)) < 500 and p.exists():
         data = json.loads(p.read_text(encoding="utf-8"))
         fallback_code = fallback_code or p.stem
+        path = str(p)
     else:
         data = json.loads(source)
     data["course"] = data.get("course") or {}
@@ -33,7 +35,32 @@ def load_course(source, fallback_code=None):
     for key in ("meetings", "people", "deliverables"):
         data[key] = data.get(key) or []
     data["term"] = data.get("term") or {}
+    data["_path"] = path  # where to save edits (None for uploads); never written to the file
     return data
+
+
+def save_course(course, path=None):
+    """Write a course back to JSON in the gold layout (one line per meeting, person and deliverable)."""
+    d = {k: v for k, v in course.items() if not k.startswith("_")}
+    j = lambda v: json.dumps(v, ensure_ascii=False)
+    out = ["{"]
+    keys = [k for k in d if k not in ("meetings", "people", "deliverables", "notes")]
+    for k in keys:
+        out += [f'  "{k}": {j(d[k])},', ""]
+    for key in ("meetings", "people", "deliverables"):
+        items = d.get(key) or []
+        if not items:
+            out += [f'  "{key}": [],', ""]
+            continue
+        out.append(f'  "{key}": [')
+        out += [f"    {j(i)}" + ("," if n < len(items) - 1 else "") for n, i in enumerate(items)]
+        out += ["  ],", ""]
+    out += [f'  "notes": {j(d.get("notes"))}', "}"]
+    text = "\n".join(out) + "\n"
+    json.loads(text)  # never write invalid JSON
+    if path:
+        Path(path).write_text(text, encoding="utf-8")
+    return text
 
 
 def load_folder(folder):
