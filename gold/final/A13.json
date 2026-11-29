@@ -1,18 +1,75 @@
 {
-  "syllabus_id": "",
-  "course": {"code": "BMG 191", "title": "Fundamentals of Workplace Preparation and Professional Development", "credits": 1, "university": "Bishop's University"},
-  "term": {"name": "Winter 2024", "year": 2024, "year_inferred": false, "start_date": "2024-01-11", "end_date": null, "date_format": "mdy"},
+  "syllabus_id": "A13",
+  "course": {
+    "code": "BMG 191",
+    "title": "Fundamentals of Workplace Preparation and Professional Development",
+    "credits": 1,
+    "university": "Bishop's"
+  },
+  "term": {
+    "name": "Winter 2024",
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": "2024-01-11",
+    "end_date": null,
+    "date_format": "mdy"
+  },
   "meetings": [
-    {"type": "lab", "days": [], "start_time": null, "end_time": null, "location": null}
+    {
+      "type": "lab",
+      "days": [],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
   ],
   "people": [
-    {"role": "instructor", "name": "Marlene Canuel, c.o.", "email": "mcanuel@crcmail.net", "office": null, "office_hours": "By email"},
-    {"role": "TA", "name": null, "email": null, "office": null, "office_hours": null}
+    {
+      "role": "instructor",
+      "name": "Marlene Canuel, c.o.",
+      "email": "mcanuel@crcmail.net",
+      "office": null,
+      "office_hours": "By email"
+    },
+    {
+      "role": "TA",
+      "name": null,
+      "email": null,
+      "office": null,
+      "office_hours": null
+    }
   ],
   "deliverables": [
-    {"name": "Resume", "type": "assignment", "date_start": "2024-02-08", "date_end": null, "time": null, "weight": 40, "flag": null, "note": "Submit 2 paper copies of your resume in class."},
-    {"name": "Career day attendance", "type": "participation", "date_start": "2024-02-22", "date_end": null, "time": null, "weight": 20, "flag": null, "note": "Career Day."},
-    {"name": "Labor market overview group presentation", "type": "presentation", "date_start": "2024-02-29", "date_end": null, "time": null, "weight": 40, "flag": "partial_date", "note": "Set 1 (IT, Finance, International Business, Accounting, Entrepreneurship) presents February 29, 2024. Set 2 (Computer Science, Human Resources, Marketing, Business Analytics, Management) is listed after the March 7 break in a row labelled 'Week 6 February 15th', which looks like a typo; its exact date is not given."}
+    {
+      "name": "Resume",
+      "type": "assignment",
+      "date_start": "2024-02-08",
+      "date_end": "2024-02-08",
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": "Submit 2 paper copies of your resume in class."
+    },
+    {
+      "name": "Career day attendance",
+      "type": "participation",
+      "date_start": "2024-02-22",
+      "date_end": "2024-02-22",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Career Day."
+    },
+    {
+      "name": "Labor market overview group presentation",
+      "type": "presentation",
+      "date_start": "2024-02-29",
+      "date_end": "2024-02-29",
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": "Set 1 (IT, Finance, International Business, Accounting, Entrepreneurship) presents February 29, 2024. Set 2 (Computer Science, Human Resources, Marketing, Business Analytics, Management) is listed after the March 7 break in a row labelled 'Week 6 February 15th', which looks like a typo; its exact date is not given. Flag: partial date."
+    }
   ],
   "notes": "Pass/Fail lab. The syllabus says it does not count toward the degree or the cumulative average. No meeting days, class times or room are given. Week 4 (February 1) has no class. The course description says the lab is offered in the fall semester, but the syllabus header says Winter 2024; the term name follows the header. Weights total 100."
 }

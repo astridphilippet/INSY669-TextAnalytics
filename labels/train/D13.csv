@@ -1,0 +1,853 @@
+block_id,text,llm_label,label,notes
+D13_0001,"BUSA 465, Technological Entrepreneurship, is a 3-credit lecture course. The focus of this course is",other,,
+D13_0002,to provide students with the skills to develop and execute a successful technology product,other,,
+D13_0003,development roadmap within an entrepreneurial environment. These skills may be applied to a new,other,,
+D13_0004,venture or as part of an existing organization.,other,,
+D13_0005,"Primarily, this course provides an integrated strategic framework for innovation-based entrepreneurs.",other,,
+D13_0006,The course is structured to provide a deep understanding of the core strategic choices facing start-up,other,,
+D13_0007,"innovators, a synthetic framework for the development and implementation of technology",other,,
+D13_0008,"entrepreneurial strategy in dynamic environments, and the ability to scale those ventures over time.",other,,
+D13_0009,"A central theme of the course is that, to achieve competitive advantage, technology entrepreneurs",other,,
+D13_0010,must balance the process of experimentation and learning inherent to entrepreneurship. The course,other,,
+D13_0011,identifies the key choices technology entrepreneurs make to take advantage of a novel opportunity,other,,
+D13_0012,and the logic of particular strategic commitments and positions that allow entrepreneurs to establish,other,,
+D13_0013,competitive advantage.,other,,
+D13_0014,"The course combines interactive lectures, case analyses, and discussions. The course draws on a",other,,
+D13_0015,rapidly emerging body of research in technology strategy and entrepreneurship that moves beyond,other,,
+D13_0016,the “one size fits all” approach to start-ups and instead focuses on the key choices that founders face,other,,
+D13_0017,as they start and scale their business. The cases and assignments offer an opportunity to integrate and,other,,
+D13_0018,apply the entrepreneurial strategy framework in a practical way and draws from a diverse range of,other,,
+D13_0019,"industries and settings. The course continues with the research behind the solutions—e.g., what limits",other,,
+D13_0020,new ventures at their earliest stages? And we conclude by examining the common hurdles faced by,other,,
+D13_0021,new ventures and how to confront them.,other,,
+D13_0022,"You should be prepared for every class. The class is highly interactive. For readings, consider the",other,,
+D13_0023,"choices the entrepreneurs must make that can be informed by the argument or evidence in the article,",other,,
+D13_0024,"and how you might utilize key insights in practice. For cases, identify the key choices facing the",other,,
+D13_0025,"protagonists, evaluate alternative approaches to these problems (including what additional",other,,
+D13_0026,"information you might need to gather to make a clear decision), and think about the course of action",other,,
+D13_0027,you would recommend and why.,other,,
+D13_0028,BUSA 465 TECHNOLOGICAL ENTREPRENEURSHIP,other,,
+D13_0029,BACHELOR OF COMMERCE PROGRAM,other,,
+D13_0030,WINTER 2022,other,,
+D13_0031,"Instructor: Amir Taherizadeh (M.A., M.B.A., Ph.D.)",contact information,,
+D13_0032,Office: Bronfman 469,contact information,,
+D13_0033,Email: [EMAIL],contact information,,
+D13_0034,Phone: via email,contact information,,
+D13_0035,Class meetings: Tuesdays and Thursdays 14:35 – 15:55,course schedule,,
+D13_0036,Classroom: BRONF 002,other,,
+D13_0037,Office hours: Please send me an email to book an appointment.,contact information,,
+D13_0038,1. COURSE BACKGROUND,other,,
+D13_0039,2. LEARNING OUTCOMES,other,,
+D13_0040,"At its core, this course is about one thing: teaching you to think. As you will learn, successful entrepreneurs",other,,
+D13_0041,"are the people who do not follow the recipe, so all we can do is teach you what each spice does and then",other,,
+D13_0042,"let you combine them yourself. This is not a how-to-act course, you will not leave here with a clear business",other,,
+D13_0043,"plan and an iPhone app ready to submit to Apple. This is a how-to-think course, you will leave here with a",other,,
+D13_0044,"long list of problems facing the world, a rough sense of how people believe technology could be the answer,",other,,
+D13_0045,and an appreciation for what prevents new companies and new technologies from providing the answers.,other,,
+D13_0046,"Most importantly, you will be constantly and consistently required to think about new ideas from new",other,,
+D13_0047,"perspectives, with no obvious connection to entrepreneurship, business, or market efficiencies. Why?",other,,
+D13_0048,"Because, as we will learn, the best entrepreneurs were not driven by money, and they were not well-",other,,
+D13_0049,"schooled in accounting, they were just people that saw a problem and were inspired to find an",other,,
+D13_0050,unconventional way to solve it. That is our learning objective: to see problems and find inspiration.,other,,
+D13_0051,By the end of the semester students should:,other,,
+D13_0052, Understand the basics of entrepreneurship research,other,,
+D13_0053, Be able to provide detailed analysis on the problems facing a range of business sectors,other,,
+D13_0054,and to offer insight into what solutions new technology might offer.,other,,
+D13_0055, Understand the common problems faced by new ventures and possible solutions.,other,,
+D13_0056, Have a new perspective on the world.,other,,
+D13_0057, Be inspired.,other,,
+D13_0058,3. REQUIRED MATERIAL AND READINGS,other,,
+D13_0059,"Lecture slides including material covered by guest speakers, assigned readings (book chapters, scientific",reading,,
+D13_0060,"articles, news articles, etc.), and suggested references/links will be posted on the course website.",reading,,
+D13_0061,PowerPoint Slides for each session will be posted on myCourses 24 hours before the session starts.,reading,,
+D13_0062,"Occasionally, relevant reading material will be posted on myCourses prior to class time. Make sure you",reading,,
+D13_0063,refer to it on a regular basis since it will be updated as readings become available. Here is a list of course,reading,,
+D13_0064,manuscripts:,reading,,
+D13_0065,"Course Textbook (required): Byers, Thomas H., Dorf, Richard, C., and Nelson, Andrew J. (2019).",reading,,
+D13_0066,Technology ventures: From idea to enterprise. New York: McGraw-Hill,reading,,
+D13_0067,Print version available at https://mcgill.on.worldcat.org/oclc/1086202005,reading,,
+D13_0068,"Course Textbook (optional): Ries, E. (2011). The lean startup. USA: Currency.",reading,,
+D13_0069,E-book available at https://mcgill.on.worldcat.org/oclc/693809631,reading,,
+D13_0070,"Readings posted on myCourses, specifically:",reading,,
+D13_0071,"- Gans, J., Stern, E., and Stern, S. (2017). Entrepreneurial strategy.",reading,,
+D13_0072,"- Gans, J.S., Stern, S., and Wu, J. (2019). Foundations of entrepreneurial strategy. Strategic",reading,,
+D13_0073,"Management Journal, 40, 736 –756",reading,,
+D13_0074,o https://onlinelibrary-wiley-com.proxy3.library.mcgill.ca/doi/pdfdirect/10.1002/smj.3010,reading,,
+D13_0075,4. COURSE DELIVERY MODE,other,,
+D13_0076,"The course is offered in person. However, the university guidelines can change the delivery and evaluation",other,,
+D13_0077,"modes. Disclaimer: “In the event of extraordinary circumstances beyond the University’s control, the",other,,
+D13_0078,content and/or evaluation scheme in this course is subject to change.”,other,,
+D13_0079,5. PARTICIPATION (15%),participation,,
+D13_0080,"In general, class participation means that students walk into their class motivated, prepared, and ready to",participation,,
+D13_0081,engage in a meaningful and insightful discussions or share something new with their peers. To make class,participation,,
+D13_0082,2022. Page 2 of 15,other,,
+D13_0083,"participation evaluation more objective and inclusive, I will offer different ways and make notes of",participation,,
+D13_0084,students’enagements.,participation,,
+D13_0085,Here are a few ways to collect points for your participation:,participation,,
+D13_0086,i. Active participator stream. Preparing a one-page summary of the readings for a session and,participation,,
+D13_0087,discussing them in class. For each performance you can gain 1.5 point.,participation,,
+D13_0088,**Let the teacher know before the class so he plans the time appropriately.,participation,,
+D13_0089,ii. Skilled presenter initiative. Taking initiative to make presentations on the topics related to,participation,,
+D13_0090,class and adding new knowledge to your class community. You will be given 7 minutes to make,participation,,
+D13_0091,an interesting presentation. Each students gets one chance to do so and can gain up to 5 points.,participation,,
+D13_0092,iii. Pop-up class discussions. I give you an unannounced short in-class case. Based on the,participation,,
+D13_0093,"quality of answers, I award you points. (Maximum 5 points)",participation,,
+D13_0094,iv. Peer-to-Peer question stream. This stream is designed to make sure students attentively,participation,,
+D13_0095,listen to their peers’ project presentations and ask relevant questions based on the presentation,participation,,
+D13_0096,content. (Maximum 5 points),participation,,
+D13_0097,6. INDIVIDUAL PROJECT - STARTUP DIAGNOSTIC REPORT (30%):,assignment,,
+D13_0098,Individual reports have 2 main components: a 10-page written report and a 10-minute presentation.,assignment,,
+D13_0099,"Both components must be uploaded onto myCourses by March 22, 2022, 23:59. No extension will be",assignment,,
+D13_0100,"made, unless in case of an emergency.",assignment,,
+D13_0101,Written report (20%),assignment,,
+D13_0102,"You will need to identify a startup for this assignment (e.g., https://aavaa.ca/ founded in 2019). You have",assignment,,
+D13_0103,two options: you can either (a) interview a local founder in Canada who is working on an active,assignment,,
+D13_0104,"company/idea, or (b) identify a startup based on news reports and online resources such as Crunchbase.",assignment,,
+D13_0105,"For your chosen startup, based on your primary and secondary data, you will first identify and describe",assignment,,
+D13_0106,"the overall entrepreneurial strategy, and the core idea of the business. Then, you will provide a diagnostic",assignment,,
+D13_0107,"of the four choices: Choice of customer, technology, identity, and competition mode. This means that",assignment,,
+D13_0108,"you can fill out the canvas you have been given in your class. Next, you describe the cohesion among",assignment,,
+D13_0109,"choices. Finally, you will state how you will test this strategy along with value creation and capture",assignment,,
+D13_0110,hypotheses.,assignment,,
+D13_0111,"In addition, you need to develop an “alternative” - i.e., a different set of four choices under a different",assignment,,
+D13_0112,"strategy. You will repeat the tasks you have performed under the existing strategy. Then, you do a",assignment,,
+D13_0113,comparative analysis and make a decision as to which strategy is the most viable and successful one. It,assignment,,
+D13_0114,is important to provide a sophisticated and educated reasoning.,assignment,,
+D13_0115,"The written report cannot exceed 10 pages all inclusive (references, graphs, tables, appendixes, etc.).",assignment,,
+D13_0116,"Try to include quotes from your interviews. Use 12 pt. font, 1.0 spacing, single-sided. I do not require",assignment,,
+D13_0117,a hard copy.,assignment,,
+D13_0118,Presentation (10%),presentation,,
+D13_0119,"Each student has 10 minutes to present his project. Make sure the presentation is well prepared, to-the-",presentation,,
+D13_0120,point and be ready to answer to follow-up questions.,presentation,,
+D13_0121,7. TEAM PROJECT (45%),assignment,,
+D13_0122,2022. Page 3 of 15,other,,
+D13_0123,Students will be placed into teams of four. You are tasked with developing an original business idea,assignment,,
+D13_0124,the core of which relies on technology. A good example is Uber or Netflix which creates value,assignment,,
+D13_0125,dominantly through harnessing the power of technology. Use the creative process presented in this,assignment,,
+D13_0126,course and deliver the following four components.,assignment,,
+D13_0127,Deliverable # 1 - Core idea and contextual analysis (5%):,presentation,,
+D13_0128,This is an informal idea exchange session where the team discusses their core business idea with their,presentation,,
+D13_0129,"peers to improve on it. You will have 7 minutes to tell us about the Core Idea, Problem Statement,",presentation,,
+D13_0130,"Opportunity, Choices, and Challenges. You can prepare a modest supporting slide deck, if you want,",presentation,,
+D13_0131,to back your project. This first deliverable has a discussion format where we all learn about your,presentation,,
+D13_0132,firsthand ideas and how you convince us that it is going to be a viable project. Many things can change,presentation,,
+D13_0133,"in the discussions. You may even scrap this idea and start over another project. Certainly, many",presentation,,
+D13_0134,improvements will be made until your snowball turns into a snow man.,presentation,,
+D13_0135,Upload the slides or notes onto myCourses at least 48 hours before your presentation session.,presentation,,
+D13_0136,Deliverable #2 - Pitching strategy A (10%):,presentation,,
+D13_0137,"At this stage, you will have 10 minutes to describe a full-blown entrepreneurial strategy A, four crisply",presentation,,
+D13_0138,"developed choices, and ways to test your value creation and capture hypotheses. You have the chance",presentation,,
+D13_0139,to explain why these choices make sense together and fit your overall strategy as a whole unit.,presentation,,
+D13_0140,"Colloquially speaking, you will deliver a pitch to a group of judges (industry experts, mostly CEOs).",presentation,,
+D13_0141,Each team member is required to participate in the pitch. The pitch will be followed by a Q&A session.,presentation,,
+D13_0142,Deliverable #3 - Pitching strategy B (15%):,presentation,,
+D13_0143,"At this stage, you will have 10 minutes to introduce and describe a full-blown alternative",presentation,,
+D13_0144,"entrepreneurial strategy - Strategy B. You will describe the four crisply developed choices, and ways to",presentation,,
+D13_0145,test your value creation and capture hypotheses. You have the chance to explain why these choices make,presentation,,
+D13_0146,sense together and fit your overall strategy as a whole unit. You further need to compare and contrast,presentation,,
+D13_0147,the two strategies (A vs. B) and decide which one is your final choice and why. Each team member is,presentation,,
+D13_0148,required to participate in this comparative analysis pitch. The pitch will be followed by a Q&A session.,presentation,,
+D13_0149,Deliverable #4 - the final report (15%):,assignment,,
+D13_0150,The final work is a written report of your project all-inclusive and professionally designed. It is the best,assignment,,
+D13_0151,and final version up to the submission date.,assignment,,
+D13_0152,"Thus far, you have not only received some feedback on your work from your peers and instructor, but",assignment,,
+D13_0153,also have had the chance to observe others’ works and Q&A sessions. This means you are in a great,assignment,,
+D13_0154,"position to come up with a very advanced version of your own work. Further, we discussed the",assignment,,
+D13_0155,pivotability notion of your business elements (BM Canvas) and how feasible it is for you to pivot based,assignment,,
+D13_0156,"on validated learning concept of lean startup. Thus, you may want to briefly discuss that. Lastly, so far",assignment,,
+D13_0157,you have been discussing about ideas and strategies without incorporating any meaningful financial,assignment,,
+D13_0158,analysis and financial plan. Now it is time to do cost analysis and some forecast of your future revenues.,assignment,,
+D13_0159,"Use 12 pt. font, 1.0 spacing, single-sided to write up your projects. I do not require a hard copy. The",assignment,,
+D13_0160,length of your report should not exceed 10 pages. You may include up to 3 additional pages of exhibits,assignment,,
+D13_0161,"as appendices. Do not forget to cite your references in APA style, 7th version. As final work I wish to",assignment,,
+D13_0162,"see a solid defensible project that has potential to be presented to a would-be investor. The choices,",assignment,,
+D13_0163,"financial estimations, cohesion, all need to be well thought of.",assignment,,
+D13_0164,2022. Page 4 of 15,other,,
+D13_0165,Performance description | Weight,other,,
+D13_0166,1 | Participation - ongoing | 15%,participation,,
+D13_0167,"2 | Individual project - Startup diagnostic report
+ Presentation (10%) - upload by Mar 22, 23:59
+ Report (20%) - upload by Mar 22, 23:59 | 30%",assignment,,
+D13_0168,"3 | Team projects
+ Deliverable 1 (5%) - February 1 and 3 - Upload the night before your turn
+ Deliverable 2 (10%) - February 22 and 24 - Upload the night before your turn
+ Deliverable 3 (15%) - March 15 and 17 - Upload the night before your turn
+ Report (15%) - upload by April 10, 23:59 | 45%",assignment,,
+D13_0169,"4 | Quizzes
+ Quiz 1 - January 27 - 15-minute long - During the class
+ Quiz 2 - March 8 - 15-minute long - During the class | 10%",exam,,
+D13_0170,7 | Total | 100%,other,,
+D13_0171,Individual project - Startup diagnostic report,assignment,,
+D13_0172," Presentation (10%) - upload by Mar 22, 23:59",presentation,,
+D13_0173," Report (20%) - upload by Mar 22, 23:59",assignment,,
+D13_0174,Team projects,assignment,,
+D13_0175, Deliverable 1 (5%) - February 1 and 3 - Upload the night before your turn,assignment,,
+D13_0176, Deliverable 2 (10%) - February 22 and 24 - Upload the night before your turn,assignment,,
+D13_0177, Deliverable 3 (15%) - March 15 and 17 - Upload the night before your turn,assignment,,
+D13_0178," Report (15%) - upload by April 10, 23:59",assignment,,
+D13_0179,Figure 1. The four team deliverables at a glance,other,,
+D13_0180,4. Comparative,assignment,,
+D13_0181,analysis (Report),assignment,,
+D13_0182,3. Stratgey B + 15%,assignment,,
+D13_0183,Comparative,assignment,,
+D13_0184,2. Strategy A (10- analysis (10-min.,assignment,,
+D13_0185,min. presentation),presentation,,
+D13_0186,1. Idea (7-min. presentation) 15%,presentation,,
+D13_0187,presentation) 10%,presentation,,
+D13_0188,5%,assignment,,
+D13_0189,8. GUEST SPEAKERS,other,,
+D13_0190,Guest speakers will be invited to discuss different issues from their perspective and based on their,other,,
+D13_0191,experiences and areas of expertise. Our time in class and flow of material covered might have to be adjusted,other,,
+D13_0192,to accommodate their availability. Please show them your appreciation for taking time out of their,other,,
+D13_0193,schedules to meet with you by asking pertinent questions and engaging in discussions.,other,,
+D13_0194,9. PERFORMANCE EVALUATION,other,,
+D13_0195,Table 1. Evaluation breakdown,other,,
+D13_0196,2022. Page 5 of 15,other,,
+D13_0197,Class/Date | Week-by-week schedule and list of readings | Deadlines,course schedule,,
+D13_0198,Setting the stage: Technology entrepreneurship,course schedule,,
+D13_0199,"1 – Thu
+Jan 6 | Housekeeping/Syllabus
+Required reading:
+- The role and promise of entrepreneurship (Chapter 1) from Byers et al.
+(2019)
+Optional reading:
+- Ahmad, N. and R. Seymour (2008). Defining Entrepreneurial
+Activity: Definitions Supporting Frameworks for Data
+Collection. OECD Statistics Working Papers, No. 2008/01, OECD
+Publishing, Paris, https://doi.org/10.1787/243164686763.",course schedule,,
+D13_0200,"2 – Tue
+Jan 11 | Do entrepreneurs need a strategy?
+- Gans, Scott, & Stern (2018). Strategy for Start-Ups.
+https://proxy.library.mcgill.ca/login?url=http://search.ebscohost.com/login.aspx?direct=true&db=bth&AN=129192265&sco
+pe=site
+- Competitive strategy (Chapter 4) from Byers et al. (2019)",course schedule,,
+D13_0201,"3 – Thu
+Jan 13 | Raising funds
+- Sources of capital (Chapter 18) from Byers et al. (2019)",course schedule,,
+D13_0202,Module I | Choices shaping technological entrepreneurship strategy,course schedule,,
+D13_0203,"4 – Tue
+Jan 18 | Choosing your customers
+Chapter 3: These choices matter
+Chapter 4: Choosing your customer | Teams will be
+formed
+automatically by
+myCourses",course schedule,,
+D13_0204,"5 – Thu
+Jan 20 | Case study: Lytro
+Team building activity",course schedule,,
+D13_0205,"6 – Tue
+Jan 25 | Choosing your technology
+Chapter 5: Choosing your technology.",course schedule,,
+D13_0206,"7 – Thu
+Jan 27 | Choosing your identity
+Chapter 6: Choosing your identity
+Required case: Clover Labs | Quiz 1",course schedule,,
+D13_0207,"8 – Tue
+Feb 1 | Choosing your competition
+Chapter 7: Choosing your competition.",course schedule,,
+D13_0208,"9 – Thu
+Feb 3 | Deliverable 1 presentations | Team project
+deliverable #1",course schedule,,
+D13_0209,"10 – Tue
+Feb 8 | Deliverable 1 presentations | Team project
+deliverable #1",course schedule,,
+D13_0210,Choosing your identity,course schedule,,
+D13_0211,Chapter 6: Choosing your identity,course schedule,,
+D13_0212,Required case: Clover Labs,course schedule,,
+D13_0213,7 – Thu,course schedule,,
+D13_0214,Jan 27,course schedule,,
+D13_0215,2022. Page 6 of 15,other,,
+D13_0216,Module II | The four playbooks of technology entrepreneurship strategy,course schedule,,
+D13_0217,"11 – Tue
+Feb 10 | IP strategy
+Gans et al.(2017). Chapter 9: Intellectual property strategy",course schedule,,
+D13_0218,"12 – Tue
+Feb 15 | Disruption strategy
+Gans et al.(2017). Chapter 10: Disruption strategy
+Gans, J. (2020). To Disrupt or Not to Disrupt? HBS.
+Case studies: Ministry of supply",course schedule,,
+D13_0219,"13 – Thu
+Feb 17 | Value chain strategy
+Gans et al.(2017). Chapter 11: Value chain strategy
+Required case: Madaket Health
+Architectural strategy
+Gans et al.(2017). Chapter 12: Architectural strategy",course schedule,,
+D13_0220,"14 – Tue
+Feb 22 | Deliverable 2 presentations - Strategy A
+Teams 1, 2, 3, 4 | Team project
+deliverable #2",course schedule,,
+D13_0221,"15 – Thu
+Feb 24 | Deliverable 2 presentations - Strategy A
+Teams 5, 6, 7, 8, and 9 | Team project
+deliverable #2",course schedule,,
+D13_0222,Module | Alternative models,course schedule,,
+D13_0223,III,course schedule,,
+D13_0224,"16 – Tue
+Mar 8 | The lean startup model and its critiques | Quiz 2",course schedule,,
+D13_0225,The lean startup summary,reading,,
+D13_0226,"Ries, E. (2011). The lean startup. USA: Currency.",reading,,
+D13_0227,Summary: http://www.kimhartman.se/wp-,reading,,
+D13_0228,content/uploads/2013/10/the-lean-startup-summary.pdf,reading,,
+D13_0229,"- Felin, T, Gambardella, A, Stern, S & Zenger, T. (2019). Lean startup",reading,,
+D13_0230,revisited,reading,,
+D13_0231,- https://medium.com/@teppofelin/lean-startup-revisited-c81fb8719614,reading,,
+D13_0232,"Felin, Teppo, Alfonso Gambardella, Scott Stern, and Todd Zenger.",reading,,
+D13_0233,2020. “Lean Startup and the Business Model: Experimentation,reading,,
+D13_0234,Revisited.” Long Range Planning 53(4).,reading,,
+D13_0235,"17 – Thu
+Mar 10 | Financing, experimentation, and learning
+The financial plan (Chapter 17) from Byers et al. (2019)",course schedule,,
+D13_0236,"18 – Tue
+Mar 15 | Deliverable 3 presentations - Strategy B
+Teams 1, 2, 3, 4 | Team project
+deliverable #3",course schedule,,
+D13_0237,"19 – Thu
+Mar 17 | Deliverable 3 presentations - Strategy B
+Teams 5, 6, 7, 8, and 9 | Team project
+deliverable #3",course schedule,,
+D13_0238,Module | The “so what” of technology entrepreneurship,course schedule,,
+D13_0239,IV,course schedule,,
+D13_0240,"20 – Tue
+Mar 22 | The worthwhile problem | Upload",course schedule,,
+D13_0241,"- Spradlin, D.(2012). Are you solving the right problem? Harvard | individual",reading,,
+D13_0242,"Business Review, | assignments",reading,,
+D13_0243,15 – Thu,course schedule,,
+D13_0244,Feb 24,course schedule,,
+D13_0245,Deliverable 2 presentations - Strategy A,presentation,,
+D13_0246,"Teams 5, 6, 7, 8, and 9",presentation,,
+D13_0247,Team project,presentation,,
+D13_0248,deliverable #2,presentation,,
+D13_0249,16 – Tue,course schedule,,
+D13_0250,Mar 8,course schedule,,
+D13_0251,17 – Thu,course schedule,,
+D13_0252,Mar 10,course schedule,,
+D13_0253,"Financing, experimentation, and learning",course schedule,,
+D13_0254,The financial plan (Chapter 17) from Byers et al. (2019),reading,,
+D13_0255,18 – Tue,course schedule,,
+D13_0256,Mar 15,course schedule,,
+D13_0257,Deliverable 3 presentations - Strategy B,presentation,,
+D13_0258,"Teams 1, 2, 3, 4",presentation,,
+D13_0259,deliverable #3,presentation,,
+D13_0260,19 – Thu,course schedule,,
+D13_0261,Mar 17,course schedule,,
+D13_0262,20 – Tue,course schedule,,
+D13_0263,Mar 22,course schedule,,
+D13_0264,2022. Page 7 of 15,other,,
+D13_0265,"https://proxy.library.mcgill.ca/login?url=http://search.ebscohost.com/lo | onto myCourses
+by Mar 22,
+2022, 23:59",reading,,
+D13_0266,gin.aspx?direct=true&db=bth&AN=79184307&scope=sit,reading,,
+D13_0267,"- Sarasvathy, S. D., & Venkataraman, S. (2011). Entrepreneurship as -",reading,,
+D13_0268,method: Open questions for an entrepreneurial future. Entrepreneurship,reading,,
+D13_0269,"theory and practice, 35(1), 113-135.",reading,,
+D13_0270,https://mcgill.on.worldcat.org/oclc/5152061949,reading,,
+D13_0271,Technological solutionism and its critiques,reading,,
+D13_0272,- The Folly of Technological Solutionism: An Interview with Evgeny,reading,,
+D13_0273,Morozov https://www.publicbooks.org/the-folly-of-technological-,reading,,
+D13_0274,solutionism-an-interview-with-evgeny-morozov/,reading,,
+D13_0275,"- McKibben, Bill, “The Race to Solar-Power Africa”, The New Yorker,",reading,,
+D13_0276,"June 26, 2017. https://www.newyorker.com/magazine/2017/06/26/the-",reading,,
+D13_0277,race-to-solar-power-africa,reading,,
+D13_0278,"21 – Thu
+Mar 24 | Individual project presentation based on startup diagnostic report
+Alphabetical order - 1, 2, 3, 4, 5, 6",presentation,,
+D13_0279,"22 – Tue
+Mar 29 | Individual project presentation based on startup diagnostic report
+Alphabetical order - 7, 8, 9, 10, 11, 12",presentation,,
+D13_0280,"23 – Thu
+Mar 31 | Individual project presentation based on startup diagnostic report
+Alphabetical order - 13, 14, 15, 16, 17, 18",presentation,,
+D13_0281,"24 – Tue
+Apr 5 | Individual project presentation based on startup diagnostic report
+Alphabetical order - 19, 20, 21, 22, 23, 24",presentation,,
+D13_0282,"25 – Thu
+Apr 7 | Individual project presentation based on startup diagnostic report
+Alphabetical order - 25, 26, 27, 28, 29, 30",presentation,,
+D13_0283,"26 – Tue
+Apr 12 | Individual project presentation based on startup diagnostic report
+Alphabetical order - 31, 32, 33, 34, 35, 36",presentation,,
+D13_0284,onto myCourses,reading,,
+D13_0285,"by Mar 22,",reading,,
+D13_0286,"2022, 23:59",reading,,
+D13_0287,21 – Thu,presentation,,
+D13_0288,Mar 24,presentation,,
+D13_0289,Individual project presentation based on startup diagnostic report,presentation,,
+D13_0290,"Alphabetical order - 1, 2, 3, 4, 5, 6",presentation,,
+D13_0291,22 – Tue,presentation,,
+D13_0292,Mar 29,presentation,,
+D13_0293,"Alphabetical order - 7, 8, 9, 10, 11, 12",presentation,,
+D13_0294,23 – Thu,presentation,,
+D13_0295,Mar 31,presentation,,
+D13_0296,"Alphabetical order - 13, 14, 15, 16, 17, 18",presentation,,
+D13_0297,24 – Tue,presentation,,
+D13_0298,Apr 5,presentation,,
+D13_0299,"Alphabetical order - 19, 20, 21, 22, 23, 24",presentation,,
+D13_0300,25 – Thu,presentation,,
+D13_0301,Apr 7,presentation,,
+D13_0302,"Alphabetical order - 25, 26, 27, 28, 29, 30",presentation,,
+D13_0303,26 – Tue,presentation,,
+D13_0304,Apr 12,presentation,,
+D13_0305,"Alphabetical order - 31, 32, 33, 34, 35, 36",presentation,,
+D13_0306,1. Class Policies,policy,,
+D13_0307,"You are responsible for being familiar with, and abiding by, the applicable policies, such as the ones listed",policy,,
+D13_0308,"at the beginning of these Guidelines, in the context of remote learning, and otherwise, while you are a",policy,,
+D13_0309,McGill student. The more specific information below complements the information provided in existing,policy,,
+D13_0310,policies and is not intended as a summary of all policy information pertaining to McGill students involved,policy,,
+D13_0311,in remote learning.,policy,,
+D13_0312,2. Code of professional conduct in the classroom - Desautels Faculty of Management McGill,policy,,
+D13_0313,University,policy,,
+D13_0314,"In preparing our students for careers in business, government, and non-profit organizations, it is essential",policy,,
+D13_0315,that we strive for the highest levels of professionalism. Central to that objective is the development of a,policy,,
+D13_0316,respectful and professional atmosphere in and around the classroom. It is expected that both students and,policy,,
+D13_0317,professors will treat each other as well as visitors to our classroom with respect and consideration. In order,policy,,
+D13_0318,"to foster such an environment, the following is expected of all parties:",policy,,
+D13_0319,2022. Page 8 of 15,other,,
+D13_0320,3. Student responsibilities,policy,,
+D13_0321,- Electronics:,policy,,
+D13_0322,- Cell phones should be turned completely “Off” (Using the “Silent” mode is not sufficient). At no,policy,,
+D13_0323,"time should someone during the course of the class engage in making/receiving phone calls,",policy,,
+D13_0324,"sending/receiving SMS’s/emails, using cameras, or surfing the internet with such devices.",policy,,
+D13_0325,"- The use of media is at the discretion of the professor, and will be made clear by him as necessary.",policy,,
+D13_0326,"Checking email, surfing the web for non-class related topics, chatting on the net, or working on",policy,,
+D13_0327,other projects are not acceptable forms of behavior.,policy,,
+D13_0328,"- All other forms of electronics (i-pods, MP3 players, PDAs, etc.), should also be maintained in the",policy,,
+D13_0329,“Off” position,policy,,
+D13_0330,"In the event of extraordinary circumstances beyond the University’s control, the content and/or",policy,,
+D13_0331,evaluation scheme in this course is subject to change.,policy,,
+D13_0332,Email is one of the official means of communication between McGill University and its students. As,other,,
+D13_0333,"such, all emails to students will be sent to their McGill account only.",other,,
+D13_0334,"©Copyright: Professor generated course materials (e.g., handouts, notes, summaries, exam questions,",policy,,
+D13_0335,"lectures etc.) are protected by law and may not be filmed in Zoom rooms, copied or distributed in any",policy,,
+D13_0336,form or in any medium without explicit written permission of the professor. Note that infringements of,policy,,
+D13_0337,copyright can be subject to follow up by the University under the Code of Student Conduct and Disciplinary,policy,,
+D13_0338,Procedures and possible other legal action.,policy,,
+D13_0339,"4. Desautels equity, diversity and inclusion statement",other,,
+D13_0340,"“As the instructor of this course, I endeavor to provide an inclusive learning environment. I work to include",other,,
+D13_0341,"topics related to Equity, Diversity and Inclusion in the class, to use gender neutral language where",other,,
+D13_0342,"possible, and to include diverse representation in cases and class perspectives. If you experience barriers",other,,
+D13_0343,"to learning in this course, do not hesitate to discuss them with me and the Office for Students with",other,,
+D13_0344,"Disabilities, [PHONE]. If you experience or are aware of other EDI-related issues (e.g., micro-",other,,
+D13_0345,"aggressions, inappropriate language, harassment) in or out of class, please see the Desautels EDI webpage",other,,
+D13_0346,for information on your options for reporting.”,other,,
+D13_0347,5. Language of submission,other,,
+D13_0348,"In accord with McGill University’s Charter of Students’ Rights, students in this course have the right to",policy,,
+D13_0349,submit in English or in French any written work that is to be graded. This does not apply to courses in,policy,,
+D13_0350,which acquiring proficiency in a language is one of the objectives.,policy,,
+D13_0351,"Conformément à la Charte des droits de l’étudiant de l’Université McGill, chaque étudiant a le droit de",policy,,
+D13_0352,soumettre en français ou en anglais tout travail écrit devant être noté (sauf dans le cas des cours dont l’un,policy,,
+D13_0353,des objets est la maîtrise d’une langue).,policy,,
+D13_0354,6. Academic integrity,other,,
+D13_0355,"a. McGill University values academic integrity. Therefore, all students must understand the",policy,,
+D13_0356,"meaning and consequences of cheating, plagiarism and other academic offences under the",policy,,
+D13_0357,Code of Student Conduct and Disciplinary Procedures (see McGill’s guide to academic,policy,,
+D13_0358,honesty for more information). L'université McGill attache une haute importance à l’honnêteté,policy,,
+D13_0359,académique. Il incombe par conséquent à tous les étudiants de comprendre ce que l'on entend,policy,,
+D13_0360,2022. Page 9 of 15,policy,,
+D13_0361,"par tricherie, plagiat et autres infractions académiques, ainsi que les conséquences que peuvent",policy,,
+D13_0362,"avoir de telles actions, selon le Code de conduite de l'étudiant et des procédures disciplinaires",policy,,
+D13_0363,"(pour de plus amples renseignements, veuillez consulter le guide pour l’honnêteté académique",policy,,
+D13_0364,de McGill).,policy,,
+D13_0365,"b. Per McGill’s Code of Student Conduct and Disciplinary Procedures, “[t]he integrity of",policy,,
+D13_0366,University academic life and of the degrees the University confers is dependent upon the,policy,,
+D13_0367,"honesty, integrity and soundness of the teacher-student learning relationship and, as well, that",policy,,
+D13_0368,of the assessment process.” Note that student obligation measures under the heading “C.,policy,,
+D13_0369,"Academic Offences” in the Code of Student Conduct and Disciplinary Procedures (i.e.,",policy,,
+D13_0370,avoiding plagiarism or cheating) and associated disciplinary measures apply as much during,policy,,
+D13_0371,remotely-delivered exams and evaluations as exams and other evaluations conducted in person,policy,,
+D13_0372,on McGill premises.,policy,,
+D13_0373,c. Instructors use multiple modes of communication to share their pedagogical materials with,policy,,
+D13_0374,"students. The slides, video recordings, lecture notes, etc. remain the instructors’ intellectual",policy,,
+D13_0375,"property. You may therefore use these only for your own learning (and research, with proper",policy,,
+D13_0376,referencing/citation) ends. You are not permitted to disseminate or share these materials; doing,policy,,
+D13_0377,so may violate the instructor’s intellectual property rights and could be cause for disciplinary,policy,,
+D13_0378,action.,policy,,
+D13_0379," Note that to support academic integrity, your assignments may be submitted to text-matching",policy,,
+D13_0380,or other appropriate software.,policy,,
+D13_0381, Please note that individual assignments must be “individual assignments”.,policy,,
+D13_0382, “End-of-course evaluations are one of the ways that McGill works towards maintaining and,other,,
+D13_0383,improving the quality of courses and the student’s learning experience. You will be notified when,other,,
+D13_0384,the evaluations are available. Please note that a minimum number of responses must be received,other,,
+D13_0385,for results to be meaningful. Please remember to fill out evaluations near the end of term.,other,,
+D13_0386,7. Health and wellness resources at McGill,other,,
+D13_0387,Student well-being is a priority for the University. All of our health and wellness resources have been,other,,
+D13_0388,"integrated into a single Student Wellness Hub, your one-stop shop for everything related to your",other,,
+D13_0389,"physical and mental health. If you need to access services or get more information, visit the Virtual Hub",other,,
+D13_0390,"at mcgill.ca/wellness-hub or within our faculty, you can also connect with our Local Wellness Advisor",other,,
+D13_0391,[EMAIL],other,,
+D13_0392,2022. Page 10 of 15,other,,
+D13_0393,Criteria | Poor | Fair | Good | Excellent,other,,
+D13_0394,"RESPONSE TO
+ASSIGNMENT:
+Oral presentations are
+expected to completely
+address the topic
+and requirements set forth
+in the assignment and are
+appropriate for
+the intended audience. | The presentation does
+not respond to many of
+the requirements of the
+assignment, and/or is
+poorly tailored for the
+intended audience | The
+presentation responds to
+the assignment
+and addresses the topic,
+but has significant
+weaknesses with respect
+to some of the
+requirements and/or
+appropriate technical
+level | The presentation
+responds to the
+assignment and
+addresses the topic,
+but has minor
+weaknesses with
+respect to some of the
+requirements and/or
+appropriate
+technical level",presentation,,
+D13_0395,The presentation responds to the,presentation,,
+D13_0396,assignment and addresses the,presentation,,
+D13_0397,"topic and all requirements, at an",presentation,,
+D13_0398,appropriate technical level for,presentation,,
+D13_0399,the intended audience.,presentation,,
+D13_0400,"ANALYSIS AND
+DISCUSSION:
+Oral presentations are
+expected to provide an
+appropriate level
+of analysis, discussion and
+evaluation as required by
+the assignment. | The depth of analysis
+and evaluation of the
+presented material is not
+sufficient, and discussion
+contains unnecessary or
+trivial material | Presented material is
+analyzed and evaluated
+at a reasonable level but
+is not used effectively to
+support many of the
+main points | Presented material is
+analyzed and
+evaluated and
+appropriate reasons,
+discussion of
+alternatives,
+explanations, and
+examples are given
+for most of the main
+points",presentation,,
+D13_0401,Presented material is completely,presentation,,
+D13_0402,"analyzed and evaluated,",presentation,,
+D13_0403,providing support for main points,presentation,,
+D13_0404,"with reasons, discussion of",presentation,,
+D13_0405,"alternatives, explanations, and",presentation,,
+D13_0406,examples as appropriate,presentation,,
+D13_0407,"ORGANIZATION:
+Oral presentations are
+expected to be well-
+organized in overall
+structure, beginning with a
+clear statement of
+the problem and ending
+with a clear conclusion. | The presentation is
+poorly structured;
+organizational flaws
+undermine its
+effectiveness and clarity | The presentation has a
+defined structure, but
+the organization is not
+optimal for supporting
+the presentation’s
+content | The presentation is
+generally well-
+structured, with only a
+few flaws in overall
+organization",presentation,,
+D13_0408,The presentation is,presentation,,
+D13_0409,well structured; its organization,presentation,,
+D13_0410,contributes to its purpose. The,presentation,,
+D13_0411,"problem is clearly stated, and",presentation,,
+D13_0412,technical content is well ordered,presentation,,
+D13_0413,for clarity,presentation,,
+D13_0414,"STYLE/FORM AND
+FORMAT:
+Presentations are expected
+to be stylistically effective
+– that is, to consist of
+visual aids with well-
+chosen words and graphics
+which complement the
+speaker, and consistent
+with the time limit of the
+presentation. | Visual aids are not
+designed to effectively to
+convey
+the information intended
+by the speaker | The visual aids are
+generally supportive of
+the presentation, but
+some of them are
+difficult to read, too
+busy, and/or not
+necessary for the intent
+of the talk | The visual aids are
+informative and
+generally supportive
+of the presentation,
+but could be
+improved to more
+effectively
+complement the
+speaker’s content",presentation,,
+D13_0415,The visual aids (e.g. PowerPoint,presentation,,
+D13_0416,"slides) are informative, well",presentation,,
+D13_0417,"designed, easy to read, and",presentation,,
+D13_0418,complement the speaker’s,presentation,,
+D13_0419,content. The number of slides is,presentation,,
+D13_0420,consistent with the time limit of,presentation,,
+D13_0421,the presentation,presentation,,
+D13_0422,"SPEAKING SKILLS:
+Presenters are expected to
+use an effective speaking
+style which
+exhibits enthusiasm,
+generates interest in
+the audience, and
+communicates the intended
+information | Speaker is not prepared
+and has to read from
+visual aids or cue cards,
+does not use voice or
+body language
+effectively to engage
+audience in topic | Speaker is reasonably
+prepared but tends to
+look at visual aids for
+prompting, and is not
+able to communicate all
+of the intended content | Speaker is prepared
+and familiar with the
+content of the visual
+aids, but may
+occasionally stray
+from topic and/or
+have other
+deficiencies in
+speaking style",presentation,,
+D13_0423,"Speaker is well prepared,",presentation,,
+D13_0424,establishes effective eye contact,presentation,,
+D13_0425,"with the audience, speaks clearly",presentation,,
+D13_0426,"and audibly, stays on topic and",presentation,,
+D13_0427,finishes the presentation on time,presentation,,
+D13_0428,APPENDIX: EVALUATION RUBRICS,other,,
+D13_0429,Oral presentation rubric,other,,
+D13_0430,2022. Page 11 of 15,other,,
+D13_0431,Questions from the audience are,presentation,,
+D13_0432,clearly answered with specific,presentation,,
+D13_0433,& appropriate information.,presentation,,
+D13_0434,"PROFESSIONALISM:
+Presenters are expected to
+dress appropriately for the
+audience and act in a
+manner expected in a
+professional setting | Speaker is not dressed
+appropriately for the
+audience, does not
+present themselves in a
+serious and professional
+manner | Speaker is reasonably
+dressed, but some lapses
+in decorum detract from
+the presentation’s
+impact | Speaker is
+appropriately dressed,
+generally acts
+professionally, but
+exhibits some minor
+lapses in decorum",presentation,,
+D13_0435,"Speaker is appropriately dressed,",presentation,,
+D13_0436,avoids distracting body language,presentation,,
+D13_0437,"during presentation, comports",presentation,,
+D13_0438,themselves professionally,presentation,,
+D13_0439,throughout the presentation,presentation,,
+D13_0440,"CONCLUSIONS:
+Presentations are expected
+to draw appropriate
+conclusions
+and recommendations
+based on its content. | The presentation seems
+to end abruptly without
+any summation for the
+audience | The presentation has a
+brief conclusion but is
+not substantial in
+content | The presentation has a
+conclusion, but some
+of the key points are
+not highlighted
+effectively",presentation,,
+D13_0441,Key points are clearly re-stated at,presentation,,
+D13_0442,the end of the talk so that the,presentation,,
+D13_0443,audience clearly understands the,presentation,,
+D13_0444,purpose of the technical work,presentation,,
+D13_0445,COMMENTS:,presentation,,
+D13_0446,"Furthermore, I also look at these criteria:",presentation,,
+D13_0447,Creativity and originality,presentation,,
+D13_0448," Is your topic, examples, and approach interesting and original?",presentation,,
+D13_0449,o Nonexistent > Low > Medium > High,presentation,,
+D13_0450, Have you managed to incorporate some elements to show creativity?,presentation,,
+D13_0451,Presentation skills,presentation,,
+D13_0452, Time management? Yes or No,presentation,,
+D13_0453, Speed of delivery?,presentation,,
+D13_0454,o Low > Medium > High,presentation,,
+D13_0455, Have you ensured a seamless flow passing the baton between different speakers or moving,presentation,,
+D13_0456,from topic to topic?,presentation,,
+D13_0457," Is it a balanced presentation? Has everyone spoken equally, or it is a team performance but",presentation,,
+D13_0458,a one-man show? Do presenters take turns?,presentation,,
+D13_0459," How advanced your presentation skills are? Eye contact, connection with audience,",presentation,,
+D13_0460,"presenting without reading from notes, body language, tone and intonation, clarity, building",presentation,,
+D13_0461,"rapport, etc.",presentation,,
+D13_0462,Knowledge and analytical capabilities,presentation,,
+D13_0463, How well you have responded to the assignment’s requirements?,presentation,,
+D13_0464,2022. Page 12 of 15,other,,
+D13_0465, How comprehensive is your level of analysis?,presentation,,
+D13_0466, How well the followup questions are responded to?,presentation,,
+D13_0467, Are there any clear and insightful takeaways?,presentation,,
+D13_0468,Professionalism,presentation,,
+D13_0469," Have you demonstrated professionalism through dress code, body language, approach to",presentation,,
+D13_0470,audience?,presentation,,
+D13_0471,Score: ………,other,,
+D13_0472,2022. Page 13 of 15,other,,
+D13_0473,"REQUIRED ELEMENTS | Several required
+elements are missing
+from the project | Missing one or more of
+the required elements as
+stated in the directions/
+instructions | Includes all of the
+required elements as
+stated in the
+directions/instructions | Goes over and above all",assignment,,
+D13_0474,the required elements,assignment,,
+D13_0475,stated in the directions &,assignment,,
+D13_0476,instructions,assignment,,
+D13_0477,"ANALYSIS AND DISCUSSION | The depth of analysis
+and evaluation of the
+presented material is
+not sufficient, and
+discussion contains
+unnecessary or trivial
+material | Written material is
+analyzed and evaluated
+at a reasonable level but
+is not used effectively to
+support many of the
+main points | Written material is
+analyzed and evaluated
+and appropriate
+reasons, discussion of
+alternatives,
+explanations, and
+examples are given for
+most of the main
+points",assignment,,
+D13_0478,Written material is,assignment,,
+D13_0479,completely analyzed and,assignment,,
+D13_0480,"evaluated, providing",assignment,,
+D13_0481,support for main points,assignment,,
+D13_0482,"alternatives, explanations,",assignment,,
+D13_0483,and examples as,assignment,,
+D13_0484,appropriate,assignment,,
+D13_0485,"CREATIVITY AND
+ORIGINALITY | Shows little creativity,
+originality and/or
+effort in understanding
+the material | A few original touches
+enhance the project to
+show some
+understanding of the
+material | Thoughtfully and
+uniquely presented;
+clever at times in
+showing understanding
+of the material",assignment,,
+D13_0486,Exceptionally clever and,assignment,,
+D13_0487,unique in showing deep,assignment,,
+D13_0488,understanding,assignment,,
+D13_0489,"ORGANIZATION | The report is poorly
+structured;
+organizational flaws
+undermine its
+effectiveness and
+clarity | The report has a defined
+structure, but the
+organization is not
+optimal for supporting
+the presentation’s
+content | The report is generally
+well-structured, with
+only a few flaws in
+overall organization",assignment,,
+D13_0490,The report is,assignment,,
+D13_0491,well structured; its,assignment,,
+D13_0492,organization contributes to,assignment,,
+D13_0493,its purpose. The issue at,assignment,,
+D13_0494,"hand is clearly stated, and",assignment,,
+D13_0495,technical content is well,assignment,,
+D13_0496,ordered for clarity,assignment,,
+D13_0497,"STYLE/FORM AND FORMAT | The report does not
+follow the stated
+format at all. | The report generally
+follows the stated
+format but there are
+many flaws. | The report generally
+follows the stated
+format but there are
+still a few errors.",assignment,,
+D13_0498,The report follows the,assignment,,
+D13_0499,stated format completely.,assignment,,
+D13_0500,"CLARITY | Many imprecise
+terms,inapprop. tone,
+confusing sentence
+structure. Quotations
+contradict, confuse
+your own point, with
+little or no framing. | May have some
+imprecise or inapprop.
+vocab. & tone,
+confusing sentence
+structure, a few poorly
+chosen quotations, or
+lacking framing,
+explanation. | Mostly precise &
+approp. vocab, mostly
+clear & engaging
+prose. Mostly effective
+choice of quotations,
+mostly effective
+framing & explained.",assignment,,
+D13_0501,"Precise, appropriate",assignment,,
+D13_0502,"vocabulary & tone; lucid,",assignment,,
+D13_0503,engaging prose. Well,assignment,,
+D13_0504,"chosen quotations,",assignment,,
+D13_0505,effectively framed by your,assignment,,
+D13_0506,"words, explained as",assignment,,
+D13_0507,needed.,assignment,,
+D13_0508,"GRAMMAR | Many grammatical or
+mechanical mistakes
+throughout the project.
+Clearly not proofread. | Several grammatical/
+mechanic al mistakes
+which are distracting | A few grammatical/
+mechanical mistakes
+which are not
+distracting",assignment,,
+D13_0509,No grammatical or,assignment,,
+D13_0510,mechanical mistakes in the,assignment,,
+D13_0511,project,assignment,,
+D13_0512,Final report assessment rubric,other,,
+D13_0513,2022. Page 14 of 15,other,,
+D13_0514,2022. Page 15 of 15,other,,

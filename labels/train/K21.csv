@@ -1,0 +1,241 @@
+block_id,text,llm_label,label,notes
+K21_0001,ECO204Y1Y: Microeconomic Theory and Applications (for Commerce),other,,
+K21_0002,Fall/Winter 2023-24,other,,
+K21_0003,"Lectures: L301 Wednesday 11:00 AM - 1:00 PM, room SS2118",course schedule,,
+K21_0004,"L401 Wednesday 3:00 PM - 5:00 PM, room SS2117",course schedule,,
+K21_0005,"Tutorials: L301 Thursday 1:00 PM - 2:00 PM, room SS2118",course schedule,,
+K21_0006,"L401 Thursday 1:00 PM - 2:00 PM, room SS2117",course schedule,,
+K21_0007,Instructor: Florian Dendorfer,contact information,,
+K21_0008,"Office Hours: Friday, 10:00 AM - 12:00 PM, Gluskin 140",contact information,,
+K21_0009,"TAs: Hunter Hache, Edith Laeticia Simo Chemo",contact information,,
+K21_0010,"Krithika Ragupathi, Allison Lee",contact information,,
+K21_0011,"Office Hours: L301 Thursday 2:00 PM - 3:00 PM, room SS2118",contact information,,
+K21_0012,"L401 Thursday 2:00 PM - 3:00 PM, room SS2117",contact information,,
+K21_0013,Course Email: [EMAIL],contact information,,
+K21_0014,1 Course Description,other,,
+K21_0015,"This course provides the microeconomic tools to analyze a variety of issues, such as pric-",other,,
+K21_0016,"ing,investmentandmarketentrydecisions. Consumerpreferencesandbehavior; demand,",other,,
+K21_0017,"cost analysis and estimation; allocation of inputs, pricing and firm behaviour under per-",other,,
+K21_0018,"fect and imperfect competition; game theory and public policy, including competition",other,,
+K21_0019,policy. Real-world examples are used to connect theory and practice and to bridge the,other,,
+K21_0020,gap between economics and more business-oriented fields. This course is restricted to,other,,
+K21_0021,students in the Commerce programs.,other,,
+K21_0022,2 Prerequisites,other,,
+K21_0023,The course prerequisites and exclusions are listed here. I cannot waive prerequisites. An,other,,
+K21_0024,administrator will remove anyone missing prerequisites.,other,,
+K21_0025,3 Required Materials,other,,
+K21_0026,"– Textbook: Goolsbee, Levitt and Syverson, Microeconomics, Third Edition, 2020.",reading,,
+K21_0027,– Achieve (please follow the instructions here and purchase your Achieve account via,reading,,
+K21_0028,Quercus),reading,,
+K21_0029,"Achieve is required to access online quizzes. It also provides many practice problems,",reading,,
+K21_0030,"including the end-of-chapter problems, solutions and explanations, for self-study.",reading,,
+K21_0032,Weight,other,,
+K21_0033,"2%
+10%
+14%
+20%
+20%
+14%
+20%
+20%",other,,
+K21_0034,4 Tests & Assignments,other,,
+K21_0035,Item Due Date,other,,
+K21_0036,Entry/Exit Task week 2,assignment,,
+K21_0037,Online Quizzes see below,exam,,
+K21_0038,"Writing Assignment 1 Oct 12, 7:00 PM",assignment,,
+K21_0039,Term Test 1 (*) week 8,exam,,
+K21_0040,Term Test 2 (*) December Exam Period,exam,,
+K21_0041,"Writing Assignment 2 Jan 25, 7:00 PM",assignment,,
+K21_0042,Term Test 3 (*) week 19,exam,,
+K21_0043,Final Examination tbd,exam,,
+K21_0044,(*) Best 2 out of 3.,policy,,
+K21_0045,4.1 Online Quizzes,other,,
+K21_0046,"Quizzes will take place either on Achieve or Quercus. They are due on Friday, 7:00 PM ET, on the",exam,,
+K21_0047,following dates.,exam,,
+K21_0048,Quiz 1 Sep 29,exam,,
+K21_0049,Quiz 2 Oct 6,exam,,
+K21_0050,Quiz 3 Oct 20,exam,,
+K21_0051,Quiz 4 Nov 17,exam,,
+K21_0052,Quiz 5 Dec 1,exam,,
+K21_0053,Quiz 6 Jan 12,exam,,
+K21_0054,Quiz 7 Jan 26,exam,,
+K21_0055,Quiz 8 Feb 9,exam,,
+K21_0056,Quiz 9 Mar 15,exam,,
+K21_0057,Quiz 10 Mar 29,exam,,
+K21_0058,Quizzes will be available 48 hours before they are due. If you miss a quiz during the academic year for,policy,,
+K21_0059,"any reason, it will be marked as zero. To accommodate illness or other extenuating circumstance your",policy,,
+K21_0060,two lowest quiz marks will be dropped.,policy,,
+K21_0061,4.2 Writing Assignments,other,,
+K21_0062,The economic tools that you will develop in this course are not useful if they cannot be applied and,other,,
+K21_0063,"communicated. To that end, you will have two writing assignments in this course. Further details about",other,,
+K21_0064,"the writing assignments, including the grading rubric and will be posted on Quercus. You must submit",assignment,,
+K21_0065,each writing assignment to Quercus and to Crowdmark by the assigned deadline. 25 points (out of 150,assignment,,
+K21_0066,points) are deducted for each calendar day of late submission. No submissions will be accepted more,policy,,
+K21_0067,than three calendar days after the deadline.,policy,,
+K21_0068,There are no extensions or make-ups for the writing assignments for any reason. If you do not submit,policy,,
+K21_0069,"the writing assignment, you get a grade of zero.",policy,,
+K21_0070,"Students may not copy or paraphrase from any generative artificial intelligence applications, including",policy,,
+K21_0071,"ChatGPT and other AI writing and coding assistants, for the purpose of completing assignments in this",policy,,
+K21_0072,course. This course is designed to promote your learning and intellectual development and to help you,policy,,
+K21_0074,reach course learning outcomes.,policy,,
+K21_0075,"Normally,studentswillberequiredtosubmittheircourseessaystotheUniversity’splagiarismdetection",policy,,
+K21_0076,"tool for a review of textual similarity and detection of possible plagiarism. In doing so, students will",policy,,
+K21_0077,"allow their essays to be included as source documents in the tool’s reference database, where they will",policy,,
+K21_0078,be used solely for the purpose of detecting plagiarism. The terms that apply to the University’s use of,policy,,
+K21_0079,this tool are described on the Centre for Teaching Support & Innovation website.,policy,,
+K21_0080,4.3 Tests & Examinations,other,,
+K21_0081,"There will be three term tests and one final examination. The final examination is cumulative, but the",exam,,
+K21_0082,"term tests are not. Term tests take 1.5 hours, whereas the final examination is 3 hours long. Tests",exam,,
+K21_0083,"will be comprised of multiple choice questions, short-answer questions, and problems to be solved. Any",exam,,
+K21_0084,"material from the textbook, tutorials and the lecture can appear on exams.",exam,,
+K21_0085,A grade of zero will be given to students who do not write the term test. You do not need to provide,policy,,
+K21_0086,medical documentation for missing one term test.,policy,,
+K21_0087,The term test with the lowest score is dropped. Each of the 2 remaining tests count for 20% of your,policy,,
+K21_0088,final grade. The final exam counts for 20%.,policy,,
+K21_0089,Dropping the lowest term test grade accommodates students that cannot write one term test due to,policy,,
+K21_0090,"illness, injury, personal/family problems, or extracurricular conflicts. It also accommodates students",policy,,
+K21_0091,who write a test in difficult circumstances and do poorly.,policy,,
+K21_0092,You can request regrades in writing for term tests within two weeks of the test release date. We will,policy,,
+K21_0093,regrade your entire test and submit the new possible adjusted grade (up or down) after the two weeks.,policy,,
+K21_0094,A request form will be provided on Quercus.,policy,,
+K21_0095,"This course will use Crowdmark, a collaborative online grading tool for marking and providing feedback",other,,
+K21_0096,"on graded term assessments. Crowdmark provides efficiencies with grading, data recording, returning",other,,
+K21_0097,"termassessmentsandhandlingregraderequests. CopiesofstudentworkmarkedinCrowdmark,including",other,,
+K21_0098,"gradingandfeedback,willbeavailableonlinetostudentsforatleastoneyear. Digital(i.e.,online)copies",other,,
+K21_0099,"willserveastheauthoritativerecordforcourseadministrativepurposes,andpapercopiesofassessments",other,,
+K21_0100,scanned and uploaded to Crowdmark will be destroyed after the term has ended and final grades are,other,,
+K21_0101,"approved. IfstudentshavequestionsabouthowyourinformationisstoredonCrowdmark,pleasecontact",other,,
+K21_0102,your course instructor.,other,,
+K21_0103,5 Communication,other,,
+K21_0104,"Direct all questions unrelated to course material (e.g., accommodations, missed exams, etc.) to the",contact information,,
+K21_0105,course email address.,contact information,,
+K21_0106,"For content-related questions, I encourage you to post them on Piazza. While a TA will periodically",other,,
+K21_0107,"check in on Piazza, it is mostly there to enable student-to-student Q&A.",other,,
+K21_0108,If your question is not answered on Piazza approach your TA during their office hours.,contact information,,
+K21_0109,"If your question cannot be answered by your TA, please talk to me during my office hours.",contact information,,
+K21_0110,6 Tutorials,other,,
+K21_0111,The TA will lead tutorial most weeks and will go through practice problems with you. Even though,other,,
+K21_0112,"these problems are not graded, they are important for helping you to learn the material and prepare for",other,,
+K21_0113,exams. Term tests will be held during tutorial.,other,,
+K21_0115,Date | Content | Book Chapter,course schedule,,
+K21_0116,"Sep 13
+Sep 20
+Sep 27
+Oct 4
+Oct 11
+Oct 18
+Oct 25
+Nov 1
+Nov 6 – Nov 10
+Nov 15
+Nov 22
+Nov 29
+Dec 6
+Dec 9 – 20
+Jan 10
+Jan 17
+Jan 24
+Jan 31
+Feb 7
+Feb 14
+Feb 19 – 23
+Feb 28
+Mar 6
+Mar 13
+Mar 20
+Mar 27
+Apr 3 | Introduction
+Supply, Demand
+Consumption
+Consumption
+Production
+Production
+Monopoly
+Monopoly
+Fall Reading Week
+Perfect Competition
+Game Theory
+Game Theory
+Imperfect Competition
+Term test
+Imperfect Competition
+Competition Policy
+General Equilibrium
+General Equilibrium
+Labor Market
+Uncertainty
+Winter Reading Week
+Uncertainty
+Asymmetric Information
+Asymmetric Information
+Externalities
+tbd
+tbd | 1,2
+3
+4
+5
+6
+7
+9
+10
+–
+8
+12
+12
+11
+–
+11
+11
+15
+15
+13
+14
+–
+14
+16
+16
+17
+–
+–",course schedule,,
+K21_0117,7 Course Outline,other,,
+K21_0118,The schedule is tentative and subject to change.,course schedule,,
+K21_0119,Week,course schedule,,
+K21_0120,3 Q1,course schedule,,
+K21_0121,4 Q2,course schedule,,
+K21_0122,5 WA1 due,course schedule,,
+K21_0123,6 Q3,course schedule,,
+K21_0124,7,course schedule,,
+K21_0125,8 TT1,course schedule,,
+K21_0126,–,course schedule,,
+K21_0127,9 Q4,course schedule,,
+K21_0128,10,course schedule,,
+K21_0129,11 Q5,course schedule,,
+K21_0130,12,course schedule,,
+K21_0131,– TT2,course schedule,,
+K21_0132,13 Q6,course schedule,,
+K21_0133,14,course schedule,,
+K21_0134,"15 WA2 due, Q7",course schedule,,
+K21_0135,16,course schedule,,
+K21_0136,17 Q8,course schedule,,
+K21_0137,18,course schedule,,
+K21_0138,19 TT3,course schedule,,
+K21_0139,20,course schedule,,
+K21_0140,21 Q9,course schedule,,
+K21_0141,22,course schedule,,
+K21_0142,23 Q10,course schedule,,
+K21_0143,24,course schedule,,
+K21_0144,8 Accommodation,other,,
+K21_0145,"If you have an ongoing disability issue or you need accommodation, please register with Accessibility",policy,,
+K21_0146,"Services(AS)atthebeginningoftheacademicyear. AfterASprocessesyourrequest,wewillcoordinate",policy,,
+K21_0147,to provide the required accommodations for you.,policy,,
+K21_0148,9 Academic Integrity,other,,
+K21_0149,"Academic integrity is essential to the pursuit of learning and scholarship in a university, and to ensuring",policy,,
+K21_0150,that a degree from the University of Toronto is a strong signal of each student’s individual academic,policy,,
+K21_0151,"achievement. As a result, the University treats cases of cheating and plagiarism very seriously. The",policy,,
+K21_0152,University of Toronto’s Code of Behaviour on Academic Matters outlines the behaviours that constitute,policy,,
+K21_0153,academic dishonesty and the processes for addressing academic offences.,policy,,
+K21_0155,"10 Equity, Diversity and Inclusion",other,,
+K21_0156,"The University of Toronto is committed to equity, human rights and respect for diversity. All members",other,,
+K21_0157,ofthelearningenvironmentinthiscourseshouldstrivetocreateanatmosphereofmutualrespectwhere,other,,
+K21_0158,"allmembersofourcommunitycanexpressthemselves,engagewitheachother,andrespectoneanother’s",other,,
+K21_0159,differences. U of T does not condone discrimination or harassment against any persons or communities.,other,,

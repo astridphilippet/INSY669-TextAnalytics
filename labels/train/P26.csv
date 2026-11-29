@@ -1,0 +1,1206 @@
+block_id,text,llm_label,label,notes
+P26_0001,Faculty of Arts and Social Sciences,other,,
+P26_0002,BA European Studies,other,,
+P26_0003,Year 2,other,,
+P26_0004,Period 4,other,,
+P26_0005,2023/2024,other,,
+P26_0006,Course EUS 2513,other,,
+P26_0007,Course book,other,,
+P26_0008,Research Methods: Introduction,other,,
+P26_0009,to Qualitative Methods,other,,
+P26_0010,TABLE OF CONTENTS,other,,
+P26_0011,COURSE OVERVIEW 3,other,,
+P26_0012,1. Introduction 4,other,,
+P26_0013,2. Course objectives 5,other,,
+P26_0014,3. The course in the BA ES curriculum 5,other,,
+P26_0015,3.1 Place in the skills Training Trajectory 5,other,,
+P26_0016,3.2. Link to Content Courses and Bachelor Thesis 6,other,,
+P26_0017,4. Course Design 6,other,,
+P26_0018,4.1. PBL Tutorial Meetings 6,other,,
+P26_0019,4.2. Lectures 7,other,,
+P26_0020,4.3. Readings 7,other,,
+P26_0021,4.4. Student Portal (Canvas) 7,other,,
+P26_0022,5. Course assessment 8,other,,
+P26_0023,5.1. Course deliverable 8,other,,
+P26_0024,5.2. Examination 8,other,,
+P26_0025,5.3. Use of Generative Artificial Intelligence during the course and for the final exam,other,,
+P26_0026,deliverable 8,other,,
+P26_0027,5.4. Attendance and participation 12,other,,
+P26_0028,6. Course team 12,other,,
+P26_0029,ASSIGNMENTS 14,other,,
+P26_0030,Assignment 0: Tasks for Preparation Week 15,other,,
+P26_0031,Assignment 1: Phenomena and Research Questions 17,other,,
+P26_0032,Assignment 2: Analytical framework and Operationalisation 19,other,,
+P26_0033,Assignment 3: Case Selection and Methods for Data Collection 22,other,,
+P26_0034,Assignment 4: Methods for Data Analysis in Deductive Designs 25,other,,
+P26_0035,Assignment 5: Methods for Data Analysis in Inductive Designs 28,other,,
+P26_0036,Assignment 6: Bringing it all together 31,other,,
+P26_0037,ANNEXES 34,other,,
+P26_0038,Annex 1. Structure of the Research Design 35,other,,
+P26_0039,Annex 2. Structure of the GenAI Diary 36,other,,
+P26_0041,COURSE OVERVIEW,other,,
+P26_0043,1. Introduction,other,,
+P26_0044,Qualitative research is concerned with developing (deep) understanding and,other,,
+P26_0045,"explanations of social phenomena. That is to say, it aims to help us to orient ourselves",other,,
+P26_0046,"in the social world, and to explain why things are the way they are. It is concerned with",other,,
+P26_0047,the social aspects of our world and seeks to answer (for example) questions about:,other,,
+P26_0048, Why people behave the way they do,other,,
+P26_0049, How opinions and attitudes are formed,other,,
+P26_0050, How people are affected by the events that go on around them,other,,
+P26_0051," How and why cultures, institutions and practices have developed in the way",other,,
+P26_0052,they have,other,,
+P26_0053,"Qualitative, non-statistical, social science research can form the basis of surprising and",other,,
+P26_0054,profound discoveries about individuals and societies. Qualitative research is about,other,,
+P26_0055,"collecting, analysing, and interpreting data by observing what people do and say, or by",other,,
+P26_0056,"examining what they left behind (e.g. artefacts or documents). Conversely, Quantitative",other,,
+P26_0057,research is about counting and measuring. Qualitative methodology is useful when the,other,,
+P26_0058,"research question involves exploring how people experience something, or what their",other,,
+P26_0059,"views are, looking at ‘real-life’ context, or a sensitive topic where you need flexibility",other,,
+P26_0060,to avoid causing distress. Qualitative research attempts to broaden and/or deepen our,other,,
+P26_0061,understanding of how things came to be the way they are in our social world.,other,,
+P26_0062,"In the past, the distinguishing features of qualitative and quantitative research have",other,,
+P26_0063,"been used as criticisms by proponents of the “other” methodology. For example, one",other,,
+P26_0064,common criticism directed at qualitative research has been that the results of a study,other,,
+P26_0065,may not be generalizable to a larger population because the sample group was small,other,,
+P26_0066,"and the participants were not chosen randomly. However, if the original research",other,,
+P26_0067,"question sought insight into a specific subgroup of the population, not the general",other,,
+P26_0068,"population, because the subgroup is “special” or different from the general population",other,,
+P26_0069,"and that specialness is the focus of the research, the small sample may have been",other,,
+P26_0070,appropriate. This would be the case with some ethnic groups or some patient groups,other,,
+P26_0071,"suffering from rare conditions, or patient or health care groups in particular",other,,
+P26_0072,"circumstances. In such studies, generalizability of the findings to a wider, more diverse",other,,
+P26_0073,population is not an aim.,other,,
+P26_0074,In the broad field of European Studies Qualitative research methods are widely used,other,,
+P26_0075,"in the humanities (history, philosophy) and in the social sciences (political science,",other,,
+P26_0076,"international relations and public policy) to capture in-depth case dynamics, to",other,,
+P26_0077,"incorporate the perspective of stakeholders through interviews, or to analyse",other,,
+P26_0078,documents. This course builds on the previous courses and focuses more specifically,other,,
+P26_0079,on small-n research designs. While case studies’ research is a wide-spread analytical,other,,
+P26_0080,approach in Political Science and European Studies to understand a phenomenon in,other,,
+P26_0081,"its broader context, one needs to be aware of the methodological choices involved in",other,,
+P26_0082,selecting cases and drawing generalizations from a small number of observations. This,other,,
+P26_0083,"course aims to equip you with analytical tools to do so. In addition, this course will",other,,
+P26_0084,introduce students to some of the commonly used methods for data collection and,other,,
+P26_0085,"data analysis such as process tracing, interviewing, document analysis, frame analysis",other,,
+P26_0086,and archival research.,other,,
+P26_0088,2. Course objectives,other,,
+P26_0089,At the end of the course students will be able to:,other,,
+P26_0090, Identify the different stages of the academic research process,other,,
+P26_0091, Explain the difference and the limitations of qualitative and quantitative,other,,
+P26_0092,research methods,other,,
+P26_0093, Identify the appropriate situations where qualitative research methods can be,other,,
+P26_0094,used,other,,
+P26_0095, Describe the deductive and the inductive approach to the study of social,other,,
+P26_0096,phenomena,other,,
+P26_0097, Describe the three main methods for data collection in (Qualitative) research:,other,,
+P26_0098,"observation, interviewing and gathering of existing social artefacts (e.g.",other,,
+P26_0099,documents),other,,
+P26_0100, Acquire a basic understanding of the main methods for data analysis in,other,,
+P26_0101,"Qualitative research: the in-depth case study, process tracing, interviewing and",other,,
+P26_0102,frame and content analysis,other,,
+P26_0103, Apply the skills and knowledge of designing a qualitative research study on a,other,,
+P26_0104,concrete research phenomenon and document the research steps in a Research,other,,
+P26_0105,Design,other,,
+P26_0106, Critically reflect on and justify the various choices that researchers make while,other,,
+P26_0107,designing qualitative research,other,,
+P26_0108,3. The course in the BA ES curriculum,other,,
+P26_0109,3.1 Place in the skills Training Trajectory,other,,
+P26_0110,In Year 1 of the BA ES programme students learn how to write an academic paper,other,,
+P26_0111,whereby they develop and substantiate an argument of their own by drawing mainly,other,,
+P26_0112,"on secondary sources. In addition, students learn how to critically assess and use",other,,
+P26_0113,primary sources.,other,,
+P26_0114,"At the start of Year 2 students encounter the research process by example of exploring,",other,,
+P26_0115,discussing and publishing about contemporary challenges. The next step toward the,other,,
+P26_0116,Bachelor Thesis is to open the chapter of methodological training – in Qualitative,other,,
+P26_0117,Methods in Period 4 and in Quantitative Methods in period 5.,other,,
+P26_0118,In both courses on Introduction to Qualitative/Quantitative Methods students learn,other,,
+P26_0119,the basic principles of research methodology and when to use quantitative or,other,,
+P26_0120,qualitative methods to answer the research question. The acquired qualitative research,other,,
+P26_0121,skills will be deepened further in the Skills courses Advanced Document Analysis and,other,,
+P26_0122,"Interviewing (offered in Year 3 as electives). Finally, many BA ES students choose",other,,
+P26_0123,qualitative methods for their Bachelor Thesis research project.,other,,
+P26_0125,3.2. Link to Content Courses and Bachelor Thesis,other,,
+P26_0126,Introduction to Qualitative Methods is complementary to EUS2011 External,other,,
+P26_0127,Relations of the EU and EUS2012 Diversity in Contemporary Democracies which run,other,,
+P26_0128,in parallel during Period 4. The research fields that they represent - of (Comparative),other,,
+P26_0129,Political Science and of International Relations – rely heavily on (comparative) case,other,,
+P26_0130,"studies and qualitative data collection techniques. Furthermore, in Period 5 the courses",other,,
+P26_0131,EUS2014 Policy Domains and EUS2015 Urban Europe often employ qualitative,other,,
+P26_0132,"methods. Moreover, in the BA Thesis, students are required to draft a clear justification",other,,
+P26_0133,of the used methodology – skills that are trained in this course.,other,,
+P26_0134,4. Course Design,other,,
+P26_0135,The course consists of six lectures and six tutorial meetings. During the first,other,,
+P26_0136,(Preparation) week of the course the students work on two tasks.,other,,
+P26_0137,The six weekly lectures provide general insight and introduction into the process of,other,,
+P26_0138,"qualitative data collection and analysis, elaborate on the theoretical discussions in the",other,,
+P26_0139,"methodological literature, offer definitions and examples.",other,,
+P26_0140,"In the six tutorials students discuss pre-given learning objectives, and apply the gained",other,,
+P26_0141,knowledge to their own chosen research topic. In this way their Research Design,assignment,,
+P26_0142,grows each week and is ready for submission during Exam Week. After the first three,assignment,,
+P26_0143,weekly tutorial sessions the students may submit their work so far for tutor feedback,assignment,,
+P26_0144,(see section 5 – Mid-Term Assignment).,assignment,,
+P26_0145,4.1. PBL Tutorial Meetings,other,,
+P26_0146,This course has six tutorial sessions which take place on Wednesday. A team of two,participation,,
+P26_0147,"students chairs the tutorial sessions. True to the problem-based learning method, each",participation,,
+P26_0148,week a problem will be offered to the students related to the process of qualitative,participation,,
+P26_0149,research. The students should come with a solution to the problem prior to the weekly,participation,,
+P26_0150,"tutorial session using the assigned mandatory readings, the weekly lecture material and",participation,,
+P26_0151,(optionally) Generative Artificial Intelligence tools (such as ChatGPT or Google,participation,,
+P26_0152,Gemini).,participation,,
+P26_0153,The students prepare answers to a list of pre-given learning goals. In the first hour of,participation,,
+P26_0154,"the tutorial, the theoretical answers are discussed and applied to real-life cases or",participation,,
+P26_0155,existing academic articles. The second hour of the tutorial meeting is reserved for the,participation,,
+P26_0156,discussion of the weekly problem in the context of three student research projects (in,participation,,
+P26_0157,"order to apply the learned definitions and techniques). Finally, the students think",participation,,
+P26_0158,"through how the learned material applies to their own research topic, and make a plan",participation,,
+P26_0159,"for the respective section of their Research Design. In this way, each week, the students",participation,,
+P26_0160,work toward the final exam submission.,participation,,
+P26_0162,Date | Location | Topic,course schedule,,
+P26_0163,"Lecture 1
+(20 February) | Aula SBE (A1.01 at TS 53) | The Process of Academic Research:
+Specificities of Qualitative Research Methods",course schedule,,
+P26_0164,"Lecture 2
+(27 February) | Aula SBE (A1.01 at TS 53) | Data Collection 1: Interviewing",course schedule,,
+P26_0165,"Lecture 3
+(5 March) | Aula SBE (A1.01 at TS 53) | Data Collection 2: Documentary and
+Archival Research",course schedule,,
+P26_0166,"Lecture 4
+(12 March) | Aula SBE (A1.01 at TS 53) | Case Selection and Case Studies",course schedule,,
+P26_0167,"Lecture 5
+(19 March) | Aula SBE (A1.01 at TS 53) | Process Tracing",course schedule,,
+P26_0168,"Lecture 6
+(26 March) | Aula SBE (A1.01 at TS 53) | Qualitative Content Analysis and Frame
+analysis",course schedule,,
+P26_0169,4.2. Lectures,other,,
+P26_0170,The lectures take place on Tuesdays. The purpose of the lectures is to discuss the,other,,
+P26_0171,different research stages and choices. The lecturers draw on their own research work,other,,
+P26_0172,"within a specific historical and institutional context, highlighting important research",other,,
+P26_0173,dilemmas and the way they solved them. The content discussed during the lectures is,other,,
+P26_0174,part of the final exam – the Research Design.,other,,
+P26_0175,4.3. Readings,other,,
+P26_0176,The mandatory readings – (excerpts from) book chapters and journal articles - assigned,reading,,
+P26_0177,for this course are available via the KeyLinks page of course EUS2513. Students are,reading,,
+P26_0178,expected to complete the mandatory assigned readings and to answer the learning goals,reading,,
+P26_0179,"before the tutorial meeting, so that the discussion during the meeting is effective and",reading,,
+P26_0180,to the point.,reading,,
+P26_0181,4.4. Student Portal (Canvas),other,,
+P26_0182,Students are expected to regularly check the course page on Student Portal and the,other,,
+P26_0183,"UM e-mail, for course announcements. On Canvas will be published information",other,,
+P26_0184,about the course assessment as well as eventual changes in the course (schedule) (most,other,,
+P26_0185,particularly under the headings Announcements).,other,,
+P26_0187,5. Course assessment,other,,
+P26_0188,5.1. Course deliverable,other,,
+P26_0189,"The main course deliverable, which reflects the material covered during the tutorials",assignment,,
+P26_0190,"and the lectures, is the Research Design. Each student chooses a research topic in",assignment,,
+P26_0191,"Preparation Week, and follows the qualitative research process step-by-step adding",assignment,,
+P26_0192,each week a section (200-300 words). In this way gradually is elaborated a qualitative,assignment,,
+P26_0193,"Research Design of min 1,800 and max 2,000 words (+/-10% rule does not apply).",assignment,,
+P26_0194,"The word count includes the in-text references, but excludes the reference list and the",assignment,,
+P26_0195,GenAI Diary (if used).,assignment,,
+P26_0196,For details and instructions about the structure of the Research Design see Annex 1.,assignment,,
+P26_0197,5.2. Examination,other,,
+P26_0198,The summative assessment in this course will be based on the main course deliverable,assignment,,
+P26_0199,"– the Research Design (see previous section 5.1.), which will be graded on a qualitative",assignment,,
+P26_0200,scale – Fail/Pass/Excellent via CANVAS Gradebook. The final version of the,assignment,,
+P26_0201,Research Design is due on 2 April 2024 at 16:00 hrs. The resit is due on 14 June 2023,assignment,,
+P26_0202,at 16:00 hrs.,assignment,,
+P26_0203,Every PBL tutorial session provides the opportunity for formative feedback because,other,,
+P26_0204,the second hour of the tutorial is reserved for the discussion of student projects.,other,,
+P26_0205,"Moreover, after the first 3 weeks the students are expected to submit their Mid-term",assignment,,
+P26_0206,"Assignment, which contains the Draft Research Design as developed until 11 March",assignment,,
+P26_0207,"at 16.00 hrs. The Mid-Term Assignment is not graded, but is a highly valuable",assignment,,
+P26_0208,opportunity to receive feedback. The tutors will provide feedback via the embedded,assignment,,
+P26_0209,CANVAS rubric before 25 March at 16.00 hrs provided that the Mid-Term,assignment,,
+P26_0210,Assignment:,assignment,,
+P26_0211,- is submitted on time: assignments received after 11 March will not be accepted,assignment,,
+P26_0212,(there is enough time to prepare the draft after the PBL tutorial session on 6,assignment,,
+P26_0213,March),assignment,,
+P26_0214,- contains properly referenced sources (CANVAS has not encountered,assignment,,
+P26_0215,plagiarism) including ethical use of GenAI (see next section 5.3. for the,assignment,,
+P26_0216,concrete guidelines),assignment,,
+P26_0217,deliverable,other,,
+P26_0218,Current developments in the field of Generative Artificial Intelligence (GenAI) have,policy,,
+P26_0219,pushed educators to look into different ways of assessing students. FASoS has updated,policy,,
+P26_0220,its Assessment Policy and the Board of Examiners has been monitoring the,policy,,
+P26_0221,developments and providing guidelines to the examiners and course coordinators. In,policy,,
+P26_0222,accordance with these guidelines and provided all conditions described in this section,policy,,
+P26_0223,"are followed, the students may use GenAI in this course.",policy,,
+P26_0225,GenAI tools come with the problem of privacy. Data submitted and information,policy,,
+P26_0226,about the user who submitted the data are stored and “belong” to the,policy,,
+P26_0227,developers/company that owns the AI tool. Students should be aware of this and be,policy,,
+P26_0228,able to make an informed decision to use or not to use GenAI generally and concretely,policy,,
+P26_0229,"in this course. In other words: the use of GenAI is optional in this course, and falls",policy,,
+P26_0230,fully under the responsibility of the individual student who decides to make use of it.,policy,,
+P26_0231,IMPORTANT WARNING!,policy,,
+P26_0232,n,other,,
+P26_0233,How to use GenAI tools ethically and transparently?,policy,,
+P26_0234,"In this course, the students in principle work on each Weekly Task independently (this",policy,,
+P26_0235,"is considered the default option). Nevertheless, the course allows the students who",policy,,
+P26_0236,take the responsibility to use AI ethically and transparently to consult Generative AI,policy,,
+P26_0237,tools (such as ChatGPT or Google Gemini).,policy,,
+P26_0238,"GenAI can be a very useful and effective way to enhance your learning process, if you",policy,,
+P26_0239,"treat it as a Discussion Partner, Research Assistant or a Recommendation System. As",policy,,
+P26_0240,long as you critically reflect on the provided answers and find independent arguments,policy,,
+P26_0241,"to adopt (or refute) the AI suggestions - you are using GenAI as a learning tool, and",policy,,
+P26_0242,you are advancing in your competence development.,policy,,
+P26_0243,"If, however, you adopt the texts offered by the GenAI directly (i.e. verbatim or only",policy,,
+P26_0244,"with ‘cosmetic’ changes), and when you cannot provide your own reasons and sound",policy,,
+P26_0245,justifications for the recommended research choices – then you are letting someone,policy,,
+P26_0246,else do the work for you i.e. you are not learning or developing competences. At,policy,,
+P26_0247,university - and within this concrete course - we aim to develop your knowledge and,policy,,
+P26_0248,"understanding, and we assess you on the acquisition of particular learning outcomes.",policy,,
+P26_0249,If we are not in a position to assess your acquired learning outcomes (because you,policy,,
+P26_0250,offer the text of GenAI as yours) then you will not receive a grade for this course and,policy,,
+P26_0251,might be reported to the Board of Examiners. In other words: use the GenAI tool and,policy,,
+P26_0252,"let it work with you i.e. develop a partnership that enhances your learning process, as",policy,,
+P26_0253,"opposed to letting the GenAI tool work instead of you, whereby you do not develop",policy,,
+P26_0254,at all.,policy,,
+P26_0255,"Your Mid-Term Assignment will receive feedback from your tutor, and your Final",policy,,
+P26_0256,Exam will be graded by your tutor provided that in your CANVAS submission:,policy,,
+P26_0257,- all used sources are dully acknowledged and the Reference list is compliant to the,policy,,
+P26_0258,APA style,policy,,
+P26_0259,"- GenAI is not used for the generation of the text of the assignment, but only as an",policy,,
+P26_0260,advisory/recommendation system in the process of research. You ensure this by,policy,,
+P26_0261,"explaining all research choices in your own words, by offering arguments and justification for",policy,,
+P26_0262,"all choices, by using meaningful quotes from the course literature (for the Exam you need",policy,,
+P26_0263,"to include minimum 3 such quotes!), and by keeping a GenAI Diary, where are indicated:",policy,,
+P26_0264, the prompt(s) used to generate a response in the AI tool.,policy,,
+P26_0265, the date the output was generated.,policy,,
+P26_0266, the output obtained (see Annex 2).,policy,,
+P26_0268,In case your grader has reasons/observations that GenAI is used as a tool for the,policy,,
+P26_0269,generation of the Exam text and not as an advisory/recommendation system in the,policy,,
+P26_0270,"process of research, he/she will report your paper to the course coordinator (i.e. the",policy,,
+P26_0271,"responsible examiner), who will consult the Board of Examiners on how best to",policy,,
+P26_0272,proceed. It is not excluded that in such cases the student is invited to a talk in order to,policy,,
+P26_0273,verify that the expected learning outcomes are in fact acquired by the student. In other,policy,,
+P26_0274,"words, the written submission might be complemented with a short discussion with",policy,,
+P26_0275,the course coordinator about the knowledge and skills covered in the course before,policy,,
+P26_0276,issuing the final grade. If after the ‘verification-of-the-grade-talk’ the course,policy,,
+P26_0277,coordinator is not convinced that the Exam provides sufficient insight into the,policy,,
+P26_0278,"acquired knowledge and skills, the Exam will be reported to the Board of Examiners.",policy,,
+P26_0279,The GenAI Diary (see for structure Annex 2) is only obligatory for the students who,policy,,
+P26_0280,decide to work with GenAI in this course (again: privacy is still an issue with the new,policy,,
+P26_0281,"GenAI tools, so make an informed choice that weighs the pro-s and con-s). The Diary",policy,,
+P26_0282,must be submitted in the specifically designated Submission Point for GenAI Diary,policy,,
+P26_0283,(optional) on CANVAS and complying to the same deadlines as the Mid-Term,policy,,
+P26_0284,Assignment or the Exam.,policy,,
+P26_0285,Minimum requirements to include in the GenAI Diary:,policy,,
+P26_0286,• Name and version of the generative AI system used; e.g. ChatGPT-3.5,policy,,
+P26_0287,• Publisher (company that made the AI system); e.g. OpenAI,policy,,
+P26_0288,• URL of the AI system:….,policy,,
+P26_0290,Criterion: | Grade: | Excellent | Pass | Fail,other,,
+P26_0291,"Research question | Does the Design
+have a focused
+and analytical
+research
+question? | Exceptional
+construction of the
+research puzzle.
+The research
+question is very well
+formulated | The research
+question is
+sufficiently well
+formulated and its
+academic relevance
+is addressed | The research
+question
+is weak, its
+academic relevance
+is
+not explained",assignment,,
+P26_0292,"Analytical
+Framework and
+Operationalisation | Does the Design
+provide insight
+into the
+operation-
+alization and
+the chosen
+analytical
+dimensions? | The research
+phenomenon is
+excellently analysed
+through the lens of
+an academic
+concept, theory or
+model. Highly
+perceptive choice of
+the analytical
+dimensions. | The research
+phenomenon is
+meaningfully linked
+to an academic
+concept, theory or
+model. Adequate
+analytical
+dimensions are
+chosen for further
+study. | The proposal fails
+to outline clearly
+and convincingly
+how the research
+will be analytically
+conducted. No or
+inadequate
+analytical
+dimensions are
+chosen for further
+study.",assignment,,
+P26_0293,"Case Selection | Does the Design
+explain the case
+selection? | Excellent
+explanation and
+justification of the
+selected cases | Adequate
+explanation and
+justification of the
+selected cases | The explanation for
+the case selection is
+missing or very
+poor",assignment,,
+P26_0294,"Methods for Data
+Collection | Does the Design
+provide
+satisfactory
+insight into the
+sources and the
+methods for data
+collection? | The data collection
+methods are highly
+appropriate to
+address the research
+question and very
+well justified. | The explanation of
+the data collection
+methods is adequate;
+the selection of
+methods is
+convincingly
+justified. | The description of
+the data collection
+methods is limited,
+and/or no
+justification is given
+for the selected
+methods.",assignment,,
+P26_0295,"Methods for Data
+Analysis | Does the Design
+provide
+satisfactory
+explanation of
+the data analysis
+methods? | The data analysis
+methods are highly
+appropriate to
+address the research
+question and very
+well justified. | The description of
+the data analysis
+methods is adequate;
+the selection of
+methods is
+convincingly
+justified. | The description of
+the data analysis
+methods is limited,
+and/or no
+justification is given
+for the selected
+methods.",assignment,,
+P26_0296,"Additional
+academic
+requirements | Does the Design
+comply with the
+conventions of
+Academic
+Writing? | The level of
+academic English
+is very good, APA is
+well-applied,
+and more than 3
+references from the
+course literature are
+meaningfully
+embedded in the
+Exam submission. | The level of
+academic
+English is adequate,
+APA
+is applied, and 3
+references from the
+course literature are
+meaningfully
+embedded in the
+Exam submission. | The level of
+academic
+English is weak,
+APA
+is not applied, and
+less than 3
+references from the
+course literature are
+meaningfully
+embedded in the
+Exam submission.",assignment,,
+P26_0297,The Research Design will be assessed based on 6 criteria:,assignment,,
+P26_0299,The overall grade will be ‘excellent’ if you receive an ‘excellent’ on minimum four out,policy,,
+P26_0300,of the six assessment criteria.,policy,,
+P26_0301,Receiving a ‘fail’ on any of the six criteria will automatically mean that you will fail the,policy,,
+P26_0302,entire Research Design. In this case you can participate in the resit.,policy,,
+P26_0303,5.4. Attendance and participation,other,,
+P26_0304,The lectures provide the theoretical basis for the course and the tutorials are geared,participation,,
+P26_0305,toward practical discussion/ application / exercises. Students are expected to attend,participation,,
+P26_0306,all tutorial-group meetings and the lectures. In the undesired occasion of being ill or,participation,,
+P26_0307,"due to other calamity that hurdles attendance, students should notify their respective",participation,,
+P26_0308,tutor for their absence. Attendance in the tutorial groups will be recorded by the tutors,participation,,
+P26_0309,in CANVAS.,participation,,
+P26_0310,The plus (+0.5) or minus (-0.5) rule for performance in the tutor groups does not apply,participation,,
+P26_0311,to this course.,participation,,
+P26_0312,6. Course team,other,,
+P26_0313,Tutors (in alphabetic order according to family name),contact information,,
+P26_0314,Jakub Ac Onallia Osei,contact information,,
+P26_0315,Department of Political Science (FASoS) Department of Society Studies (FASoS),contact information,,
+P26_0316,[EMAIL] [EMAIL],contact information,,
+P26_0317,Jaap Hoogenboezem Aristea Paraskewopoulos,contact information,,
+P26_0318,Department of Political Science (FASoS) Department of Political Science (FASoS),contact information,,
+P26_0319,[EMAIL] [EMAIL],contact information,,
+P26_0320,Luca Mancin Danai Petropoulou Ionescu,contact information,,
+P26_0321,Philosophy Department (FASoS) Department of Political Science (FASoS) and,contact information,,
+P26_0322,[EMAIL] Public Law (Faculty of Law),contact information,,
+P26_0323,[EMAIL],contact information,,
+P26_0324,Kyle Mares,contact information,,
+P26_0325,Department of Political Science (FASoS) Elissaveta Radulova,contact information,,
+P26_0326,[EMAIL] Department of Political Science (FASoS),contact information,,
+P26_0327,[EMAIL],contact information,,
+P26_0328,Nada Mohamed Naguib Mostafa,contact information,,
+P26_0329,Philosophy Department (FASoS) Dario Trimarchi,contact information,,
+P26_0330,[EMAIL] Philosophy Department (FASoS),contact information,,
+P26_0331,[EMAIL],contact information,,
+P26_0333,Course Coordinator,contact information,,
+P26_0334,Elissaveta Radulova,contact information,,
+P26_0335,Department of Political Science,contact information,,
+P26_0336,Appointments can be fixed via e-mail,contact information,,
+P26_0337,If you have a question or would like to raise an issue of importance pertaining to the,other,,
+P26_0338,"course or to the functioning of an individual tutor group, please, first contact your",other,,
+P26_0339,tutor to discuss these matters.,other,,
+P26_0340,Course registration,other,,
+P26_0341,"For questions about course registration, please contact the FASoS Front Office, tel.:",other,,
+P26_0342,+31 43 388 3946.,other,,
+P26_0343,Additional writing support,other,,
+P26_0344,FASoS writing advisor John Harbord can help you with presenting and organising your,other,,
+P26_0345,"ideas, and making effective academic arguments. John can help with using sources",other,,
+P26_0346,"correctly, making your ideas flow smoothly, and expressing yourself clearly.",other,,
+P26_0347,"If you would like to meet John, please email him at:",other,,
+P26_0348,[EMAIL] .,other,,
+P26_0349,University Library support,other,,
+P26_0350,The library website contains very useful general background information for new,other,,
+P26_0351,"students, including instruction videos about several related topics. In case of questions,",other,,
+P26_0352,"you can always contact Ask Your Librarian, or get help from fellow students at Peer",other,,
+P26_0353,Point.,other,,
+P26_0355,ASSIGNMENTS,other,,
+P26_0357,ASSIGNMENT 0: TASKS FOR PREPARATION WEEK,assignment,,
+P26_0358,"In your studies so far, you have engaged with academic research both passively and",assignment,,
+P26_0359,"actively. Passively, you have read many academic texts such as books (or book-",assignment,,
+P26_0360,chapters) and articles published in peer reviewed journals. These are results of,assignment,,
+P26_0361,"academic research. Actively, you have written papers for your courses or essays",assignment,,
+P26_0362,questions during your exams. In this way you have practiced academic research.,assignment,,
+P26_0363,During the Preparation Week (5-9 February 2024) reflect back on your encounters,assignment,,
+P26_0364,with academic research so far.,assignment,,
+P26_0365,Preparation Task 1: Reflect on your experiences with academic research,assignment,,
+P26_0366,"Based on your prior experiences with research work, answer the following questions:",assignment,,
+P26_0367,1) How do we obtain knowledge? What is research?,assignment,,
+P26_0368,2) Why is methodology important in the research process?,assignment,,
+P26_0369,3) What is inductive and what is deductive research?,assignment,,
+P26_0370,4) What is qualitative research? What is quantitative research? Compare and,assignment,,
+P26_0371,contrast both.,assignment,,
+P26_0372,5) Why is the methodology determined by the research question?,assignment,,
+P26_0373,6) What are the main types of research questions?,assignment,,
+P26_0374,"Grix, J. (2019). The Foundations of Research. (3rd ed.) London: Red Globe Press -",reading,,
+P26_0375,Macmillan,reading,,
+P26_0376,"- Chapter 2 – The ‘Nuts and Bolts’ of Research, pp. 24-27.",reading,,
+P26_0377,"- Chapter 6 – The Types and Uses of Theory in Research, pp. 106-107.",reading,,
+P26_0378,"- Chapter 7 – Introducing Research Methods, pp. 112-117.",reading,,
+P26_0379,"Toshkov, D. (2016). Research Design in Political Science. Basingstoke: Palgrave Macmillan.:",reading,,
+P26_0380,"- Chapter 1 – Introduction, pp. 1-8.",reading,,
+P26_0381,Preparation Task 2: Choose a research topic (for the duration of the course),assignment,,
+P26_0382,During Preparation Week you will start elaborating your Research Design (the main,assignment,,
+P26_0383,exam deliverable in this course – see Annex 1) by means of choosing a topic for further,assignment,,
+P26_0384,"research. Every research process departs from curiosity and quest for knowledge,",assignment,,
+P26_0385,understanding or explanation about a particular aspect of social reality (i.e. your,assignment,,
+P26_0386,"research phenomenon). It might be climate change, democratic regimes, geopolitical",assignment,,
+P26_0387,"wars and conflicts, international organizations, the urban development in Maastricht –",assignment,,
+P26_0388,"this is entirely up to you. So, follow your interests and natural predisposition to",assignment,,
+P26_0389,"understand or explain the world around you. Once you chose a topic, explore the",assignment,,
+P26_0390,following questions about it:,assignment,,
+P26_0392,1. What is an interesting social phenomenon that can be the object of my research,assignment,,
+P26_0393,for this course?,assignment,,
+P26_0394,2. What is the particular feature/aspect of this phenomenon that I aim to,assignment,,
+P26_0395,understand better and/or explain? In other words: what is it that I do not,assignment,,
+P26_0396,"know, puzzles me or fascinates me about my topic?",assignment,,
+P26_0397,3. What is it that I do know already? And: what can I find from existing literature?,assignment,,
+P26_0398,Who studied the phenomenon (or related phenomena) before me and what,assignment,,
+P26_0399,concepts/models/theories/methods did they use?,assignment,,
+P26_0400,4. What findings did they arrive at using these,assignment,,
+P26_0401,concepts/models/theories/methods? Are they sufficient? What else do I want,assignment,,
+P26_0402,to know? How do I want to add to the existing knowledge?,assignment,,
+P26_0403,Bring your answers to the questions above to the first Tutorial Session on 21 February,assignment,,
+P26_0404,2024.,assignment,,
+P26_0406,ASSIGNMENT 1: PHENOMENA AND RESEARCH QUESTIONS,assignment,,
+P26_0407,Problem: What is my research phenomenon and how best to study it?,assignment,,
+P26_0408,"Quote of the day: ""Research is formalized curiosity. It is poking and prying with a purpose.”",assignment,,
+P26_0409,Zora Neale Hurston,assignment,,
+P26_0410,Task no. 1 of the day:,assignment,,
+P26_0411,Discussion - what did you learn from the lecture and the assigned readings?,assignment,,
+P26_0412,Report your answers to the following learning goals:,assignment,,
+P26_0413,Mandatory Readings:,reading,,
+P26_0415,"Research
+question | Does the Design have
+a focused and
+analytical research
+question? | Exceptional
+construction of
+the research
+puzzle. The
+research
+question is very
+well formulated | The research
+question is
+sufficiently well
+formulated and
+its relevance
+is addressed | The research
+question
+is weak, its
+relevance is
+not explained",assignment,,
+P26_0416,Additional Readings:,reading,,
+P26_0417,"Booth, W.C., Colomb, G.G., & Williams, J.M. (2008). The Craft of Research (3rd ed.).",reading,,
+P26_0418,"Chicago, IL: The University of Chicago Press. - Chapter 3 – From topics to questions,",reading,,
+P26_0419,"pp.35-50. - Chapter 4 – From questions to a problem, pp.51-67.",reading,,
+P26_0420,"Bryman, A. (2016). Social Research Methods. Oxford University Press. Pages: 21-24; and",reading,,
+P26_0421,41-43,reading,,
+P26_0422,Task no. 2 of the day: Choose your research phenomenon and formulate a feasible,participation,,
+P26_0423,research question,participation,,
+P26_0424,You already know that good research starts with a question. You also know that,other,,
+P26_0425,formulating a good research question is difficult (refer back to the Skills course of Year,other,,
+P26_0426,1 “Working with Research Problems”). It is common to revise your question,other,,
+P26_0427,"throughout your research project, and it is likely that you will also do so in this course.",other,,
+P26_0428,"But still, you need a research question at the outset to get started. The research question",other,,
+P26_0429,provides focus and guides the follow-up research steps. Different types of questions,other,,
+P26_0430,necessitate different types of research designs: a descriptive question needs to be,other,,
+P26_0431,addressed differently than an explanatory question.,other,,
+P26_0432,"In this part of the tutorial, you discuss with your peers Preparation Task 2 – your initial",participation,,
+P26_0433,"ideas about the research topic, and you start formulating possible research questions",participation,,
+P26_0434,within this topic. What types of questions are they? How can they be narrowed-,participation,,
+P26_0435,down/improved? What question do you want to use for developing your own research,participation,,
+P26_0436,Design? Does it meet the following assessment criterion:,participation,,
+P26_0437,How does the research question you have chosen relate to existing literature on the,participation,,
+P26_0438,topic? In Week 2 of the course we will focus on the academic framing of your research,participation,,
+P26_0439,phenomenon and on the operationalisation that you will apply in your Design.,participation,,
+P26_0441,ASSIGNMENT 2: ANALYTICAL FRAMEWORK AND,assignment,,
+P26_0442,OPERATIONALISATION,assignment,,
+P26_0443,Problem: What is the adequate analytical lens for my study? Which are the analytical,assignment,,
+P26_0444,dimensions about which I should collect data?,assignment,,
+P26_0445,"Quote of the day: ”If we knew what it is we were doing, it would not be called research. Would",other,,
+P26_0446,it?”,other,,
+P26_0447,Albert Einstein,other,,
+P26_0448,"During your studies so far, no doubt you came across several theories and concepts.",other,,
+P26_0449,You probably also wrote about them and ‘used’ them in your papers. But what does,other,,
+P26_0450,‘using’ a theory or concept mean? Stoker (1995) says that:,other,,
+P26_0451,Theory [and concepts] helps us to see the wood for the trees. Good theories [and,other,,
+P26_0452,concepts] select out certain factors as the most important or relevant if one is interested,other,,
+P26_0453,in providing an explanation of an event. Without such a sifting process no effective,other,,
+P26_0454,observation can take place. The observer would be buried under a pile of detail and be,other,,
+P26_0455,unable to weigh the influence of different factors in explaining an event. Theories [and,other,,
+P26_0456,concepts] are of value precisely because they structure all observations (pp. 16-17).,other,,
+P26_0457,"In other words, concepts and theories guide our research efforts because they draw",other,,
+P26_0458,the attention to these aspects of the research phenomenon that are most salient for,other,,
+P26_0459,"understanding or explaining it. Hence, concepts and theories even though abstract are",other,,
+P26_0460,extremely ‘practical’ because they shed light upon certain aspects of our phenomenon,other,,
+P26_0461,and allow us to disregard others. This is helpful because as a researcher you then know,other,,
+P26_0462,what to focus your follow-up research steps on and what data is (not) necessary and,other,,
+P26_0463,"should (not) be collected. So, the concept or the theory can be extremely useful in",other,,
+P26_0464,transforming the vague research topic into a concrete researchable problem.,other,,
+P26_0465,"For example, a researcher can work on the research topic ‘European Commission",other,,
+P26_0466,decision-making’ in various ways. The research topic can be placed in the context of,other,,
+P26_0467,"the concept of ‘democratic deficit’ of the EU, and then the researcher will analyse in",other,,
+P26_0468,how far the way the EC arrives at their decisions aggravates or reduces the ‘democratic,other,,
+P26_0469,"deficit’. Conversely, the researcher may be interested in how far EC-decision making",other,,
+P26_0470,"is different from executive decision-making in national contexts. If so, the applicable",other,,
+P26_0471,analytical angle can be provided by the ‘standard’ theories of comparative politics on,other,,
+P26_0472,"executive powers, and their relation to the legislative and judiciary powers within the",other,,
+P26_0473,nation state.,other,,
+P26_0474,This choice of suitable analytical angle to your research question and the development,other,,
+P26_0475,"of a good operationalisation is not an easy one, and you need some experience with",other,,
+P26_0476,"concepts and theories to embark upon it. At the same time, you need some",other,,
+P26_0477,understanding (and experience) with operationalisation before you can embark upon,other,,
+P26_0478,your own research project.,other,,
+P26_0480,Task no. 1 of the day: Discussion - what did you learn?,participation,,
+P26_0481,Report your answers to the following questions based on the assigned readings and,participation,,
+P26_0482,the weekly lecture:,participation,,
+P26_0483,"1) What are concepts, models, frameworks and theories? What is the difference",participation,,
+P26_0484,between them?,participation,,
+P26_0485,2) How are theories and/or concepts useful (if at all) in a research project? Why,participation,,
+P26_0486,bother searching and applying them?,participation,,
+P26_0487,3) What does it mean to operationalise? Define ‘operationalisation’?,participation,,
+P26_0488,4) What are theoretical and what are operational definitions? Provide examples.,participation,,
+P26_0489,5) What are dependent and independent variables and how do they relate to,participation,,
+P26_0490,theory?,participation,,
+P26_0491,"- Chapter 2 – The ‘Nuts and Bolts’ of Research, pp. 13-24.",reading,,
+P26_0492,"- Chapter 3 – Getting Started in Research, pp. 29-41.",reading,,
+P26_0493,"- Chapter 3 – Theory in the research process, pp. 56-67.",reading,,
+P26_0494,"- Chapter 4 – Concepts and Operationalization, pp. 83-84; pp. 95-96.",reading,,
+P26_0495,Task no. 2 of the day: Consider the following research article and identify the,participation,,
+P26_0496,theoretical and the operational definitions. Do you agree with the choices made by the,participation,,
+P26_0497,scholars? What alternatives can you think of?,participation,,
+P26_0498,"Glaesser, J. (2022). Relative educational poverty: conceptual and empirical issues.",reading,,
+P26_0499,"Quality and Quantity: International Journal of Methodology. 56, pp. 2803–2820",reading,,
+P26_0500,https://doi.org/10.1007/s11135-021-01226-3,reading,,
+P26_0501,"Task no. 3 of the day: Choose your own analytical lens, the analytical dimensions",assignment,,
+P26_0502,you want to explore and justify your operationalisation,assignment,,
+P26_0503,"You already have a research question, and in order to come to it you surveyed the",assignment,,
+P26_0504,state-of-the-art literature and got acquainted with some authors in the field. Which,assignment,,
+P26_0505,theories and/or concepts did they use? Is there a theory/concept form existing author,assignment,,
+P26_0506,that appeals to you and could be applied also in your research?,assignment,,
+P26_0507," If yes, do operationalise it directly to correspond to your research project",assignment,,
+P26_0508,(deductive approach).,assignment,,
+P26_0509," If not, what is it that the current literature does not offer you in terms of",assignment,,
+P26_0510,appropriate analytical toolbox? Which additional dimensions do you suggest,assignment,,
+P26_0511,"to explore, which have not been covered yet by other scholars? Operationalise",assignment,,
+P26_0512,them to correspond to your research project (inductive approach).,assignment,,
+P26_0514,"Analytical
+Framework and
+Operationalisation | Does the Design
+provide insight into
+the operation-
+alization of the
+chosen analytical
+dimensions? | Excellent
+operationa-
+lisation of the
+research
+phenomenon
+by relating to an
+academic
+concept, theory
+or model.
+Highly
+perceptive
+choice of the
+analytical
+dimensions. | The operationa-
+lisation is
+demonstrated by
+a clear link to an
+academic
+concept, theory
+or model.
+Adequate
+analytical
+dimensions are
+chosen for
+further study. | The proposal
+fails to outline
+clearly and
+convincingly
+how the
+research will be
+analytically
+conducted. No
+or not
+adequate
+analytical
+dimensions are
+chosen for
+further study.",assignment,,
+P26_0515,Is there no applicable literature (nothing even remote) that already was written about,other,,
+P26_0516,your phenomenon? This is highly unlikely! Maybe you need to think in terms of more,other,,
+P26_0517,"abstract categories than the ones you have applied already. For example, the actions of",other,,
+P26_0518,"Extinction Rebellion might appear unseen and truly innovative, but they are a form of",other,,
+P26_0519,"civil disobedience and of radical protest/activism, and on these phenomena there is literature.",other,,
+P26_0520,"So, reach out for a higher level of abstraction in your quest for appropriate scholarly",other,,
+P26_0521,literature. Your tutor is available for help.,other,,
+P26_0522,"In this part of the tutorial, you discuss with your peers your ideas about the possible",participation,,
+P26_0523,analytical lens and the analytical dimensions (i.e. the operationalisation) that you can,participation,,
+P26_0524,apply. How can they be improved? Do they meet the following assessment criterion:,participation,,
+P26_0526,ASSIGNMENT 3: CASE SELECTION AND METHODS FOR DATA,assignment,,
+P26_0527,COLLECTION,assignment,,
+P26_0528,Problem: What is the suitable case selection for my research? Based on my case,assignment,,
+P26_0529,"selection and operationalisation, which are the appropriate data collection techniques?",assignment,,
+P26_0530,"Quote of the day: ""His flower had told him that she was the only one of her kind in all the",other,,
+P26_0531,"universe. And here were five thousand of them, all alike, in one single garden!”",other,,
+P26_0532,From “The Little Prince” by Antoine de Saint-Exupéry,other,,
+P26_0533,"A case can be an individual, an organization, a country, a policy, etc. Sometimes a case",other,,
+P26_0534,"can be an event or a process. For example, decisions, programs, the implementation",other,,
+P26_0535,"process, relationships, projects, communities, organization change, and so forth. These",other,,
+P26_0536,"units of analysis are less easily defined in terms of the beginning or end points (Yin,",other,,
+P26_0537,"2009: 29-34). In general, the definition of the unit of analysis is directly related to the",other,,
+P26_0538,way the researcher has defined and operationalized the research questions. For,other,,
+P26_0539,"example, if we are interested in the development of welfare states in Europe the cases",other,,
+P26_0540,(the analysed units) will be countries. If we are interested in which political parties,other,,
+P26_0541,"contributed to the expansion of welfare systems while in government, our cases will",other,,
+P26_0542,be political parties. The choice for studying countries or parties is made by framing of,other,,
+P26_0543,the research puzzle and the subsequent analytical specification (see the previous,other,,
+P26_0544,assignment).,other,,
+P26_0545,Once the researcher knows the unit of analysis (i.e. from whom or what which data,other,,
+P26_0546,"should be gathered and information can be retrieved), the next question is how the",other,,
+P26_0547,actual retrieving of information can be done. The how of retrieving information refers,other,,
+P26_0548,to choosing the data collection method(s).,other,,
+P26_0549,"By data collection we refer to the process of gathering of research evidence, which",other,,
+P26_0550,matches the research design and the research question. This evidence might exist in,other,,
+P26_0551,"some form already (found data), or might have to be actively collected by the",other,,
+P26_0552,"researcher, for example by means of observation or interviewing techniques",other,,
+P26_0553,(constructed data).,other,,
+P26_0554,1) What is a case study? Why (and when) do we do a case study?,assignment,,
+P26_0555,2) What are the types of case studies? Clarify the Most Likely and the Least Likely case,assignment,,
+P26_0556,selection designs? Clarify the Most Similar and the Most Different System Designs?,assignment,,
+P26_0557,"Can you think of examples on MSSD, MDSD, LL and ML cases?",assignment,,
+P26_0559,3) What does a researcher do during the stage of Data Collection? What are the main,assignment,,
+P26_0560,methods for Data Collection?,assignment,,
+P26_0561,4) What is the difference between found data and constructed data?,assignment,,
+P26_0562,5) What are the techniques for collecting found data?,assignment,,
+P26_0563,6) What are the techniques for collecting constructed data?,assignment,,
+P26_0564,7) What is the difference between primary and secondary data sources?,assignment,,
+P26_0565,8) What is Triangulation? What does it mean to triangulate your sources of data? How,assignment,,
+P26_0566,does it strengthen your research? Give practical examples.,assignment,,
+P26_0567,"- Chapter 3 – Getting Started in Research, pp. 44-49.",reading,,
+P26_0568,"- Chapter 7 – Introducing Research Methods, pp. 117-127.",reading,,
+P26_0569,"- Chapter 5 – Measurement and Description, pp. 109-113.",reading,,
+P26_0570,"- Chapter 10 – Single-Case Study Designs, pp.285-293.",reading,,
+P26_0571,Task no. 2a of the day: Consider the following research article and identify the case,assignment,,
+P26_0572,selection. Do you find this case selection convincing? Why (not)?,assignment,,
+P26_0573,"Mello, P. A. (2016), ‘Curbing the Royal Prerogative to Use Military Force: The British",assignment,,
+P26_0574,"House of Commons and the Conflicts in Libya and Syria’, West European Politics 40(1):",assignment,,
+P26_0575,"80-100, 2017. (E-Journal)",assignment,,
+P26_0576,Task no. 2b of the day: Identify the data collection methods in the following article.,assignment,,
+P26_0577,Are they well-explained and appropriate? Why (not)?,assignment,,
+P26_0578,"Müller, P., & Slominski, P. (2019). Legal framing and the EU’s external relations: how",assignment,,
+P26_0579,NGOs shaped the negotiations for an Israel-Europol cooperation agreement. Journal,assignment,,
+P26_0580,"of European Public Policy, 26(6), 906-926.",assignment,,
+P26_0581,Task no. 3 of the day: Choose your own case selection and methods for data,assignment,,
+P26_0582,collection.,assignment,,
+P26_0583,case selection and methods for data collection. How convincing are your ideas? Do,assignment,,
+P26_0584,they meet the following assessment criteria:,assignment,,
+P26_0586,"Case Selection | Does the Design
+explain the case
+selection? | Excellent
+explanation and
+justification of
+the selected
+cases | Adequate
+explanation and
+justification of
+the selected
+cases | The
+explanation for
+the case
+selection is
+missing or very
+poor",assignment,,
+P26_0587,"Methods for Data
+Collection | Does the Design
+provide satisfactory
+insight into the
+sources and the
+methods for data
+collection? | The data
+collection
+methods are
+highly
+appropriate to
+address the
+research
+question and
+very well
+justified. | The explanation
+of the data
+collection
+methods is
+adequate; the
+selection of
+methods is
+convincingly
+justified. | The
+description of
+the data
+collection
+methods is
+limited, and/or
+no justification
+is given for the
+selected
+methods.",assignment,,
+P26_0589,ASSIGNMENT 4: METHODS FOR DATA ANALYSIS IN DEDUCTIVE,assignment,,
+P26_0590,DESIGNS,assignment,,
+P26_0591,Problem: How to proceed when the researcher has some theoretical pointers or even,other,,
+P26_0592,a well-developed set of theoretical expectations? How to conduct deductive research?,other,,
+P26_0593,"Quote of the day: ""There is nothing as practical as a good theory.”",other,,
+P26_0594,Kurt Lewin,other,,
+P26_0595,"As noted earlier, research designs can be classified into two categories – deductive and",other,,
+P26_0596,inductive – depending on their departure point and goal of the research. Deductive,other,,
+P26_0597,designs are geared toward theory testing: they depart from abstract knowledge,other,,
+P26_0598,"(concept, model, theory) and examine to what extent reality confirms the expectations",other,,
+P26_0599,(hypotheses) that the abstract model suggests. Inductive designs have no or only vague,other,,
+P26_0600,"a-priori knowledge and expectations. They depart from concrete observations (data),",other,,
+P26_0601,"and proceed to describe, interpret, maybe find patterns and build a theory.",other,,
+P26_0602,If a researcher aims to analyze particular documents (e.g. party manifestos prior to,other,,
+P26_0603,"elections) that represent the preferences and interests of political parties on migration,",other,,
+P26_0604,then a library of expressions (codes or frames) can be constructed a-priori based on,other,,
+P26_0605,the existing knowledge about the ideological standpoints of the political parties. Then,other,,
+P26_0606,content analysis could be performed to verify the degree to which the parties’,other,,
+P26_0607,"platforms coincide with the ideological expectations, and if not – to research why not.",other,,
+P26_0608,"Similarly, if a researcher conducts interviews that aim to unravel why a particular",other,,
+P26_0609,decision is taken by the European Union in favour of large pharmaceutical lobby,other,,
+P26_0610,"interests, then the questions of the interview can be tailored to probe and verify the",other,,
+P26_0611,hypothesis that big businesses have their interests better represented in front of the,other,,
+P26_0612,"EU institutions. Unfortunately, too often researchers begin interviewing far too early",other,,
+P26_0613,- before thinking through what information they require to confirm or refute their,other,,
+P26_0614,"hypotheses, and therefore end-up in with data that does not cover the analytical",other,,
+P26_0615,framework and/or the research questions. This is why it is crucial prior to data,other,,
+P26_0616,"collection to think through the data analysis stage as well. Otherwise, the risk exists to",other,,
+P26_0617,draw conclusions which are weak and unconvincing and/or do not correspond to the,other,,
+P26_0618,research question.,other,,
+P26_0619,Task no. 1 of the day: Discussion - what did you learn? Report your answers to the,assignment,,
+P26_0620,following questions based on the assigned readings and the weekly lecture:,assignment,,
+P26_0621,1) What is a data analysis? Why is it important?,assignment,,
+P26_0622,2) What do we mean by deductive research?,assignment,,
+P26_0623,3) What is document analysis? What is content analysis? What is frame(ing) analysis?,assignment,,
+P26_0624,What is the difference between them?,assignment,,
+P26_0625,4) What is discourse analysis? How to do discourse analysis?,assignment,,
+P26_0627,"Grix, J. (2019). The Foundations of Research. (3rd ed.) London: Red Globe Press –",reading,,
+P26_0628,"Macmillan - Chapter 7 – Introducing Research Methods, pp. 127-132.",reading,,
+P26_0629,"Leech, B. L. (2002). Asking Questions: Techniques for Semi structured Interviews. PS:",reading,,
+P26_0630,"Political Science and Politics, 35(4), 665-668.",reading,,
+P26_0631,"Schneider, F. (2013), How to do a Discourse Analysis, Politics EastAsia.",reading,,
+P26_0632,http://www.politicseastasia.com/studying/how-to-do-a-discourse-analysis/,reading,,
+P26_0633,"Tonkiss, F. (2014). Discourse analysis. Retrieved from:",reading,,
+P26_0634,https://researchskillsgmm.files.wordpress.com/2014/10/discourse-analysis-,reading,,
+P26_0635,small.pdf,reading,,
+P26_0636,"Task no. 2a of the day: Watch the two videos, and in small groups try to perform",assignment,,
+P26_0637,content analysis – frame analysis – discourse (critical) analysis on these two speeches:,assignment,,
+P26_0638,https://www.youtube.com/watch?v=cVuuzTJBE5Y,assignment,,
+P26_0639,https://www.youtube.com/watch?v=UqQXp1PnvsU,assignment,,
+P26_0640,"Take notes, discuss and report to the entire group your findings. What methods for",assignment,,
+P26_0641,analysis did you use and why?,assignment,,
+P26_0642,Task no. 2b of the day: Identify the methods for data analysis in the following,assignment,,
+P26_0643,research articles. Analyse how they apply the methods discussed in this assignment.,assignment,,
+P26_0644,"Aydin-Düzgit, Senem. (2014) “Critical Discourse Analysis in Analysing European",assignment,,
+P26_0645,"Union Foreign Policy: Prospects and Challenges.” Cooperation and Conflict 49, no. 3:",assignment,,
+P26_0646,354–67. http://www.jstor.org/stable/45084264,assignment,,
+P26_0647,"Björnehed, E. & Erikson, J. (2018) Making the most of the frame: developing the",assignment,,
+P26_0648,"analytical potential of frame analysis, Policy Studies, 39:2, 109-126, DOI:",assignment,,
+P26_0649,10.1080/01442872.2018.1434874,assignment,,
+P26_0651,"Methods for Data
+Analysis | Does the Design
+provide satisfactory
+insight into the data
+analysis methods? | The data analysis
+methods are highly
+appropriate to
+address the
+research question
+and very well
+justified. | The description of
+the data analysis
+methods is
+adequate; the
+selection of
+methods is
+convincingly
+justified. | The description of
+the data analysis
+methods is limited,
+and/or no
+justification is
+given for the
+selected methods.",assignment,,
+P26_0652,Task no. 3 of the day: Choose your own methods for data analysis,assignment,,
+P26_0653,methods for data analysis. How convincing are your ideas? Do they meet the following,assignment,,
+P26_0654,assessment criterion:,assignment,,
+P26_0656,ASSIGNMENT 5: METHODS FOR DATA ANALYSIS IN INDUCTIVE,assignment,,
+P26_0657,Problem: How to proceed when the researcher has no or only vague hints i.e. how to,other,,
+P26_0658,do inductive analysis?,other,,
+P26_0659,Quote of the day: ”That all our knowledge begins with experience there can be no doubt.”,other,,
+P26_0660,Immanuel Kant,other,,
+P26_0661,Inductive research is concerned with an in-depth understanding of the issue under,other,,
+P26_0662,"examination, and is often a stepping stone toward theory development. Inductive",other,,
+P26_0663,designs are employed in researching novel processes and phenomena where there is,other,,
+P26_0664,no or only vague a-priori knowledge and expectations. They depart from concrete,other,,
+P26_0665,"observations (data), and proceed to find patterns and build a theory. It is also possible",other,,
+P26_0666,"to embark on an inductive study simply to explore, provide description, unravel",other,,
+P26_0667,meaning and achieve deeper understanding. Such interpretative designs do not seek to,other,,
+P26_0668,theorise but to document (and perhaps conceptualise) the subjective interpretations,other,,
+P26_0669,and findings. The focal point of the research then is to understand the social,other,,
+P26_0670,phenomena from the perspectives of the subjects involved.,other,,
+P26_0671,It is important to note that in inductive research one follows a different type of case,other,,
+P26_0672,selection. The departure point then is purposive sampling according to pre-defined,other,,
+P26_0673,criteria (the analytical dimensions chosen in the Operationalisation stage – see,other,,
+P26_0674,Assignment 2): the cases for research are deliberately selected because of the crucial,other,,
+P26_0675,information they can provide that cannot be obtained through other channels. Often,other,,
+P26_0676,"snowballing techniques are used to select the next interviewed person, or examined",other,,
+P26_0677,document. Inductive sampling relies heavily on units of analysis which are able to,other,,
+P26_0678,provide rich accounts of their experiences. For this reason it often works best with,other,,
+P26_0679,"small number of cases. In other words, qualitative researchers sample for meaning,",other,,
+P26_0680,"rather than frequency and are not interested in how much, or how many, but in what",other,,
+P26_0681,"(Morse 2006: 530, quoted in Liamputtong, 2011: 11). A qualitative study would",other,,
+P26_0682,"therefore involve trying to fully immerse in a social context, while being very reflective",other,,
+P26_0683,and alert to new insights throughout this process in order to be able to distil from the,other,,
+P26_0684,gathered observations/interview data/selected documents.,other,,
+P26_0685,Process tracing is an analytical method that can contribute both to describing political,other,,
+P26_0686,and social phenomena and to evaluating causal claims. Process tracing is defined as the,other,,
+P26_0687,systematic examination of diagnostic evidence selected and analyzed in light of,other,,
+P26_0688,research questions posed by the investigator.,other,,
+P26_0690,1) What do we mean by inductive research?,other,,
+P26_0691,2) How can documents or interview transcripts be analysed inductively?,other,,
+P26_0692,3) What is process tracing? When is it used? How to do process tracing?,other,,
+P26_0693,"Bowen, G. A. (2009). Document analysis as a qualitative research method. Qualitative",reading,,
+P26_0694,"Research Journal, 9(2), 27-40. doi:10.3316/QRJ0902027",reading,,
+P26_0695,"- Chapter 6 – The Types and Uses of Theory in Research, pp. 104-106.",reading,,
+P26_0696,"- Chapter 5 – Measurement and Description, pp. 140-143.",reading,,
+P26_0697,Task no. 2 of the day: Identify the methods for data analysis in the following research,assignment,,
+P26_0698,articles. Analyse how they apply the methods discussed in this assignment.,assignment,,
+P26_0699,"Brast, B. (2015) The Regional Dimension of Statebuilding Interventions, International",reading,,
+P26_0700,"Peacekeeping, 22:1, 81-99",reading,,
+P26_0701,"Coremans, E. (2019): Opening up by closing off: how increased transparency triggers",reading,,
+P26_0702,"informalisation in EU decision-making, Journal of European Public Policy, DOI:",reading,,
+P26_0703,10.1080/13501763.2019.1599043,reading,,
+P26_0706,ASSIGNMENT 6: BRINGING IT ALL TOGETHER,other,,
+P26_0707,"Problem: Is my qualitative research design, and consequently, my Research Design",other,,
+P26_0708,"coherent, valid and reliable?",other,,
+P26_0709,Quote of the day: ”The only thing I know is that I know nothing.”,other,,
+P26_0710,Socrates,other,,
+P26_0711,The most important and elementary way to improve reliability and validity of the,other,,
+P26_0712,research findings is to be transparent and to document and explain all the decisions,other,,
+P26_0713,"the researcher makes while doing the research. In experimental research, the researcher",other,,
+P26_0714,"applies a predefined format or procedure and does not deviate from it. In contrast, in",other,,
+P26_0715,"social science, the researcher changes the coding scheme, uses different analysis",other,,
+P26_0716,"techniques, discovers new sources of evidence, selects new interviewees, and so forth,",other,,
+P26_0717,while executing the study. It is therefore of utmost importance that the researcher,other,,
+P26_0718,keeps track of the overall coherence of the research design.,other,,
+P26_0719,The second most important way to improve reliability and validity of the research,other,,
+P26_0720,findings is to triangulate. The idea behind triangulation is that multiple sources of,other,,
+P26_0721,"evidence are used to establish a fact. In a way, it can be conceived as a repeated",other,,
+P26_0722,measurement but then with different indicators rather than the same measurement,other,,
+P26_0723,(which is the regular procedure in experimental designs). In European Studies it is,other,,
+P26_0724,"quite important to use multiple sources of evidence. For example, interviewees may",other,,
+P26_0725,not recollect certain events properly or purposively interpret certain events to their,other,,
+P26_0726,"own advantage. Therefore, it is quite essential to interview multiple interviewees or do",other,,
+P26_0727,a complementary document analysis. The use of multiple sources of evidence or,other,,
+P26_0728,multiple data collection techniques imposes a heavy burden on the investigator. The,other,,
+P26_0729,burden does not only constitute resources like finances and time but also in terms of,other,,
+P26_0730,knowledge and skills. The researcher has to have multiple skills in order to apply,other,,
+P26_0731,several data collection or data analysis techniques.,other,,
+P26_0732,The two good practices or golden standards – transparency and triangulation – has led,other,,
+P26_0733,Yin (2008: 114-124) to develop three principles of data collection. The first principle,other,,
+P26_0734,is to use multiple sources of evidence. This can be done in several ways. The researcher,other,,
+P26_0735,may use two different methods to get at the same research question and look for,other,,
+P26_0736,"convergence in research findings (methods triangulation). Similarly, while conducting the",other,,
+P26_0737,research the researcher may employ two or more investigators who collect and/or,other,,
+P26_0738,analyze the data (investigator triangulation) or use different data sources to reconstruct,other,,
+P26_0739,social events and to establish fact (data triangulation).,other,,
+P26_0741,1) What is validity in qualitative research?,other,,
+P26_0742,2) What is reliability in qualitative research?,other,,
+P26_0743,3) What is triangulation and how to perform it?,other,,
+P26_0744,"- Chapter 7 – Introducing Research Methods, pp. 132-134.",reading,,
+P26_0745,"- Chapter 8 –Academic Standards, Plagiarism and Ethics in Research, pp.136-140.",reading,,
+P26_0746,Task no. 2 of the day:,assignment,,
+P26_0747,In this session you work in small groups and will review the Methodology sections of,assignment,,
+P26_0748,two BA ES final theses for their qualitative methods choices. You will analyse them,assignment,,
+P26_0749,first in small groups and afterwards with all participants in the tutorial session and the,assignment,,
+P26_0750,tutor. Think in particular about the research stages trained in the course:,assignment,,
+P26_0751,1. The research question,other,,
+P26_0752,2. The analytical framework and operationalisation,other,,
+P26_0753,3. The case selection,other,,
+P26_0754,4. The methods for data collection,other,,
+P26_0755,5. The Methods for data analysis,other,,
+P26_0756,"Are the respective choices coherent, adequate, valid and well-justified? What lessons",participation,,
+P26_0757,and/or good practices can you emulate for your own research projects?,participation,,
+P26_0759,"Additional
+academic
+requirements | Does the Design
+comply with the
+conventions of
+Academic Writing? | The level of
+academic English
+is very good, APA
+is well-applied,
+and more than 3
+references from
+the course
+literature are
+meaningfully
+embedded in the
+Exam submission. | The level of
+academic
+English is
+adequate, APA
+is applied, and 3
+references from
+the course
+literature are
+meaningfully
+embedded in the
+Exam submission. | The level of
+academic
+English is weak,
+APA
+is not applied, and
+less than 3
+references from
+the course
+literature are
+meaningfully
+embedded in the
+Exam submission.",assignment,,
+P26_0760,Task no. 3 of the day: Last steps in the drafting of the Research Design,participation,,
+P26_0761,"Discuss your Designs with regard to overall coherence of the research choices, and",participation,,
+P26_0762,their justification. Provide to each other critical feedback and suggestions for,participation,,
+P26_0763,improvement. The tutor will provide you with instructions about the submission of,participation,,
+P26_0764,the Designs and you can ask questions.,participation,,
+P26_0765,Do not forget about the golden standards of academic writing (in English):,other,,
+P26_0767,ANNEXES,other,,
+P26_0769,ANNEX 1. STRUCTURE OF THE RESEARCH DESIGN,other,,
+P26_0770,"Elaborate in min 1,800 and max 2,000 words (+/-10% rules does not apply). The",assignment,,
+P26_0771,"word count includes the in-text references, but excludes the reference list and the",assignment,,
+P26_0772,GenAI Diary (if used). The Research Design reflects the week-by-week drafted,assignment,,
+P26_0773,sections:,assignment,,
+P26_0774,Introduction: present to the reader the research topic and its societal significance,assignment,,
+P26_0775,1. Research question,other,,
+P26_0776,a. Explain the relevance of the topic in relation to the existing academic literature.,assignment,,
+P26_0777,b. Derive from the academic discussion a feasible research question.,assignment,,
+P26_0778,2. Analytical Framework and Operationalisation,other,,
+P26_0779,a. Introduce the theory(-ies) or concept(s) you have chosen to analyze your research,assignment,,
+P26_0780,question,assignment,,
+P26_0781,b. Reflect upon why these theories or concepts are relevant for answering your,assignment,,
+P26_0782,research question (briefly discuss the main resolved and unresolved debates in the,assignment,,
+P26_0783,academic literature),assignment,,
+P26_0784,c. Explain to which analytical dimensions do these concepts/theories/models lead,assignment,,
+P26_0785,"you, and how can they be studied in practice (empirically)? In other words, justify your",assignment,,
+P26_0786,operationalization.,assignment,,
+P26_0787,3. Case Selection,other,,
+P26_0788,a. Explain why did you choose this case or these cases?,assignment,,
+P26_0789,b. How are they related to the chosen analytical dimensions (i.e. to the,assignment,,
+P26_0790,operationalisation?,assignment,,
+P26_0791,4. Data Collection,other,,
+P26_0792,a. Explain which sources you will examine? What data will you use (found and/or,assignment,,
+P26_0793,constructed)?,assignment,,
+P26_0794,b. How will you collect it?,assignment,,
+P26_0795,5. Data Analysis Methods,other,,
+P26_0796,a. Explain how you will conduct the analysis (inductively or deductively)?,assignment,,
+P26_0797,b. Using which methods?,assignment,,
+P26_0798,c. How do you plan to analyse your data in order to arrive at valid and reliable,assignment,,
+P26_0799,findings? Limitations of the study?,assignment,,
+P26_0800,References: include a list of references using APA format.,assignment,,
+P26_0802,Date:,assignment,,
+P26_0803,The prompt(s) I typed was:,assignment,,
+P26_0804,The obtained output was:,assignment,,
+P26_0805,I did the following with the output:,assignment,,
+P26_0806,Date: | 07-02-2024,assignment,,
+P26_0807,"The prompt(s) I typed was: | propose 3 academic questions related to green
+finance in the EU",assignment,,
+P26_0808,"The obtained output was: | Assessing the Impact of EU Green Finance
+Policies:
+How effective have the European Union's
+green finance policies been in promoting
+sustainable investments and mitigating
+environmental risks in the financial sector?
+What are the key indicators and metrics that
+can be used to measure the success of green
+finance initiatives in the EU?
+Green Bond Market Dynamics in the European
+Union:
+What factors influence the growth and
+stability of the green bond market in the EU, and
+how do they contribute to achieving
+environmental and climate-related objectives?
+Are there any challenges or barriers hindering
+the widespread adoption of green bonds among
+investors and issuers in the EU?
+Climate Stress Testing for Financial Institutions:
+How can climate stress testing be effectively
+implemented within the EU financial sector to
+assess the resilience of banks and other financial
+institutions to climate-related risks?",assignment,,
+P26_0809,ANNEX 2. STRUCTURE OF THE GENAI DIARY,other,,
+P26_0810,"“I …[name]…….., used GenAI tool(s) ethically and transparently during course",assignment,,
+P26_0811,"EUS2513, and in my exam paper. Concretely, I used GenAI as a ……..[search engine,",assignment,,
+P26_0812,"recommendation system, advisor, …..?], and in the following way:",assignment,,
+P26_0813,Record in the following table all instances of use of GenAI by inserting:,assignment,,
+P26_0814,Example 1,assignment,,
+P26_0816,"What methodologies and scenarios should be
+employed in climate stress testing to provide
+meaningful insights for regulatory and risk
+management purposes?
+These questions delve into various aspects of green
+finance in the EU, encompassing policy
+effectiveness, market dynamics, risk assessment,
+ESG integration, and public engagement.
+Researchers exploring these topics can contribute
+valuable insights to the evolving field of
+sustainable finance.",assignment,,
+P26_0817,"I did the following with the output: | I went through the proposed questions and
+thought that this one was most interesting: “How
+effective have the European Union's green finance
+policies been in promoting sustainable investments
+and mitigating environmental risks in the financial
+sector?”",assignment,,
+P26_0818,"The prompt(s) I typed was: | Propose 3 academic concepts or theories that I can
+use in the study of: “How effective have the
+European Union's green finance policies been in
+promoting sustainable investments and mitigating
+environmental risks in the financial sector?”",assignment,,
+P26_0819,"The obtained output was: | Certainly! Here are three academic concepts or
+theories that you can use in the study of the
+effectiveness of the European Union's green
+finance policies:
+Political Economy Theory:
+This theory examines the interplay between
+political and economic factors in shaping policy
+outcomes. Analyze how political dynamics, interest
+groups, and power structures influence the
+formulation and implementation of green finance
+policies within the European Union. Consider how
+political and economic interests may impact the
+effectiveness of these policies in promoting
+sustainable investments and mitigating
+environmental risks.
+Innovation Diffusion Theory:
+This theory focuses on the process by which
+new ideas, technologies, or policies spread within a
+social system. Apply innovation diffusion theory to
+study how green finance policies are adopted and",assignment,,
+P26_0820,Example 2,assignment,,
+P26_0822,"diffused across financial institutions within the
+EU. Investigate factors such as communication
+channels, opinion leaders, and the perceived
+relative advantage of sustainable investments in the
+diffusion process.
+Inclusive Green Finance Framework:
+This concept emphasizes the need for green
+finance policies to be inclusive and address social
+and environmental justice concerns. Evaluate the
+inclusivity of the EU's green finance policies by
+examining how they consider and benefit various
+stakeholders, including marginalized communities
+and those disproportionately affected by
+environmental risks. Explore the concept of ""just
+transition"" to ensure that the transition to a green
+economy is fair and equitable.
+By incorporating these concepts and theories into
+your study, you can provide a nuanced
+understanding of the political, social, and
+economic factors influencing the effectiveness of
+the EU's green finance policies in promoting
+sustainable investments and mitigating
+environmental risks in the financial sector.",assignment,,
+P26_0823,"I did the following with the output: | I went through the list, and since I am very
+interested in the intersection of political science
+and economics decided to look in Google scholar
+for scientific studies of political economists.",assignment,,
+P26_0824,You can Copy-Paste the table above as many times as you need (for every prompt you,assignment,,
+P26_0825,"do). At the end of all prompts, please, include the following minimum requirements",assignment,,
+P26_0826,in the GenAI Diary:,assignment,,
+P26_0827,The Diary must be submitted in the specifically designated Submission Point for,assignment,,
+P26_0828,GenAI Diary (optional) on CANVAS and complying to the same deadlines as the,assignment,,
+P26_0829,Mid-Term Assignment or the Exam.,assignment,,

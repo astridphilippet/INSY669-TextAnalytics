@@ -1,0 +1,189 @@
+block_id,text,llm_label,label,notes
+K31_0001,"Class
+Instructor
+Office
+Email
+Telephone
+Office Hours | TR 2:35 – 3:55 PM (Stewart Biology Building S1/4)
+Heungsun Hwang
+2001 McGill College #712
+heungsun.hwang[at]mcgill.ca
+[PHONE]
+By appointment",contact information,,
+K31_0002,Teaching Intern | Luqi (Cathy) He (luqi.he[at]mail.mcgill.ca),contact information,,
+K31_0003,"Teaching
+Assistants | Luqi (Cathy) He (luqi.he[at]mail.mcgill.ca) A - Go
+Nathan Mathews (nathan.mathews[at]mail.mcgill.ca) Gr - O
+Zhiyuan Shen (zhiyuan.shen[at]mail.mcgill.ca) P - Z",contact information,,
+K31_0004,"TA Office Hours
+(2001 McGill College
+#472) | Luqi (Cathy) He T 1:00 – 2:00 PM
+Nathan Mathews W 10:00 – 11:00 AM
+Zhiyuan Shen R 1:00 – 2:00 PM",contact information,,
+K31_0005,PSYC 305: Statistics for Experimental Design,other,,
+K31_0006,Fall 2025,other,,
+K31_0007,#472) Zhiyuan Shen R 1:00 – 2:00 PM,contact information,,
+K31_0008,Prerequisite: PSYC 204 or equivalent.,other,,
+K31_0009,Course Description:,other,,
+K31_0010,This course aims to introduce students to the basic concepts of statistical methods used to,other,,
+K31_0011,analyze data from experimental designs and other research studies commonly employed in,other,,
+K31_0012,psychology and related fields. The course is hands-on and methodologically oriented. Upon,other,,
+K31_0013,"completing this course, students are expected to have a working knowledge of core statistical",other,,
+K31_0014,tools used in these disciplines.,other,,
+K31_0015,Course Method:,other,,
+K31_0016,This course will include both lectures and hands-on lab exercises. No textbooks are required or,reading,,
+K31_0017,officially recommended.,reading,,
+K31_0018,The following books may be references which facilitate an understanding of many topics,reading,,
+K31_0019,covered in the course.,reading,,
+K31_0020,"• Abdi, H., Edelman, B., Valentin, D., & Dowling, W. J. (2009). Experimental Design and",reading,,
+K31_0021,Analysis for Psychology. Oxford: Oxford University Press.,reading,,
+K31_0022,"• Ferguson, G. A., & Takane, Y. (1989). Statistical Analysis in Psychology and Education",reading,,
+K31_0023,(6th Edition). New York: McGraw-Hill.,reading,,
+K31_0024,"• Goss-Sampson, M. A. (2025). Statistical Analysis in JASP 0.19.3: A Guide for Students.",reading,,
+K31_0025,July 2025. (Free PDF).,reading,,
+K31_0026,Students will typically attend a lecture on Tuesdays and participate in a hands-on computer lab,other,,
+K31_0027,session on Thursdays. Lectures will cover the fundamental conceptual and mathematical,other,,
+K31_0028,"foundations of each statistical method, along with its appropriate applications. In lab sessions,",other,,
+K31_0029,"students will learn to apply each method using JASP, free and user-friendly statistical software",other,,
+K31_0031,Title | Weight | Description | Due Date | Considerations,other,,
+K31_0032,"In-Class
+Exams (2) | 2 x 25%
+(50% total) | Multiple-
+choice,
+cumulative
+(see details
+below) | Exam I: October 9
+Exam II: November 13 | Makeup for Exam
+I or II will be
+available in 1
+week for students
+with a valid
+documented
+reason.",exam,,
+K31_0033,"In-Class
+Assignments
+(10) | 50%
+(Lowest 2
+assignments
+dropped) | Statistical
+analysis and
+reporting (see
+details below) | Refer to the tentative
+class schedule on the
+last page. Due dates
+may change based on
+class progress. | No late
+submission is
+permitted.",assignment,,
+K31_0034,"(https://jasp-stats.org). Students are required to bring their own laptops to each lab session,",other,,
+K31_0035,with JASP PRE-installed.,other,,
+K31_0036,Please note that no class recordings will be provided for either lectures or labs.,other,,
+K31_0037,Course Topics:,other,,
+K31_0038,• Topic 1: z- and t-tests,other,,
+K31_0039,• Topic 2: One-way analysis of variance,other,,
+K31_0040,• Topic 3: Two-way analysis of variance,other,,
+K31_0041,• Topic 4: One-way repeated measures analysis of variance,other,,
+K31_0042,• Topic 5: Correlation,other,,
+K31_0043,• Topic 6: Linear Regression,other,,
+K31_0044,• Topic 7: Analysis of covariance,other,,
+K31_0045,• Topic 8: Nonparametric statistics,other,,
+K31_0046,Evaluation:,other,,
+K31_0047,In the event of extraordinary circumstances beyond the instructor’s and/or the University’s,other,,
+K31_0048,"control, the content and/or assessment tasks in this course are subject to change, and students",other,,
+K31_0049,will be advised of the change.,other,,
+K31_0050,Assessments in this course are governed by the Policy on Assessment of Student Learning,policy,,
+K31_0051,"(PASL), which provides a set of common principles to guide the assessment of students’",policy,,
+K31_0052,learning. Also see Faculty of Science-specific rules on the implementation of PASL.,policy,,
+K31_0053,Legally mandated academic accommodations are handled by Student Accessibility and,policy,,
+K31_0054,"Achievement. For more information, see https://www.mcgill.ca/access-achieve/",policy,,
+K31_0055,Means of Assessment:,other,,
+K31_0056,class progress.,assignment,,
+K31_0057,Rubrics: Refer to the general Science rubric here.,other,,
+K31_0058,In-Class Exams:,other,,
+K31_0060,F | D | C | C+ | B- | B | B+ | A- | A,policy,,
+K31_0061,0-49% | 50-54% | 55-59% | 60-64% | 65-69% | 70-74% | 75-79% | 80-84% | 85-100%,policy,,
+K31_0062,Students will write two in-class exams on October 9 and November 13. Please note the,exam,,
+K31_0063,following:,exam,,
+K31_0064,"1. Each exam consists of 25 multiple-choice questions, with each question worth 1% of the",exam,,
+K31_0065,final course grade.,exam,,
+K31_0066,2. All exams are closed-book.,exam,,
+K31_0067,3. No hand calculations are required.,exam,,
+K31_0068,4. Each exam will be 60 minutes in duration.,exam,,
+K31_0069,"5. Exams will be cumulative, covering material from the beginning of the course.",exam,,
+K31_0070,In-Class Assignments:,other,,
+K31_0071,"Beginning in the second week, students will be required to conduct quantitative analyses of",assignment,,
+K31_0072,various datasets using JASP during lab sessions and submit their results via myCourses. Students,assignment,,
+K31_0073,should ensure that their laptops can run JASP properly and remain reliably connected to the,assignment,,
+K31_0074,"internet during lab sessions. For all assignments, students may ask the TA questions; however,",policy,,
+K31_0075,they are not permitted to share or discuss answers with peers before submission. All,policy,,
+K31_0076,"assignments must be submitted by the end of the lab session, as late submissions will not be",policy,,
+K31_0077,accepted.,policy,,
+K31_0078,There will be a total of 10 in-class assignments. The best eight will be counted towards 50% of,assignment,,
+K31_0079,"the final grade, with the lowest two scores excluded from the calculation. Accordingly, each of",assignment,,
+K31_0080,the eight counted assignments will contribute 6.25% to the final grade.,assignment,,
+K31_0081,Final Grade Calculation:,other,,
+K31_0082,"Final grades will be rounded according to standard scientific convention (e.g., 84.4 = 84%; 84.5",policy,,
+K31_0083,= 85%). Letter grades will then be assigned as follows:,policy,,
+K31_0084,0-49% 50-54% 55-59% 60-64% 65-69% 70-74% 75-79% 80-84% 85-100%,policy,,
+K31_0085,Other Important Policies and Statements,other,,
+K31_0086,Supplemental Exams,other,,
+K31_0087,The passing grade for this course is a C. A supplemental or deferred exam will be available only,policy,,
+K31_0088,for (1) those who obtain a D or F in the course; or (2) those who miss the scheduled final exam,policy,,
+K31_0089,for an acceptable reason. Application to write a supplemental or deferred exam must be made to,policy,,
+K31_0090,the Office of the Associate Dean of Arts/Science in Dawson Hall. The supplemental or deferred,policy,,
+K31_0091,exam will be offered in the supplemental exam period in August.,policy,,
+K31_0092,Language of Submission,other,,
+K31_0093,"In accord with McGill University’s Charter of Students’ Rights, students in this course have the",policy,,
+K31_0094,right to submit in English or in French written work that is to be graded. This does not apply to,policy,,
+K31_0095,courses in which acquiring proficiency in a language is one of the objectives.” (Approved by,policy,,
+K31_0096,Senate on 21 January 2009),policy,,
+K31_0097,"Conformément à la Charte des droits de l’étudiant de l’Université McGill, chaque étudiant a le",policy,,
+K31_0098,"droit de soumettre en français ou en anglais tout travail écrit devant être noté, sauf dans le cas",policy,,
+K31_0100,des cours dont l’un des objets est la maîtrise d’une langue. (Énoncé approuvé par le Sénat le 21,policy,,
+K31_0101,janvier 2009),policy,,
+K31_0102,Academic Integrity,other,,
+K31_0103,"McGill University values academic integrity. Therefore, all students must understand the",policy,,
+K31_0104,"meaning and consequences of cheating, plagiarism and other academic offences under the Code",policy,,
+K31_0105,of Student Conduct and Disciplinary Procedures” (Approved by Senate on 29 January 2003),policy,,
+K31_0106,(See McGill’s guide to academic honesty for more information).,policy,,
+K31_0107,L'université McGill attache une haute importance à l’honnêteté académique. Il incombe par,policy,,
+K31_0108,"conséquent à tous les étudiants de comprendre ce que l'on entend par tricherie, plagiat et autres",policy,,
+K31_0109,"infractions académiques, ainsi que les conséquences que peuvent avoir de telles actions, selon le",policy,,
+K31_0110,Code de conduite de l'étudiant et des procédures disciplinaires (pour de plus amples,policy,,
+K31_0111,"renseignements, veuillez consulter le site www.mcgill.ca/students/srr/honest/).",policy,,
+K31_0113,"Session | Lecture
+(Stewart Biology Building S1/4) | Lab
+(Stewart Biology Building S1/4)",course schedule,,
+K31_0114,"1 | Aug 28 | Course Overview and
+Introduction (Lecture)",course schedule,,
+K31_0115,"2 | Sep 2 | Comparing One/Two
+Means | Sep 4 | Comparing One/Two Means
+(In-Class Assignment #1)",course schedule,,
+K31_0116,"3 | Sep 9 | One-Way ANOVA I | Sep 11 | One-way ANOVA I
+(In-Class Assignment #2)",course schedule,,
+K31_0117,"4 | Sep 16 | One-Way ANOVA II | Sep 18 | One-way ANOVA II
+(In-Class Assignment #3)",course schedule,,
+K31_0118,"5 | Sep 23 | Two-Way ANOVA I | Sep 25 | Two-way ANOVA I
+(In-Class Assignment #4)",course schedule,,
+K31_0119,"6 | Sep 30 | Two-Way ANOVA II | Oct 2 | Two-way ANOVA II
+(In-Class Assignment #5)",course schedule,,
+K31_0120,"7 | Oct 7 | Exam I Review
+(if time allows) | Oct 9 | Exam I",course schedule,,
+K31_0121,Oct 14 | Reading Break,course schedule,,
+K31_0122,"8 | Oct 21 | Repeated Measures
+ANOVA | Oct 23 | Repeated Measures ANOVA
+(In-Class Assignment #6)",course schedule,,
+K31_0123,"9 | Oct 28 | Correlation and Linear
+Regression I | Oct 30 | Correlation and Linear
+Regression I
+(In-Class Assignment #7)",course schedule,,
+K31_0124,"10 | Nov 4 | Linear Regression II | Nov 6 | Linear Regression II
+(In-Class Assignment #8)",course schedule,,
+K31_0125,"11 | Nov 11 | Exam II Review
+(if time allows) | Nov 13 | Exam II",course schedule,,
+K31_0126,"12 | Nov 18 | Analysis of Covariance | Nov 20 | Analysis of Covariance
+(In-Class Assignment #9)",course schedule,,
+K31_0127,"13 | Nov 25 | Nonparametric Statistics | Nov 27 | Nonparametric Statistics
+(In-Class Assignment #10)",course schedule,,
+K31_0128,14 | Dec 2,course schedule,,
+K31_0129,Tentative Class Schedule,course schedule,,

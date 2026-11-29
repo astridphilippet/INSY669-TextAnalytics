@@ -1,20 +1,98 @@
 {
-  "syllabus_id": "",
-  "course": {"code": "BMG 221", "title": "Business Law and Ethics", "credits": 3, "university": "Bishop's University"},
-  "term": {"name": "Winter 2024", "year": 2024, "year_inferred": false, "start_date": "2024-01-10", "end_date": "2024-04-09", "date_format": "mdy"},
+  "syllabus_id": "A16",
+  "course": {
+    "code": "BMG 221",
+    "title": "Business Law and Ethics",
+    "credits": 3,
+    "university": "Bishop's"
+  },
+  "term": {
+    "name": "Winter 2024",
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": "2024-01-10",
+    "end_date": "2024-04-09",
+    "date_format": "mdy"
+  },
   "meetings": [
-    {"type": "lecture", "days": ["Mon", "Wed"], "start_time": "16:00", "end_time": null, "location": "Johnson : Bishop Williams Hall"}
+    {
+      "type": "lecture",
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "start_time": "16:00",
+      "end_time": null,
+      "location": "Johnson : Bishop Williams Hall"
+    }
   ],
   "people": [
-    {"role": "instructor", "name": "Prof. Julien Collin, LL.B.", "email": "jcollin@ubishops.ca", "office": null, "office_hours": "By appointment"},
-    {"role": "TA", "name": null, "email": null, "office": null, "office_hours": null}
+    {
+      "role": "instructor",
+      "name": "Prof. Julien Collin, LL.B.",
+      "email": "jcollin@ubishops.ca",
+      "office": null,
+      "office_hours": "By appointment"
+    },
+    {
+      "role": "TA",
+      "name": null,
+      "email": null,
+      "office": null,
+      "office_hours": null
+    }
   ],
   "deliverables": [
-    {"name": "Participation in class", "type": "participation", "date_start": null, "date_end": null, "time": null, "weight": 10, "flag": "no_date", "note": null},
-    {"name": "Assignments (3 graded at random)", "type": "assignment", "date_start": null, "date_end": null, "time": null, "weight": 20, "flag": "no_date", "note": "Weekly assignments submitted through the Moodle portal, PDF only. Only three are picked at random and graded (together 20%); the rest are not graded."},
-    {"name": "Term paper (practical case)", "type": "project", "date_start": "2024-04-11", "date_end": null, "time": null, "weight": 20, "flag": null, "note": "Case study done in teams of 4 or 5 that students form themselves. Up to 10% of points can be deducted for writing errors."},
-    {"name": "Midterm exam", "type": "exam", "date_start": "2024-02-21", "date_end": null, "time": null, "weight": 20, "flag": "no_time", "note": "Exams are open-book, short answer and invigilated. Start time is not stated."},
-    {"name": "Final exam", "type": "exam", "date_start": "2024-04-14", "date_end": "2024-04-25", "time": null, "weight": 30, "flag": null, "note": "Date falls within the winter examinations period (April 14 to 25, 2024); exact date not given. Cumulative, with emphasis on the second half of the course. Up to 10% of points can be deducted for writing errors."}
+    {
+      "name": "Participation in class",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Flag: no date."
+    },
+    {
+      "name": "Assignments (3 graded at random)",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Weekly assignments submitted through the Moodle portal, PDF only. Only three are picked at random and graded (together 20%); the rest are not graded. Flag: no date."
+    },
+    {
+      "name": "Term paper (practical case)",
+      "type": "project",
+      "date_start": "2024-04-11",
+      "date_end": "2024-04-11",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Case study done in teams of 4 or 5 that students form themselves. Up to 10% of points can be deducted for writing errors."
+    },
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": "2024-02-21",
+      "date_end": "2024-02-21",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Exams are open-book, short answer and invigilated. Start time is not stated. Flag: no time."
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": "2024-04-14",
+      "date_end": "2024-04-25",
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": "Date falls within the winter examinations period (April 14 to 25, 2024); exact date not given. Cumulative, with emphasis on the second half of the course. Up to 10% of points can be deducted for writing errors."
+    }
   ],
   "notes": "Generative AI tools are not permitted in this course. The syllabus prints the meeting end time as '5400 PM' (typo), so end_time is null. Weights total 100."
 }

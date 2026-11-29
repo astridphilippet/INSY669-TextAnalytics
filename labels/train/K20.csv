@@ -1,0 +1,278 @@
+block_id,text,llm_label,label,notes
+K20_0001,"Course Syllabus
+ Edit
+[Tentative until this line is removed]
+Revisions: Jan 5th — updated ethics module due dates
+Welcome to CSC148: Introduction to Computer Science! In this course, you'll learn how computer
+scientists solve problems. We'll focus on how to design object-oriented programs in a clear and
+organized way. You’ll explore key ideas like breaking problems into smaller parts, separating what
+code does from how the code does it, comparing different solutions to the same problem, and
+building data structures to make your programs more efficient.
+The material posted on Quercus is required reading. You are responsible for all
+announcements made on Quercus.",other,,
+K20_0002,"Table of Contents:
+Contact Information
+Textbook
+Lectures
+Getting Help
+Prerequisites
+Course Software
+Marking Scheme
+Labs
+Assignment Late Policy
+Special Consideration
+Academic Integrity
+Policy on GenAI usage
+Accessibility Needs
+Creating a Positive Learning Environment",other,,
+K20_0003,"Contact Information
+Jonathan Calver is the Course Coordinator, which means that he and the Instructional Support staff
+deal with all administrative aspects of the course.",contact information,,
+K20_0004,C,contact information,,
+K20_0005,W r,contact information,,
+K20_0006,s d,contact information,,
+K20_0007,o t,contact information,,
+K20_0008,c d,contact information,,
+K20_0009,b,contact information,,
+K20_0010,T l,contact information,,
+K20_0011,a,contact information,,
+K20_0012,T,contact information,,
+K20_0013,J f,contact information,,
+K20_0014,d,contact information,,
+K20_0015,"Suhail Mughal provides Instructional Support for the course. You'll most likely get a reply from him
+when emailing the course address.
+Sophia Huynh is the Lab Coordinator, which means she deals with all aspects of the course related to
+the weekly preps, labs, and auto-testing.",contact information,,
+K20_0016,"Office Hour
+Calendar | Office Hours (link to appear in the navigation sidebar once available)",contact information,,
+K20_0017,"Course email | [EMAIL] (mailto:[EMAIL])
+Please send email from your UofT address and
+include your UTORid in the body of the email.",contact information,,
+K20_0018,Discussion Board | Piazza (link in the navigation sidebar),other,,
+K20_0019,MarkUs link | (link will be added here and in the navigation sidebar once available),other,,
+K20_0020,"Textbook
+We'll be using online course notes (https://www.teach.cs.toronto.edu/~csc148h/notes/) throughout
+the term; this is your required reading for this course. You can download pdf or markdown copies
+of any section of the notes when viewing the online version.",reading,,
+K20_0021,"Lectures
+Section Room Instructor
+L0101 (Tu 9–11am; Th 10–11am) BA1160 Saba Sadatamin
+L0201 (Tu 3–5pm; Th 3–4pm) MP203 Sophia Huynh
+L5101 (Tu 6–9pm) MP202 Erfan Meskar
+L0301 (W 1–3pm; Fr 1–2pm) MB128 Pan Chen",course schedule,,
+K20_0022,Section | Room | Instructor,course schedule,,
+K20_0023,L0101 (Tu 9–11am; Th 10–11am) | BA1160 | Saba Sadatamin,course schedule,,
+K20_0024,L0201 (Tu 3–5pm; Th 3–4pm) | MP203 | Sophia Huynh,course schedule,,
+K20_0025,L5101 (Tu 6–9pm) | MP202 | Erfan Meskar,course schedule,,
+K20_0026,L0301 (W 1–3pm; Fr 1–2pm) | MB128 | Pan Chen,course schedule,,
+K20_0027,S,course schedule,,
+K20_0028,w,course schedule,,
+K20_0029,S o,course schedule,,
+K20_0030,t,course schedule,,
+K20_0031,W t,course schedule,,
+K20_0032,t s,course schedule,,
+K20_0033,o,course schedule,,
+K20_0034,L,course schedule,,
+K20_0035,L0401/2 (W 2–4pm; Fr 3–4pm) | MY150 | Jonathan Calver,course schedule,,
+K20_0036,Active Learning,other,,
+K20_0037,Be prepared to get your gears turning in class! Active learning can be more effective than just,other,,
+K20_0038,passively listening to a lecture — and it tends to be a lot more fun! The majority of lecture time will be,other,,
+K20_0039,devoted to worksheet activities allowing you to develop your problem solving skills and master the,other,,
+K20_0040,course material collaboratively with your peers.,other,,
+K20_0041,Recordings,other,,
+K20_0042,Some sections will be recorded and available to everyone through the OCCS Student App. Details,other,,
+K20_0043,will be provided in lecture once finalized.,other,,
+K20_0044,"If you are unable to attend a lecture, we strongly encourage you to consider attending another",policy,,
+K20_0045,"section, finding a group of students to work through the active learning activities with outside of",policy,,
+K20_0046,"lecture time, or finding an office hour time that fits your schedule so that you can ask any questions",policy,,
+K20_0047,that you may have.,policy,,
+K20_0048,Getting Help,other,,
+K20_0049,Discussion Board: for sharable questions,other,,
+K20_0050,Please post your questions about the course material and assignments on our Piazza discussion,other,,
+K20_0051,board so that everyone can benefit from your questions and answers. Helping someone else learn,other,,
+K20_0052,is one of the most effective ways of deeply learning a subject.,other,,
+K20_0053,Group Office Hours: for sharable questions,contact information,,
+K20_0054,Group Office Hours will be held in person. We will go over concepts and examples based on your,contact information,,
+K20_0055,"requests. You are welcome to bring questions, or just to listen and meet other students.",contact information,,
+K20_0056,one-on-one office hours: for everything,contact information,,
+K20_0057,"There will be regular office hours held each week, and additional office hours held in the week prior to",contact information,,
+K20_0058,each assignment due date. These will be a mix of online and in-person. Please see the office hours,contact information,,
+K20_0059,calendar for the most up-to-date schedule throughout the term.,contact information,,
+K20_0060,Course email account: for personal matters,contact information,,
+K20_0061,"Please use the course email account ([EMAIL] (mailto:csc148-2026-
+[EMAIL]) ) for personal matters such as missing course work due to illness. Course
+content questions should be directed to piazza or office hours.",contact information,,
+K20_0062,"Prerequisites
+CSC108 (taught in Python) or equivalent programming experience (e.g., an introductory course in
+Python, Java, or C) is assumed. There will be a rampup session during a weekend early in the term
+for students whose background is not in Python or who feel they need a refresher. Details will be
+announced on Quercus closer to the date once finalized.
+Here are some links to CSC108 materials and general advice:
+Advice on choosing your first-year courses (https://web.cs.toronto.edu/undergraduate/first-
+year-courses) (skip down to ""Which introductory course is right for you?"")
+Information about the CSC108 textbook (https://pragprog.com/titles/gwpy3/practical-
+programming-third-edition/)
+CSC108 Youtube channel
+(https://www.youtube.com/channel/UCu8NnRGTGxHe96Le0xqLrNQ/videos)
+Coursera course 1 (https://www.coursera.org/course/programming1) and Coursera course 2
+(https://www.coursera.org/course/programming2)",other,,
+K20_0063,"Dropping down to CSC108
+Up until the deadline to add courses, you may wish to drop down to CSC108 if you find that your prior
+programming experience is not allowing you to keep up with the content of this course. After this
+date, you can speak to your College Registrar (https://www.artsci.utoronto.ca/current/academic-
+advising-and-support/college-registrars-offices) until Monday, January 26th to request dropping
+down to CSC108. Note: this will only be possible provided there is space available in the section of
+CSC108H1 in which you intend to enrol.",other,,
+K20_0064,"Course Software
+You will be using Python and PyCharm in this course, which are both freely available for download",other,,
+K20_0065,-,other,,
+K20_0066,e,other,,
+K20_0067,n,other,,
+K20_0068,m,other,,
+K20_0069,"and are installed on the lab machines.
+For additional information about the software we'll use for this course, please see the Software
+Guide (https://q.utoronto.ca/courses/418446/pages/software-guide)",other,,
+K20_0070,Grading Scheme,other,,
+K20_0071,Assessment | Weight | Notes,other,,
+K20_0072,"10 prep exercises | 8% | 1% each; best 8 of 10; due Tuesdays at 8AM
+Note: Prep 1 is not for credit, but please plan to
+complete it before your first lecture.
+See Policies and Guidelines: Weekly
+Preparation Exercises
+(https://q.utoronto.ca/courses/418446/pages/policies-
+and-guidelines-weekly-preparation-exercises) for
+additional details.",assignment,,
+K20_0073,"setup and
+debugging activity | 1% | due Wednesday January 14 at 5PM",assignment,,
+K20_0074,"5 mock tests
+during labs | 8%
+(2% each, best 4 of 5
+counted) | during your TUT section. In person.
+See the Labs section for details.",exam,,
+K20_0075,"Assignment 0 | 5% | initial submission + Quercus Quiz: Monday
+January 26 at 6PM
+final submission: Monday February 2 at 6PM",assignment,,
+K20_0076,"Midterm | 16% | During LEC time on Tuesday February 10 and
+Wednesday February 11.",exam,,
+K20_0077,F e,exam,,
+K20_0078,G,other,,
+K20_0079,"Assignment 1 | 10% | initial submission + Quercus Quiz: Monday March
+2 at 6PM
+final submission: Monday March 9 at 6PM",assignment,,
+K20_0080,"Assignment 2 | 10% | initial submission + Quercus Quiz: Monday March
+23 at 6PM
+final submission: Monday March 30 at 6PM",assignment,,
+K20_0081,"Embedded Ethics
+Module | 2% total:
+2 surveys: 0.5%
+each
+Written exercise:
+1% | Pre-module survey due Monday March 23 at
+11:59PM
+Written exercise due Thursday April 2 at 11:59PM
+Post-module survey due Thursday April 2 at
+11:59PM",assignment,,
+K20_0082,"Final Exam | 40% | 3-hour, comprehensive exam during the final
+assessment period.
+You must earn 40% or above on the final exam
+to pass the course; otherwise, your final course
+grade will be no higher than 47%.",exam,,
+K20_0083,"Labs
+After lectures each week, you will participate in a two-hour lab, where you will reinforce and extend
+your learning from lecture. The first labs are the week of January 12th; there are no labs the first
+week of the course.
+Like lectures, all labs start at 10 minutes past the hour. You must register for a lab section (TUT)
+on ACORN, separate from your lecture section. You are allowed to pick any lab time —
+independent of your lecture time.
+The lab room you attend will be based on the last digit of your TUT section. If your TUT ends in...
+01 (TUT0101, TUT0201, etc.) you will be in BA3175
+02 (TUT0102, TUT0202, etc.) you will be in BA3185",other,,
+K20_0084,A,other,,
+K20_0085,y,other,,
+K20_0086,i,other,,
+K20_0087,"03 (TUT0103, TUT0203, etc.) you will be in BA3195
+04 (TUT0104, TUT0204, etc.) you will be in BA2200
+We have designed the labs to not simply be a repeat of work you did in lecture, but to give you
+different kinds of opportunities to problem-solve and practice what you've learned. For more
+information about the labs, please refer to Policies and Guidelines: Weekly Labs
+(https://q.utoronto.ca/courses/394658/pages/policies-and-guidelines-weekly-labs) .
+The mock test labs will be graded for participation and will occur in weeks 3, 5, 8, 10 and 11. While
+the other labs will not be graded, the material is testable.",other,,
+K20_0088,"Missed Midterm
+We are not able to offer a makeup midterm. For a student who misses the midterm, the weight of the
+midterm will automatically be shifted to the final exam; you do not need to do anything for this re-
+weight to be applied. If you miss the midterm, we strongly recommend that you attempt a version of
+the midterm for self-assessment once the midterm and sample solutions are posted.",policy,,
+K20_0089,"Assignment Policies
+Assignments must be submitted electronically, using the MarkUs online system. Be sure to confirm
+that you have submitted all the required files and the correct version of each; we cannot accept
+missing files or a different version of an already-submitted file after the due date. Make sure to run
+any provided self-tests on MarkUs to confirm that we are able to run your code. If you have never
+run the self-tests, we will NOT consider any remark requests for the assignment.
+You will be given 16 grace tokens on MarkUs. Each token will give you an additional 24 hours (1
+day) to submit an assignment — up to a maximum of 96 hours (4 days) for any given assignment
+deadline (A0, A1, and A2 only; grace tokens cannot be applied to preps, labs, or the
+debugging activity). Grace tokens are automatically applied on MarkUs based on the time of your
+last file upload.
+In most exceptional cases, the grace token extension of four days is expected to give you
+adequate time to complete the assignments. We strongly encourage you to treat the original
+deadline as the true deadline — only using your grace tokens when necessary.
+If you are registered with accessibility services or experience a situation requiring special
+consideration beyond four days, please complete the special consideration form described below if
+you require further extensions.",policy,,
+K20_0090,f,policy,,
+K20_0091,1,policy,,
+K20_0092,r,policy,,
+K20_0093,u,policy,,
+K20_0094,l,policy,,
+K20_0095,"Special Consideration
+Students experiencing illness or other emergencies that prevent them from being able to complete
+homework on time can request special consideration. You will be required to affirm that you are
+abiding by the Code of Behaviour on Academic Matters
+(http://www.governingcouncil.utoronto.ca/Assets/Governing+Council+Digital+Assets/Policies/PDF/ppjun
+, in particular, to be aware that it is an academic offence
+to engage in any form of cheating, academic dishonesty or misconduct, fraud or misrepresentation
+not herein otherwise described, in order to obtain academic credit or other academic advantage of
+any kind
+That is, you must be truly experiencing an emergency, and acknowledge that to falsely claim so is an
+academic offence. Making a request does not guarantee that you will be granted special
+consideration.",policy,,
+K20_0096,Special Consideration Form (link will be added once available),policy,,
+K20_0097,"Academic Integrity
+All of the work you submit must be done by you, and your work must not be submitted by someone
+else. Plagiarism is academic fraud and is taken very seriously. The department uses software that
+compares programs for evidence of similar code. Please read the Rules and Regulations from the U
+of T Governing Council (especially the Code of Behaviour on Academic Matters
+(http://www.governingcouncil.utoronto.ca/policies/behaveac.htm) ).
+Please also see the information for students from the Office of Student Academic Integrity
+(https://www.artsci.utoronto.ca/current/academic-advising-and-support/student-academic-integrity) .
+Please don’t copy. We want you to succeed and are here to help. Completing your assigned work
+is the best way to ensure that you are ready to perform well on the final exam.",policy,,
+K20_0098,Policy on Generative AI,policy,,
+K20_0099,S e,policy,,
+K20_0100,h e,policy,,
+K20_0101,a s,policy,,
+K20_0102,( 011995.pdf),policy,,
+K20_0103,",",policy,,
+K20_0104,T n,policy,,
+K20_0105,a l,policy,,
+K20_0106,c,policy,,
+K20_0107,(,policy,,
+K20_0108,P,policy,,
+K20_0109,"In this course, you may use generative AI tools, such as ChatGPT and MS Copilot, as learning aids
+and to help complete your weekly preps and assignments.
+You will not be permitted to use generative AI on the midterm test or final exam. As such, we caution
+you to not rely on these tools to complete your coursework. Instead, we recommend treating
+generative AI as a supplementary tool to help you learn the course material. Ultimately, you are
+responsible for your own learning in this course.",policy,,
+K20_0110,"Accessibility Needs
+The University of Toronto is committed to accessibility. If you require accommodations or have any
+accessibility concerns, please visit http://www.studentlife.utoronto.ca/as/new-registration
+(http://www.studentlife.utoronto.ca/as/new-registration) as soon as possible.",policy,,
+K20_0111,"Creating a Positive Learning Environment
+We are committed to creating a respectful learning environment in computer science courses for all
+students and expect that you will adhere to the University of Toronto Code of Student Conduct
+(https://governingcouncil.utoronto.ca/secretariat/policies/code-student-conduct-december-13-2019) .
+Please be mindful of how your behaviour influences the atmosphere in our learning community, not
+just in lectures and labs, but also in office hours, in online forums, and anywhere that you interact with
+other students and members of the department.",policy,,

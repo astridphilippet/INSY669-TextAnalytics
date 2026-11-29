@@ -1,0 +1,558 @@
+block_id,text,llm_label,label,notes
+B8_0001,"Foodservice Systems Management (NUTR345), Fall 2018 4 credits",other,,
+B8_0002,"School of Human Nutrition, McGill University",other,,
+B8_0003,"Instructor: PG Duhamel, M.Sc., P.Dt. ([EMAIL])",contact information,,
+B8_0004,CC2-214 [PHONE]),contact information,,
+B8_0005,Lecture: Wednesday 11:30 am – 1:30 pm Rm: CC-163,course schedule,,
+B8_0006,Labs: Monday 2:35 – 5:35 pm Rm: CC-212 and 215,course schedule,,
+B8_0007,or,course schedule,,
+B8_0008,Tuesday 2:35 – 5:35 pm Rm: CC-212 and 215,course schedule,,
+B8_0009,Teaching Assistants: Rachel Hitayezu [EMAIL],contact information,,
+B8_0010,Karla Morillo Cox [EMAIL],contact information,,
+B8_0011,Office hours: With PG Duhamel: Wednesday 1:30–3:30 pm (CC1-214).,contact information,,
+B8_0012,With TAs: At the end of each lab.,contact information,,
+B8_0013,OVERVIEW,other,,
+B8_0014,Foodservice Systems Management is a competency based professional course required by the,other,,
+B8_0015,Partnership for Dietetic Education and Practice (pdep.ca) and by Provincial Law1 to become a,other,,
+B8_0016,dietitian in Canada.,other,,
+B8_0017,Competencies explored in NUTR345 are transferable to all 5 areas of practice for dietitians:,other,,
+B8_0018,"Professional Practice, Communication and Collaboration, Nutrition Care, Population and Public",other,,
+B8_0019,Health and Management.,other,,
+B8_0020,"More specifically, this course introduces students to the principles of management and planning in",other,,
+B8_0021,nutrition related activities which include foodservice operations. Topics will include strategic,other,,
+B8_0022,"planning; food policies; benchmarking; menu design; recipe standardization, nutrient analysis,",other,,
+B8_0023,"costing, and pricing; food purchasing; internal controls (quality control); marketing and customer",other,,
+B8_0024,service; staffing; management styles; and ethical and professional behavior. Various production,other,,
+B8_0025,"and distribution systems will be discussed, such as fast food outlets, room service, and serving",other,,
+B8_0026,those with special needs.,other,,
+B8_0027,"NUTR-345 requires of students to apply a combination of knowledge, skills, attitudes and",other,,
+B8_0028,judgements.,other,,
+B8_0029,McGill University values academic integrity. Therefore all students must understand the,policy,,
+B8_0030,"meaning and consequences of cheating, plagiarism and other academic offences under",policy,,
+B8_0031,the Code of Student Conduct and Disciplinary Procedures (see,policy,,
+B8_0032,www.mcgill.ca/students/srr/honest/ for more information).,policy,,
+B8_0033,"In accord with McGill University’s Charter of Student Rights, students in this course have the right",policy,,
+B8_0034,"to submit in English or French any written work that is to be graded. However, each assignment",policy,,
+B8_0035,must be in all French or all English – not a mix.,policy,,
+B8_0036,"© Instructor generated course materials (e.g., Power Point presentations, handouts, notes,",policy,,
+B8_0037,"summaries, exam questions, etc.) are protected by law and may not be copied or distributed in",policy,,
+B8_0038,any form or in any medium without explicit permission of the instructor. Note that infringements,policy,,
+B8_0039,of copyright can be subject to follow up by the University under the Code of Student Conduct and,policy,,
+B8_0040,Disciplinary Procedures.,policy,,
+B8_0041,"1 http://legisquebec.gouv.qc.ca/fr/ShowDoc/cr/C-26,%20r.%20101.1/",other,,
+B8_0042,OBJECTIVES,other,,
+B8_0043, Students will demonstrate an understanding of,other,,
+B8_0044,o Competencies2 and skills required for a dietitian to work in a food service environment.,other,,
+B8_0045,o Laws and regulations governing Foods and Foodservices in Quebec and in Canada,other,,
+B8_0046,o The manager’s function and role within the organization at each phase of a foodservice,other,,
+B8_0047,system.,other,,
+B8_0048,"o The concepts involved in quality assurance, quality control, menu planning, recipe",other,,
+B8_0049,"development, purchasing, menu production, and cost control.",other,,
+B8_0050,o The principles of serving a specific market and factors involved in customer service.,other,,
+B8_0051,"o The manager’s role in the employment process – recruitment, selection, orientation, training,",other,,
+B8_0052,"performance appraisals, and discipline.",other,,
+B8_0053,o Some non-traditional foodservice production and delivery systems.,other,,
+B8_0054,o Ethical dilemmas facing foodservice managers and possible resolutions.,other,,
+B8_0055, Students will effectively,other,,
+B8_0056,"o Develop a menu and plan a meal event, applying management techniques and taking into",other,,
+B8_0057,"account considerations of nutrition, food quality, cost, cultural expectations, and food safety.",other,,
+B8_0058,o Employ critical thinking skills in decision making and problem solving in managing a,other,,
+B8_0059,foodservice event.,other,,
+B8_0060,"As part of this course, you will be applying the techniques learned to prepare for a meal event for",assignment,,
+B8_0061,"at least 50 clients, which will be implemented during the winter 2019 semester in the course",assignment,,
+B8_0062,NUTR346 (Quantity Food Production).,assignment,,
+B8_0063,ATTENDANCE,other,,
+B8_0064,"Full attendance and participation is required, as this is a professional formation course for Stage.",policy,,
+B8_0065,You are expected to be on time for class and present for the whole class – coming late and/or,policy,,
+B8_0066,leaving early is disruptive and not appreciated.,policy,,
+B8_0067,"Laptops or iPads are only to be used for note-taking, not recreational purposes.",policy,,
+B8_0068,Cellular Phones are not tolerated in the classroom. Please ensure that your phone is turned off,policy,,
+B8_0069,"before class begins. If the phone rings because you forgot to turn it off, do so immediately.",policy,,
+B8_0070,RESOURCES,other,,
+B8_0071,Required:,reading,,
+B8_0072," Reynolds d., Watcher McClusy K., 2013. Foodservice management Fundamentals, John",reading,,
+B8_0073,Wiley & sons inc.,reading,,
+B8_0074, Pre-class readings will be on myCourses one week prior to each class. Class materials,reading,,
+B8_0075,"(e.g., Power Point presentations) will be posted 2 days before each class.",reading,,
+B8_0076,Recommended:,reading,,
+B8_0077," Mac Cook Book. 2014. A collaboration of the Out of the Garden Project, Macdonald Student-",reading,,
+B8_0078,"Run Ecological Gardens, and the Department of Plant Science. Available from M. Rose ($25).",reading,,
+B8_0079," BC Cook Articulation Committee, Basic Kitchen and Foodservice Management, BCcampus",reading,,
+B8_0080,Open Textbook project,reading,,
+B8_0081,https://opentextbc.ca/basickitchenandfoodservicemanagement/,reading,,
+B8_0082,2 https://www.pdep.ca/library/Accreditation-Policies-and-Standards/PDEP-ICDEP-2013-.aspx,reading,,
+B8_0083,On reserve (to be confirmed):,reading,,
+B8_0084," Payne-Palacio, J. and Theis, M. 2012. Foodservice management: principles and practices.",reading,,
+B8_0085,Boston: Prentice Hall.,reading,,
+B8_0086," C Spears, M. and Gregoire, M.B. 2007. Foodservice Organizations. A managerial and systems",reading,,
+B8_0087,Approach.,reading,,
+B8_0088, West and Wood’s Introduction to Foodservice. 2001. Edited by J. Payne-Palacio and M. Theis.,reading,,
+B8_0089,Toronto: Prentice-Hall Inc.,reading,,
+B8_0090," Adler, E.W. 1993. Everyone's guide to successful publications. How to produce powerful",reading,,
+B8_0091,"brochures, newsletters, flyers, and business communications, start to finish. Berkeley, CA:",reading,,
+B8_0092,Peachpit Press.,reading,,
+B8_0093,Useful periodicals:,reading,,
+B8_0094, Canadian Journal of Dietetic Practice and Research,reading,,
+B8_0095, Food Management,reading,,
+B8_0096, Journal of the Academy of Nutrition and Dietetics (formerly the American Dietetics,reading,,
+B8_0097,Association (ADA),reading,,
+B8_0098, Nation’s Restaurant News,reading,,
+B8_0099, Restaurants and Institutions,reading,,
+B8_0100,Useful web-sites,reading,,
+B8_0101, Canadian Association of Foodservice Professionals (CAFP). http://www.cfsea.com,reading,,
+B8_0102, Canadian Institute of Food Science and Technology (CIFST). http://www.cifst.ca,reading,,
+B8_0103, Foodservice Market Information Network. http://www.wtgray.com/pages/netnav.html,reading,,
+B8_0104, International Food Service Executives Association (IFSEA).,reading,,
+B8_0105, http://www.ifsea.org/linkmisc.htm,reading,,
+B8_0106, National Restaurant Association. http://www.restaurant.org,reading,,
+B8_0107,Grading,other,,
+B8_0108,FST exam: 5%,exam,,
+B8_0109,Foodservice and Law exam: 15%,exam,,
+B8_0110,Foodservice Engineering exam: 20%,exam,,
+B8_0111,Meal event preparation:,assignment,,
+B8_0112,"1- Mission, vision",assignment,,
+B8_0113,and value statements 6%,assignment,,
+B8_0114,2- Menu and recipes 6%,assignment,,
+B8_0115,3- Meal ordering 3%,assignment,,
+B8_0116,4- Test kitchen 5%,assignment,,
+B8_0117,Article review: 10%,assignment,,
+B8_0118,Term Paper: 20%,assignment,,
+B8_0119,Competency Journal: 10%,assignment,,
+B8_0120,Total 100%,other,,
+B8_0121,Important dates,other,,
+B8_0122, No lab dates:,course schedule,,
+B8_0123,o September 3 and 4,course schedule,,
+B8_0124,o October 1 (Election day in QC) and 2,course schedule,,
+B8_0125,o October 8 and 9,course schedule,,
+B8_0126,o December 3 and 4,course schedule,,
+B8_0127, Exams:,exam,,
+B8_0128,"o October 3: FST, Foodservice and Law",exam,,
+B8_0129,o November 7: Foodservice Engineering,exam,,
+B8_0130, Reports,assignment,,
+B8_0131,o Meal event Teams and themes announcement: October 3,course schedule,,
+B8_0132,o Article review: October 19,assignment,,
+B8_0133,o Meal event preparation:,assignment,,
+B8_0134," Mission, vision and value statements: October 24",assignment,,
+B8_0135, Menu and recipes: November 2,assignment,,
+B8_0136, Meal ordering: November 7,assignment,,
+B8_0137, Test kitchen report: November 30,assignment,,
+B8_0138, Term paper: November 28,assignment,,
+B8_0139, Competency Journal: December 3,assignment,,
+B8_0140, Test kitchen dates:,course schedule,,
+B8_0141,"o November 12, 13, 19, 20, 26 and 27",course schedule,,
+B8_0142,"Week: | 1 | September 3, 2018",course schedule,,
+B8_0143,"CLASS September 5
+ Instructor’s team readings/  Foodservice Management
+ Course Outline resources Fundamentals: Chap 1 and 2
+ 2017-18 Meal event themes  Food management, The rise of
+ What is a foodservice? the foodservice dietitian
+ Role(s) of dietitians in Foodservice (http://www.food-
+ Introduction to Food Law management.com/management/r
+Guest ise-foodservice-dietitian)
+speaker",course schedule,,
+B8_0144,"LAB September 3 and 4
+NO LAB
+WHAT’S
+GRADE:
+DUE?",course schedule,,
+B8_0145,WHAT’S | GRADE:,course schedule,,
+B8_0146,DUE?,course schedule,,
+B8_0147,"Week: | 2 | September 10, 2018",course schedule,,
+B8_0148,"CLASS September 12
+ Law and Food Safety readings/  Foodservice Management
+Guest Myrto Mantzavrakos, Director, resources Fundamentals: Chap 7, p133-148
+speaker Montreal Food Inspection  Food Product Act
+(P-29)
+Agency
+ Regulations Respecting Food
+(P-29 R.1)",course schedule,,
+B8_0149,Competencies Developed,other,,
+B8_0150,1.01 Comply with federal and provincial / territorial requirements relevant to dietetic practice.,other,,
+B8_0151,1.02 Comply with regulatory requirements relevant to dietetic practice.,other,,
+B8_0152,1.03 Practice according to organizational requirements.,other,,
+B8_0153,"LAB September 9 and 10
+FST training
+WH A T ’ S GRADE:
+D U E ?",course schedule,,
+B8_0154,"Week: | 3 | September 17, 2018",course schedule,,
+B8_0155,"CLASS September 19
+ Law and Foodservice Health & safety readings/  Foodservice Management
+Guest Anne-Marie Vignola, Lawyer, resources Fundamentals: Chap 7, p149-152
+speaker H&S Claim Coordinator, The  Act respecting occupational
+health and safety
+Compass Group",course schedule,,
+B8_0156,1.10 Ensure appropriate and secure documentation.,other,,
+B8_0157,"LAB September 17 and 18
+HACCP and allergen/gluten management
+WH A T ’ S GRADE:
+D U E ?",course schedule,,
+B8_0158,Schedule,course schedule,,
+B8_0159,"Part 1: Food, Foodservice and Law",course schedule,,
+B8_0160,"Week: | 4 | September 24, 2018",course schedule,,
+B8_0161,"CLASS September 26
+ Law and Labeling readings/  Food and Drugs act
+Guest Carole Fournier, RD resources  Food and Drug Regulations
+speaker President ACC Label",course schedule,,
+B8_0162,"LAB September 24 and 25
+Food Processing lab with Oliver de Volpi, McGill Executive Chef
+WH A T ’ S GRADE:
+D U E ?",course schedule,,
+B8_0163,"Week: | 5 | October 1, 2018",course schedule,,
+B8_0164,"CLASS October 3
+ FST exam readings/
+ Foodservice and Law exam resources
+Guest
+speaker",course schedule,,
+B8_0165,"LAB October 1 and 2
+NO LAB
+(Election day in Qc on October 1)
+WH A T ’ S GRADE: 20%
+D U E ?",course schedule,,
+B8_0166,WHAT’S | GRADE: | 20%,exam,,
+B8_0167, FST exam,exam,,
+B8_0168, Foodservice and Law exam,exam,,
+B8_0169,"Week: | 6 | October 8, 2018",course schedule,,
+B8_0170,"CLASS October 10
+ Meal event Teams and Themes readings/
+ Business plan (term paper) resources
+ Strategic planning
+ Environmental scan (Organizational and
+SWOT analysis, and benchmarking)
+ Trends
+ Mission statement, vison, values
+ Goals and objectives
+Guest
+speaker",course schedule,,
+B8_0171,2.01 Select appropriate communication approaches.,other,,
+B8_0172,2.02 Use effective written communication skills.,other,,
+B8_0173,2.04 Use effective interpersonal skills.,other,,
+B8_0174,2.06 Contribute productively to teamwork and collaborative processes.,other,,
+B8_0175,5.01 Assess strengths and needs of programs and services related to dietetics.,other,,
+B8_0176,5.02 Manage programs and projects.,other,,
+B8_0177,5.03 Manage food services.,other,,
+B8_0178,"LAB October 8 and 9
+NO LAB (Thanksgiving)
+WH A T ’ S GRADE:
+D U E ?",course schedule,,
+B8_0179,Part 2: Introduction to Foodservice Strategy,other,,
+B8_0180,"Week: | 7 | October 15, 2018",course schedule,,
+B8_0181,"CLASS October 17
+ Values and Policies readings/
+ Values resources
+ Cultural/religious considerations
+ Health considerations
+ Food policies
+ (design & implementation)
+Guest Stephanie Leclerc, Project
+speaker Manager sustainable procurement,
+McGill University",course schedule,,
+B8_0182,1.06 Use a systematic approach to decision making.,other,,
+B8_0183,1.07 Maintain a client-centered focus.,other,,
+B8_0184,1.12 Contribute to advocacy efforts related to nutrition and health.,other,,
+B8_0185,2.04 Use effective interpersonal Skills.,other,,
+B8_0186,"4.01 Assess food and nutrition related issues of groups, communities and populations.",other,,
+B8_0187,"LAB October 15 and 16
+Defining your meal event
+• Trends related to theme
+• Identify points of comparison
+• SWOT analysis
+• Founding statements:
+• Mission vision
+• Goals & objectives
+WH A T ’ S O c t o b e r 1 9 GRADE: 10%
+D U E ? Ar t i c le r e v ie w",assignment,,
+B8_0188,WHAT’S | October 19 | GRADE: | 10%,assignment,,
+B8_0189,DUE? | Article review,assignment,,
+B8_0190,"Week: | 8 | October 22, 2018",course schedule,,
+B8_0191,"CLASS October 24
+ Menu design readings/  Foodservice Management
+o Menu typology resources Fundamentals: p41-90
+o Development & evaluation  Food Yields Handbook (on my
+ Recipe standardization courses)
+o Advantages /disadvantages  Videos on standardizations
+o Format
+o Ingredients
+o Costing
+Guest Isabelle Germain PhD
+speaker Researcher, Agri-food and
+Agriculture Canada",course schedule,,
+B8_0192,1.05 Address professional development needs.,other,,
+B8_0193,1.09 Use technologies to support practice.,other,,
+B8_0194,"LAB October 22 and 23
+Team work:
+Continuation of previous lab and
+recipe iteration
+October 24
+WH A T ’ S M e al e v e n t p r e p a r a t i o n : GRADE: 6%
+D U E ? 1- M i s s i o n , V is i o n a n d V a lue statements",assignment,,
+B8_0195,"WHAT’S
+DUE? | October 24 | GRADE: | 6%",assignment,,
+B8_0196,"1- Mission, Vision and Value statements",assignment,,
+B8_0197,WHAT’S,assignment,,
+B8_0198,"Week: | 9 | October 29, 2018",course schedule,,
+B8_0199,"CLASS October 31
+ Pricing approaches readings/  Foodservice Management
+ Foodservice budgets and measuring cost resources Fundamentals: P. 91-110
+control 
+ Inventory management
+ Purchasing
+ Receiving
+ inventory control
+Guest
+speaker",course schedule,,
+B8_0200,"LAB October 29 and 30
+Menu design
+• Recipe standardization
+• Nutrient analysis
+November 2
+WH A T ’ S Meal event preparation: GRADE: 6%
+D U E ?
+2- Menu and recipes",assignment,,
+B8_0201,"WHAT’S
+DUE? | November 2 | GRADE: | 6%",assignment,,
+B8_0202,2- Menu and recipes,assignment,,
+B8_0203,Part 3: Foodservice Engineering,other,,
+B8_0204,"Week: | 10 | November 5, 2018",course schedule,,
+B8_0205,"CLASS November 7
+Foodservice Engineering Exam readings/
+resources
+Guest
+speaker",course schedule,,
+B8_0206,"LAB November 5 and 6
+November 7
+WH A T ’ S Meal event preparation: GRADE: Exam: 23%
+D U E ?
+3- Meal ordering",assignment,,
+B8_0207,"WHAT’S
+DUE? | November 7 | GRADE: | Exam: 23%",assignment,,
+B8_0208,3- Meal ordering,assignment,,
+B8_0209,Foodservice Engineering Exam,exam,,
+B8_0210,"Week: | 11 | November 12, 2018",course schedule,,
+B8_0211,"CLASS November 14
+ Operation planning readings/  Foodservice Management
+ Facility and Equipment’s resources Fundamentals: Chap 13 and 14
+ Food supply and management
+ Human resource management
+ Defining Roles and responsibilities
+ Scheduling
+Guest
+speaker",course schedule,,
+B8_0212,1.08 Manage time and workload effectively,other,,
+B8_0213,2.05 Contribute to the learning of others,other,,
+B8_0214,5.01 Assess strengths and needs of programs and services related to dietetics,other,,
+B8_0215,"LAB November 12 and 13
+Test kitchen (assigned teams)
+WHAT’S
+GRADE:
+DUE??",course schedule,,
+B8_0216,DUE??,course schedule,,
+B8_0217,Part 4: Foodservice Strategy,other,,
+B8_0218,"Week: | 12 | November 19, 2018",course schedule,,
+B8_0219,"CLASS November 21
+ Marketing Principles & Strategies readings/
+ Customer relations and services resources
+ Evolving market (foodservice and
+population)
+Guest Annie Langlois, Senior
+speaker Partner, MFL Relations
+publiques",course schedule,,
+B8_0220,2.03 Use effective oral communication skills.,other,,
+B8_0221,"4.01 Assess food and nutrition related issues of groups, communities and populations",other,,
+B8_0222,"LAB November 19 and 20
+Test kitchen (assigned teams)
+WH A T ’ S GRADE:
+D U E ?",course schedule,,
+B8_0223,"Week: | 13 | November 26, 2018",course schedule,,
+B8_0224,"CLASS November 28
+ Food service workers: needs and wants readings/  Foodservice Management
+ Management philosophies, styles and resources Fundamentals: Chap 11 and 12
+issues 
+Guest
+speaker",course schedule,,
+B8_0225,"LAB November 26 and 27
+Test kitchen (assigned teams)
+November 28
+Term paper (business plan)
+WH A T ’ S November 30 GRADE: 25 %
+D U E ?
+Meal event preparation:
+4- Test kitchen report",assignment,,
+B8_0226,"WHAT’S
+DUE? | November 28 | GRADE: | 25%",assignment,,
+B8_0227,Term paper (business plan),assignment,,
+B8_0228,November 30,assignment,,
+B8_0229,4- Test kitchen report,assignment,,
+B8_0230,25%,assignment,,
+B8_0231,"Week: | 14 | December 3, 2018",course schedule,,
+B8_0232,"CLASS NO CLASS
+ readings/
+Guest resources
+speaker",course schedule,,
+B8_0233,"LAB December 3 and 4
+NO LAB
+WH A T ’ S D e ce m b e r 3 GRADE: 10%
+D U E ? Co m p e te n c y Journal",assignment,,
+B8_0234,WHAT’S | December 3 | GRADE: | 10%,assignment,,
+B8_0235,DUE? | Competency Journal,assignment,,
+B8_0236,Reports,assignment,,
+B8_0237,Reports are expected to conform to specifications explained in the “Guide to Preparation of Written,assignment,,
+B8_0238,Assignments”. A copy is available with this outline.,assignment,,
+B8_0239,1 Meal event preparation report (20% of final mark),assignment,,
+B8_0240,"5- Mission, vision",assignment,,
+B8_0241,6- Menu and recipes 6%,assignment,,
+B8_0242,7- Meal ordering 3%,assignment,,
+B8_0243,8- Test kitchen 5%,assignment,,
+B8_0244,The Meal event preparation report has 4 components:,assignment,,
+B8_0245,"1- Mission, vision and value statements",assignment,,
+B8_0246,4- Test kitchen,assignment,,
+B8_0247,"Mission, Vision and value statements (6%)",assignment,,
+B8_0248,Each team will give in on myCourses a presentation document containing the following information:,assignment,,
+B8_0249, Theme and purpose,assignment,,
+B8_0250, Date of event,assignment,,
+B8_0251, Team members (with Student ID),assignment,,
+B8_0252, The mission statement,assignment,,
+B8_0253, The Vision statement,assignment,,
+B8_0254," The Value statement (make sure all values are expressed in measurable, verifiable terms)",assignment,,
+B8_0255,Menu and recipes (6%),assignment,,
+B8_0256, The Menu itself,assignment,,
+B8_0257, Explain what you are trying to achieve with your menu,assignment,,
+B8_0258, Explain your choices,assignment,,
+B8_0259, Sample of recipes considered (at least 3 per meal item) including references,assignment,,
+B8_0260, For each explain why it was considered and reasons why it was kept or rejected,assignment,,
+B8_0261, For each menu item:,assignment,,
+B8_0262, The chosen recipe in original format,assignment,,
+B8_0263, The chosen recipe in foodservice format,assignment,,
+B8_0264, The chosen recipe standardized for 25 and for 50 in foodservice format,assignment,,
+B8_0265, Cost for each recipe and for entire meal,assignment,,
+B8_0266, If possible identify potential issues to look into during test kitchen,assignment,,
+B8_0267,Grading will take into account:,assignment,,
+B8_0268, Conciseness,assignment,,
+B8_0269, Quality of arguments for choices made,assignment,,
+B8_0270, Quality of the menu (must be convincing),assignment,,
+B8_0271, Accuracy of standardization process,assignment,,
+B8_0272, Accuracy of costing process,assignment,,
+B8_0273,Meal ordering (3%),assignment,,
+B8_0274,Each team will send to their TA a form that is:,assignment,,
+B8_0275, Complete,assignment,,
+B8_0276, Precise (takes into account Food Lab stocks),assignment,,
+B8_0277, Respectful of due dates,assignment,,
+B8_0278, Conforming with standardized recipes,assignment,,
+B8_0279,Test kitchen (5%),assignment,,
+B8_0280,Each team will give in on myCourses the following:,assignment,,
+B8_0281," Information records (recipe yield, time of preparation, changes in ingredients, issues to address before the event,",assignment,,
+B8_0282,etc...),assignment,,
+B8_0283,Each team will be evaluated according to the following criterion:,assignment,,
+B8_0284, Efficiency,assignment,,
+B8_0285, Team dynamics (cooperation/volunteering),assignment,,
+B8_0286, Cleaning,assignment,,
+B8_0287,2 Article review report (10% of final mark),assignment,,
+B8_0288,This is an individual activity.,assignment,,
+B8_0289,Each student will be asked to do a critical review of an article or position paper discussing the role,assignment,,
+B8_0290,of dietitians in foodservice. The article reviewed will be assigned (see myCourses).,assignment,,
+B8_0291," Conciseness (no more than 2 pages, 1.5 line spacing, Arial 10, excluding title page and references)",assignment,,
+B8_0292, Quality of Article critique (for writing guidelines consult: http://www.saidsimple.com/content/100887/),assignment,,
+B8_0293, What you have learned from this article,assignment,,
+B8_0294, Information you will or might put into practice /consideration in your professional practice,assignment,,
+B8_0295,3 Term Paper: “the business plan” (20% of final mark),assignment,,
+B8_0296,"For instructions, please refer to information given in class",assignment,,
+B8_0297,4 Competency journal report (10% of final mark),assignment,,
+B8_0298,"Throughout the semester, a number of guest speakers will come to class and share their experience",assignment,,
+B8_0299,in the field of foodservice. The purpose of this activity is to identify professional competencies that,assignment,,
+B8_0300,"you find most relevant your own professional development, and to foodservice practice.",assignment,,
+B8_0301,For this assignment you must use the Practice Competencies and Performance indicators determined,assignment,,
+B8_0302,"by the Partnership for Dietetic Education and Practice (PDEP), namely but not exclusively those",assignment,,
+B8_0303,"associated to Professional practice (1), Communication and Collaboration (2), Population and Public",assignment,,
+B8_0304,"Health (4) and, of course, Management (5).",assignment,,
+B8_0305,Format,assignment,,
+B8_0306, Introduction: Explain in your words what are the competencies associated to foodservice you discovered during,assignment,,
+B8_0307,the semester and present at least 3 but no more than 5 that you will be discussing.,assignment,,
+B8_0308," For each of the competency, indicate the guest speaker or speakers’ name (s) that displayed it. Explain in your",assignment,,
+B8_0309,own words why this competency is important,assignment,,
+B8_0310,o For you (even if you are considering another field of practice than food service),assignment,,
+B8_0311,o For the field of Foodservice,assignment,,
+B8_0312,"To illustrate your point of view, you are welcome to use references, quotes from presentations and personal",assignment,,
+B8_0313,experiences,assignment,,
+B8_0314, Conclusion: Explain in your own words how these competencies can be relevant to other fields of dietetics practice,assignment,,
+B8_0315,and if they have changed your opinion about considering or not a career in foodservice,assignment,,
+B8_0316," Conciseness (no more than 3 pages, 1.5 line spacing, Arial 10, excluding title page and references)",assignment,,
+B8_0317, Quality of information,assignment,,
+B8_0318," Quality of your arguments (why is this important- or not, for you and for the field of dietetics practice)",assignment,,
+B8_0319, Conclusion,assignment,,
+B8_0320,Students are expected to take notes during the guest speaker presentations in order to use the,assignment,,
+B8_0321,given examples for their report.,assignment,,
+B8_0322,GUIDE TO PREPARATION OF WRITTEN ASSIGNMENTS,other,,
+B8_0323,REPORTS,other,,
+B8_0324,"A report is invariably written by someone, about something, to someone else. These three components,",assignment,,
+B8_0325,"therefore, must be prominent in the report.",assignment,,
+B8_0326,The Title Page of the report should include:,assignment,,
+B8_0327,1. The title of the report – brief but containing the essence of the report. There should be some key words,assignment,,
+B8_0328,that would distinguish this report from other similar reports.,assignment,,
+B8_0329,"2. The name, title (McGill Dietetics student and level of Stage) and location (placement site) of the",assignment,,
+B8_0330,individual preparing the report.,assignment,,
+B8_0331,3. The date of submission of the report.,assignment,,
+B8_0332,"4. The name, title and location of all individual(s) to whom the report is being submitted.",assignment,,
+B8_0333,This is then followed by:,assignment,,
+B8_0334,5. (Optional) Table of Contents and/or Abstract – if the report is lengthy and of some detail. For a brief,assignment,,
+B8_0335,report this is not usually required.,assignment,,
+B8_0336,"6. Introduction – The broad importance of this type of activity or study, usually with a reference and/or",assignment,,
+B8_0337,explanation why was this particular study done; and a brief statement of the objective(s) of the study.,assignment,,
+B8_0338,"7. Body of the report – a concise and complete statement of the methods used, of your observations,",assignment,,
+B8_0339,"experimental findings, etc., to meet the objectives of the study.",assignment,,
+B8_0340,Materials and Methods: Details of how the study was conducted. There needs to be enough detail that the,assignment,,
+B8_0341,"reader has a clear and concise idea of the method and could repeat it. Example: If a survey is being done,",assignment,,
+B8_0342,"the methods should include the characteristics or criteria evaluated, the rating scale, whether comments",assignment,,
+B8_0343,"were invited, and standard(s) being used. This information should be briefly described in this section; the",assignment,,
+B8_0344,reader should not just be referred to an appendix to see a questionnaire.,assignment,,
+B8_0345,"Results: A concise summary of the results. Objective data which has been compiled; no interpretations,",assignment,,
+B8_0346,"opinions or conclusions. Tables and/or graphs are often included. If comments were collected in a survey,",assignment,,
+B8_0347,"the comments should also be compiled by theme and are part of the results. In the results section, there",assignment,,
+B8_0348,should be some written text referring to the tables/graphs (put the table number in parenthesis in the,assignment,,
+B8_0349,relevant place in the text). The content of the tables/graphs should not be repeated in their entirety in the,assignment,,
+B8_0350,text.,assignment,,
+B8_0351,"Raw data, completed questionnaires, additional information, etc. could be put into an appendix. If standards",assignment,,
+B8_0352,"have been set, state whether those standards were met.",assignment,,
+B8_0353,"Discussion: A discussion of the results, their validity (any sources of error), and their implications.",assignment,,
+B8_0354,Opinions and comments as to the suitability of the materials and methods can be expressed. References to,assignment,,
+B8_0355,the relevant literature may be included as appropriate.,assignment,,
+B8_0356,8. Summary or Conclusion – a brief statement of your conclusions and/or recommendations as a result of,assignment,,
+B8_0357,your findings.,assignment,,
+B8_0358,Notes: Reports are written in the 3rd person and often in the passive tense. Eg. “The interviewer asked the,assignment,,
+B8_0359,patient six questions” or “the patient was asked six questions by the interviewer.”,assignment,,
+B8_0360,9. References,assignment,,
+B8_0361,I. Purposes of References,other,,
+B8_0362,1. To establish the validity of evidence. All important statements of fact that are not common knowledge,assignment,,
+B8_0363,must be supported by the presentation of evidence for their validity. Reference is given to the place where,assignment,,
+B8_0364,"such evidence may be found, thus providing means for verification of the writer’s statements and extension",assignment,,
+B8_0365,of the enquiry beyond the scope of the paper or project.,assignment,,
+B8_0366,2. To acknowledge indebtedness.,assignment,,
+B8_0367,"A reference should be supplied for each important statement of fact, for each conclusion or inference",assignment,,
+B8_0368,"borrowed from another writer, and for each quotation. A citation is necessary when a passage is",assignment,,
+B8_0369,paraphrased or its substance presented.,assignment,,
+B8_0370,II. Citation of References,other,,
+B8_0371,There are several acceptable forms which can be used to cite references. The particular form in any research,assignment,,
+B8_0372,"journal is usually dictated in a policy set down by the editors. However, if you are not writing for a journal,",assignment,,
+B8_0373,"as is the case for your papers or reports, you need to select an acceptable form and use it consistently.",assignment,,
+B8_0374,Suggested guidelines are below or see http://libraryguides.mcgill.ca/citation/styles which provides links to,assignment,,
+B8_0375,various citation resources using APA.,assignment,,
+B8_0376,1. Cite literature in one of two ways:,assignment,,
+B8_0377,"i. With the last name of the author(s) as part of the sentence, immediately followed by the year of the",assignment,,
+B8_0378,publication in parentheses:,assignment,,
+B8_0379,Example: Lastname1 and Lastname2 (2017) reported an association between nutrition knowledge and years,assignment,,
+B8_0380,of cooking experiences.,assignment,,
+B8_0381,"ii. With the last name of the author and year of publication in parentheses, usually at the end of the",assignment,,
+B8_0382,sentence:,assignment,,
+B8_0383,"Example: The need for nutrition education programs has been reported (Lastname, 2017).",assignment,,
+B8_0384,"2. To indicate more than two authors, use et al. (and others) after the name of the first author:",assignment,,
+B8_0385,Example: These misconceptions were noted by Author et al. (2017).,assignment,,
+B8_0386,3. The reference cited should be to the original source which should be examined in connection with the,assignment,,
+B8_0387,"citation. If this cannot be done, a secondary source (e.g., abstract, book, etc.) may be used, but it should be",assignment,,
+B8_0388,cited along with the original reference. Course notes or PowerPoints from class are not original sources and,assignment,,
+B8_0389,should not be used as a reference (look for original source or published reference).,assignment,,
+B8_0390,III. Reference list,other,,
+B8_0391,"References should be listed in a consistent format. When writing for reports or assignments, we request that",assignment,,
+B8_0392,the references are listed in APA format. You may wish to use a software tool such as EndNote to manage,assignment,,
+B8_0393,your references.,assignment,,
+B8_0394,IV. Appendices,other,,
+B8_0395,"There should be a separate appendix for each item; e.g., one for the blank questionnaire, one for the completed",assignment,,
+B8_0396,"questionnaires, if you are including them, one for the big table of results, etc. Each appendix should have a",assignment,,
+B8_0397,"letter (A, B, C…) and a title and should be labeled (A, B, C…) in the order that they appear in the report.",assignment,,

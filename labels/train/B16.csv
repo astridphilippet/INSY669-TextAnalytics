@@ -1,0 +1,136 @@
+block_id,text,llm_label,label,notes
+B16_0001,NUTR 307 METABOLISM AND HUMAN NUTRITION,other,,
+B16_0002,(Fall 2017),other,,
+B16_0003,"Time: Tuesdays and Thursdays, 11:35 – 12:55 PM Location: Room R2-046, Raymond Building",other,,
+B16_0004,Course Description: This course looks at the importance of nutrition from the molecular to the organismal levels in,other,,
+B16_0005,"human health and disease. The focus will be on the significance of nutrients in regulating metabolism, and impact of",other,,
+B16_0006,genotype in the metabolism of nutrients.,other,,
+B16_0007,Instructors:,other,,
+B16_0008,Dr. L. Agellon ([EMAIL]) Dr. L. Wykes ([EMAIL]),contact information,,
+B16_0009,"Office: MS2-043 Macdonald-Stewart Building Office: MS2-042, Macdonald-Stewart Building",contact information,,
+B16_0010,"Office hours: Tue, 9-10 AM; Thu 2:30-3:30 PM Office hours: Tue, 9-10 AM and Thurs 2:30-3:30 PM",contact information,,
+B16_0011,Teaching assistants:,other,,
+B16_0012,Salam Habib ([EMAIL]) Office hours: By appointment.,contact information,,
+B16_0013,Yiheng Chen ([EMAIL]) Office hours: By appointment.,contact information,,
+B16_0014,Important: TAs will only answer emails sent from McGill email addresses.,contact information,,
+B16_0015,Learning Domains:,other,,
+B16_0016,1. Biochemical and chemical nature of nutrient,other,,
+B16_0017,2. Processing of nutrients from the diet,other,,
+B16_0018,3. Importance of gene function in the processing of nutrients,other,,
+B16_0019,4. Regulation and dysregulation of nutrient metabolism,other,,
+B16_0020,5. Inherited and acquired metabolic syndromes,other,,
+B16_0021,6. Mechanisms by which nutrients regulate gene expression and function,other,,
+B16_0022,7. Technologies used to study problems in human nutrition and metabolism,other,,
+B16_0023,8. Integration of metabolism from the cellular to whole body level,other,,
+B16_0024,"Textbook: Modern Nutrition in Health and Disease (11th Edition), edited by, A. C. Ross, B. Caballero, R. J. Cousins, and K",reading,,
+B16_0025,"Tucker, T Ziegler. Lippincott, Williams & Wilkins, 2014. An eBook version is available at:",reading,,
+B16_0026,http://mcgill.worldcat.org/title/modern-nutrition-in-health-and-disease/oclc/788260607?referer=br&ht=edition,reading,,
+B16_0027,(accessible only through the McGill network only; use McGill VPN if accessing from outside McGill).,reading,,
+B16_0028,Important: The textbook serves as a resource material for the lectures. This course has a required reading,reading,,
+B16_0029,"component. Sections marked for required reading are intended for independent learning, and questions based on",reading,,
+B16_0030,these sections will be included in the exams. Required reading is testable material.,reading,,
+B16_0031,"MyCourses contains syllabus/course outline, lecture slides*, and reading assignments.",reading,,
+B16_0032,Lecture slides (available in in Adobe PDF format only) will be available at least the evening before class. You may want,other,,
+B16_0033,"to bring a hardcopy of the lecture slides to class to use as a template for your own notes, or to make notes in your",other,,
+B16_0034,computer. *Any articles (in addition to the textbook) assigned for required reading and/or additional supplementary,other,,
+B16_0035,reading will be made available in MyCourses.,reading,,
+B16_0036,Important: The lecture slides provided are a template only. They are intended to be used in conjunction with your,other,,
+B16_0037,"notes taken in class and required reading assignments for in-depth study. They may contain additional questions,",other,,
+B16_0038,problems and links to be investigated independently. The slides are not sufficient in themselves to provide all the,other,,
+B16_0039,information that will be tested in the midterm and final exams. Please read the text and supplemental,other,,
+B16_0040,readings/websites referred to in the slides before class. Students are responsible for missed lectures; class notes and,policy,,
+B16_0041,announcements should be obtained from fellow students.,policy,,
+B16_0042,Evaluation:,other,,
+B16_0043,"Midterm exam: October 24, 2017, 11:35 AM – 12:55 PM; Centennial Centre Ballroom (multiple choice + short answer)",exam,,
+B16_0044,40% of total mark,exam,,
+B16_0045,"Final exam: December 2017, exact date, time and location to be determine (multiple choice + short and longer answer)",exam,,
+B16_0046,60% of total mark (10% from Topics 1 & 2 + 50% from Topics 3 & 4).,exam,,
+B16_0047,Important: See Notices and Accommodations section for additional information.,other,,
+B16_0048,v201709R1 Page 1 of 3,other,,
+B16_0049,"decision over email, it is then your responsibility to discuss accommodation arrangements with your instructor(s). The final",policy,,
+B16_0050,"decision about the type of accommodation is made by the course instructor, in consultation with you.",policy,,
+B16_0051,Notices and Accommodations,other,,
+B16_0052,Notices:,other,,
+B16_0053,"McGill University values academic integrity. Therefore, all students must understand the meaning and consequences of cheating,",policy,,
+B16_0054,plagiarism and other academic offences under the Code of Student Conduct and Disciplinary Procedures (see,policy,,
+B16_0055,www.mcgill.ca/students/srr/honest/ for more information).,policy,,
+B16_0056,"© Instructor generated course materials (e.g., lecture slides, handouts, notes, summaries, etc.) are protected by law and may not be",policy,,
+B16_0057,copied or distributed in any form or in any medium without explicit permission of the instructor. Infringements of copyright can be,policy,,
+B16_0058,subject to follow up by the University under the Code of Student Conduct and Disciplinary Procedures.,policy,,
+B16_0059,"In accord with McGill University’s Charter of Students’ Rights, students in this course have the right to submit in English or in French",policy,,
+B16_0060,any written work that is to be graded.,policy,,
+B16_0061,Non-programmable calculators are allowed in the midterm and final exams. Dictionaries or other electronic devices (including cell,policy,,
+B16_0062,phones) are NOT allowed. This is non-negotiable.,policy,,
+B16_0063,"""Sickness/illness during the term: Please visit Student Services (CC1-124) at Macdonald Campus if you are suffering from any mental",policy,,
+B16_0064,"or physical health-related issues during the term. If you need to seek accommodation for in-course assignments, for medical or",policy,,
+B16_0065,"other emergencies, please bring medical documentation to the Student Affairs Office (106 Laird Hall).”",policy,,
+B16_0066,Missed midterm exams: Students who are unable to write the midterm exam due to medical/personal reasons MUST submit a,policy,,
+B16_0067,Medical Certificate/formal documentation immediately to the Student Affairs Office (SAO) according to written policy,policy,,
+B16_0068,"http://www.mcgill.ca/macdonald/studentinfo/medical-notes. Once approved by SAO, it is up to the instructor and student to come",policy,,
+B16_0069,to an agreement on how to handle the class test deferral. Problems attending the final exam MUST also be dealt with through the,policy,,
+B16_0070,SAO.,policy,,
+B16_0071,"""It is the responsibility of students to exercise due diligence in familiarizing themselves with: (i) requirements of the Assessments",policy,,
+B16_0072,"to which they will be subjected in their Courses; (ii) the due date of Assessments; (iii) the date, time and location of their",policy,,
+B16_0073,examinations; (iv) the regulatory framework governing: (a) academic integrity; (b) the conduct of examinations; (c) the format,policy,,
+B16_0074,"and substance of written forms of Assessment; (v) circumstances that would permit Reasonable Accommodation.""",policy,,
+B16_0075,Accommodations:,other,,
+B16_0076,Medical: This faculty has a centralized medical note process: https://www.mcgill.ca/macdonald/studentinfo/medical-notes. Students,policy,,
+B16_0077,who are unwell should seek professional attention (Student Health/Counselling/Mental Health Services CC-124; clinic etc.) and,policy,,
+B16_0078,obtain a medical note to take to the Student Affairs Office (Laird 106). SAO staff will ask for a short form to be completed detailing,policy,,
+B16_0079,"the request for accommodation. When approved, the professor(s) will be notified by SAO by email. Once you have received this",policy,,
+B16_0080,Religious: The Policy for the Accommodation of Religious Holy Days,policy,,
+B16_0081,(https://www.mcgill.ca/secretariat/files/secretariat/religious_holy_days_policy_on_accomodation_of.pdf) applies to these,policy,,
+B16_0082,situations. “Students are not to be penalized if they cannot write examinations or be otherwise evaluated on their religious holy days,policy,,
+B16_0083,where such activities conflict with their religious observances.” A student seeking accommodation must contact the professor at,policy,,
+B16_0084,least 14 days in advance so that arrangements can be made.,policy,,
+B16_0085,Deferral of Final Exams: Students may apply to defer a final exam that has been missed via Minerva,policy,,
+B16_0086,(http://www.mcgill.ca/students/exams/dates/supdefer). The instructor is not involved in this process. The deferred fall-term exams,policy,,
+B16_0087,are written during the March study break. Deferred winter-term exams are written in August. A missed deferred exam is considered,policy,,
+B16_0088,to be course failure.,policy,,
+B16_0089,v201709R1 Page 2 of 3,other,,
+B16_0090,Week | Date | Topic,course schedule,,
+B16_0091,"1 | T Sep 5
+R Sep 7 | Course information and Introduction
+Topic 1. Biochemistry of Life – Nutrients and Nutrition
+Nutrient-gene interactions; Elemental composition of life;
+Levels of organization; The macromolecules; Biochemistry of lipids",course schedule,,
+B16_0092,"2 | T Sep 12
+R Sep 14 | Nutrients; Malnutrition;
+Topic 2. Introduction to Lipid and Lipoprotein Metabolism
+Sources of cholesterol; Factors involved in the digestion of dietary lipids; Lipoproteins",course schedule,,
+B16_0093,"3 | T Sep 19
+R Sep 21 | Lipoproteins; Fate of dietary and endogenous lipids; Bile acids; Dyslipidemias
+Continued",course schedule,,
+B16_0094,"4 | T Sep 26
+R Sep 28 | Nuclear receptors; Sterol response elements;
+Continued",course schedule,,
+B16_0095,"5 | T Oct 3
+R Oct 5 | Sterol response element binding proteins;
+Molecular techniques used to study nutrient-gene interactions",course schedule,,
+B16_0096,"6 | T Oct 10
+R Oct 12 | Molecular techniques used to study nutrient-gene interactions; Transgenics and gene-
+disrupted model species; Continued",course schedule,,
+B16_0097,7 | T Oct 17 | Topic 3. Glucose Metabolism,course schedule,,
+B16_0098,Regulation of glucose metabolism,course schedule,,
+B16_0099,R Oct 19 | Dysregulation of glucose metabolism in type 1 and type 2 Diabetes,course schedule,,
+B16_0100,"8 | T Oct 24
+R Oct 26 | MIDTERM - During class time in the CC ballroom covering Topics 1 and 2
+Dysregulation of glucose metabolism in type 1 and type 2 Diabetes - continued",course schedule,,
+B16_0101,"9 | T Oct 31
+R Nov 2 | Topic 4. Protein and Amino Acid Metabolism
+Introduction to protein turnover",course schedule,,
+B16_0102,"10 | T Nov 7
+R Nov 9 | Regulation of protein metabolism: Protein synthesis
+Regulation of protein metabolism: Proteolysis",course schedule,,
+B16_0103,"11 | T Nov 14
+R Nov 16 | Adaptation of protein and energy metabolism to stress: Cancer cachexia
+Adaptation of protein and energy metabolism to undernutrition",course schedule,,
+B16_0104,"12 | T Nov 21
+R Nov 23 | Role of mTOR in metabolic regulation
+Amino acid metabolism and requirements",course schedule,,
+B16_0105,"13 | T Nov 28
+R Nov 30 | Integration of metabolism at the cellular, inter-organ and whole body levels
+Continued",course schedule,,
+B16_0106,TBD | FINAL EXAM - In the CC ballroom covering entire term,course schedule,,
+B16_0107,Schedule of Classes,other,,
+B16_0108,v201709R1 Page 3 of 3,other,,
