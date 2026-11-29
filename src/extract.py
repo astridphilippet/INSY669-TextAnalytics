@@ -58,6 +58,7 @@ LLM_MODEL = os.environ.get("LLM_MODEL", "claude-haiku-5-5")  # SAME model for A2
 TEMPERATURE = 0.0
 MAX_TOKENS = 8000
 N_FEWSHOT = 1                                                # experiment: 0 / 1 / 2 examples
+FEWSHOT_EXCLUDE = {"K38"}       # gold/dev/K38.json has the wrong year (2026; syllabus says 2025): remove once fixed
 
 RAW_DIR = REPO / "data" / "raw"
 BLOCKS_CSV = REPO / "data" / "processed" / "blocks.csv"     # Astrid (download from Drive > Data)
@@ -204,7 +205,8 @@ def norm_time(raw) -> str | None:
     if not raw:
         return None
     raw = str(raw).strip()
-    m = re.fullmatch(r"(\d{1,2}):(\d{2})", raw)
+    # "14:35", or the start of a 24-hour range such as "14:35-15:55" / "14:35 to 15:55"
+    m = re.match(r"(\d{1,2}):(\d{2})\s*(?:$|[-–—�]|to\b)", raw, re.IGNORECASE)
     if m:
         h, mi = int(m.group(1)), int(m.group(2))
         return f"{h:02d}:{mi:02d}" if h < 24 and mi < 60 else None
@@ -217,6 +219,28 @@ def norm_time(raw) -> str | None:
     if t.group(3).lower().startswith("a") and h == 12:
         h = 0
     return f"{h:02d}:{mi:02d}" if h < 24 and mi < 60 else None
+
+
+# "Mar. 24 - 31", "Mar 24 to Apr 2", "Oct. 3rd - 7th" (the dash sometimes comes out of the PDF as U+FFFD)
+DATE_RANGE_RE = re.compile(
+    rf"\b({MONTHS})\.?\s+(\d{{1,2}})(?:st|nd|rd|th)?\s*(?:[-–—�]|to|until)\s*"
+    rf"(?:({MONTHS})\.?\s+)?(\d{{1,2}})(?:st|nd|rd|th)?\b(?!\s*[:.]\d)", re.IGNORECASE)
+
+
+def date_range(wording: str, term: dict) -> tuple[str, str] | None:
+    """A written day range -> (first day, last day), or None. src/dates.py only reads the first
+    date of such wording, so ranges are handled here (gold rule 3: a stated window is a range)."""
+    m = DATE_RANGE_RE.search(wording or "")
+    if not m:
+        return None
+    mon1, d1, mon2, d2 = m.group(1), m.group(2), m.group(3) or m.group(1), m.group(4)
+    args = (term.get("date_format") or "mdy", term.get("year"), term.get("start_date"))
+    start, end = parse_date(f"{mon1} {d1}", *args), parse_date(f"{mon2} {d2}", *args)
+    if not start or not end or not start < end:
+        return None
+    if (date.fromisoformat(end) - date.fromisoformat(start)).days > 31:   # not a plausible window
+        return None
+    return start, end
 
 
 def iso(x) -> str | None:
@@ -286,10 +310,15 @@ def finish(rec: dict, sid: str, fallback_term: dict | None = None) -> dict:
         note = d.get("note") if isinstance(d.get("note"), str) and d.get("note").strip() else None
         start, end = None, None
         if isinstance(wording, str) and wording.strip():
-            start, end = resolve_deliverable_dates(wording, t)          # code beats LLM arithmetic
-            explicit = parse_date(wording, t["date_format"], t["year"], t["start_date"])
-            if explicit is None and not note:                           # "Week 7", "TBD": keep the wording
-                note = wording.strip()
+            rng = date_range(wording, t)
+            if rng:                                                     # "Mar. 24 - 31": a window
+                start, end = rng
+                note = note or wording.strip()
+            else:
+                start, end = resolve_deliverable_dates(wording, t)      # code beats LLM arithmetic
+                explicit = parse_date(wording, t["date_format"], t["year"], t["start_date"])
+                if explicit is None and not note:                       # "Week 7", "TBD": keep the wording
+                    note = wording.strip()
         if start is None:                                             # fall back on the LLM's own ISO dates
             start, end = iso(d.get("date_start")), iso(d.get("date_end"))
             start, end = start or end, end or start
@@ -467,11 +496,16 @@ Rules (from our annotation guide):
 - people: course staff only (instructor, TA, coordinator). Not accessibility services or help desks.
 - deliverables: one record per graded item that counts toward the FINAL course grade, however many times it is mentioned.
   Weights come from the grading section, dates from the schedule or due-date list.
+  * "name": copy the item's name EXACTLY as the grading list or table writes it, including any number or
+    subtitle there (e.g. "Assignment 1", "Blog Post #1 (How-to)"). Do not add words of your own (options,
+    topics, descriptions); put those in "note".
   Ignore marking rubrics inside one assignment (e.g. "content 80%, presentation 10%, report 10%").
   * "type": one of {types} (quizzes are "exam").
   * "date_text": copy the syllabus wording of its date EXACTLY as written (e.g. "Oct. 14", "Week 7, in class",
-    "TBD (exam period)"), or null. Also fill date_start/date_end if you can: same day twice for one date,
-    first and last day for a range, both null if there is no usable date.
+    "TBD (exam period)"), or null. If the syllabus gives both a window for the item (e.g. "Mar. 24 - 31") and
+    a stated due date (e.g. the schedule says "Assignment 2 due" on Mar. 24), copy the due date wording.
+    Also fill date_start/date_end if you can: same day twice for one date, first and last day for a range,
+    both null if there is no usable date.
   * "weight": percent as a number (20, not "20%"); fractions converted (2/3 -> 66.7); null if not stated, rule-based or shared.
   * Groups: "3 Case Quizzes 6%" -> one record per quiz, weight null, the total in "note".
     "Best N of M" with no separate dates -> one record with the total weight.
@@ -515,7 +549,7 @@ def fewshot_block(exclude: str) -> str:
     parts = []
     for gold_path in sorted(GOLD_DEV.glob("*.json")):
         sid = gold_path.stem
-        if sid == exclude or sid.startswith("_"):
+        if sid == exclude or sid.startswith("_") or sid in FEWSHOT_EXCLUDE:
             continue
         pdf = next((p for p in RAW_DIR.rglob("*.pdf") if syllabus_id(p) == sid), None)
         if pdf is None:
@@ -642,8 +676,13 @@ def main():
     ap.add_argument("--split", help="every ID with this split in split.csv (test / train)")
     ap.add_argument("--prelabel", action="store_true", help="write LLM pre-labels (needs data/processed/blocks.csv)")
     ap.add_argument("--dry-run", action="store_true", help="save prompts to outputs/cache/dry_run_prompts; no API calls")
+    ap.add_argument("--n-fewshot", type=int, help="experiment: number of worked examples; outputs go to <approach>_n<N>/")
     args = ap.parse_args()
     DRY_RUN = args.dry_run
+    global N_FEWSHOT
+    suffix = ""
+    if args.n_fewshot is not None:
+        N_FEWSHOT, suffix = args.n_fewshot, f"_n{args.n_fewshot}"
 
     warn_if_splits_differ()
     ids = sorted(set(args.ids or []) | set(ids_in_split(args.split) if args.split else []))
@@ -672,8 +711,11 @@ def main():
             rec, meta = extract_with_meta(pdfs[sid], approach)
             meta.update({"syllabus_id": sid, "approach": approach, "model": None if approach == "A1" else LLM_MODEL,
                          "dry_run": DRY_RUN, "at": datetime.now().isoformat()})
+            if DRY_RUN:   # prompts are saved; don't overwrite real outputs with empty records
+                print(f"{approach:12s} {sid:6s} dry run (prompt saved, nothing written to outputs/predictions)")
+                continue
             for folder, data in ((PRED_DIR, rec), (RUNS_DIR, meta)):
-                path = folder / approach / f"{sid}.json"
+                path = folder / (approach + suffix) / f"{sid}.json"
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
             errors, _ = check_record(rec, sid)
