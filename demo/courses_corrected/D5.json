@@ -1,0 +1,23 @@
+{
+  "syllabus_id": "D5",
+
+  "course": {"code": "INSY684", "title": "Enterprise Data Science & ML in Production II", "credits": null, "university": "McGill"},
+
+  "term": {"name": "Fall 2026", "year": 2026, "year_inferred": false, "start_date": "2026-09-04", "end_date": "2026-12-03", "date_format": "mdy"},
+
+  "meetings": [
+    {"type": "lecture", "days": ["Fri"], "start_time": "08:05", "end_time": "11:25", "location": "ARMST260"}
+  ],
+
+  "people": [],
+
+  "deliverables": [
+    {"name": "Individual Assignment 1", "type": "assignment", "date_start": "2026-11-13", "date_end": "2026-11-13", "time": "23:30", "weight": 15, "flag": null, "note": "Event stream in Kafka processed with Apache Spark. Due on myCourses by 11:30 PM."},
+    {"name": "Quiz (ML in production interview questions)", "type": "quiz", "date_start": "2026-11-20", "date_end": "2026-11-20", "time": null, "weight": 10, "flag": null, "note": null},
+    {"name": "Final Group Project presentation", "type": "presentation", "date_start": "2026-12-04", "date_end": "2026-12-04", "time": "23:30", "weight": 20, "flag": null, "note": "Week 7 - Final project presentations, 15 minutes per group. Term start date not given, so the week can't be dated."},
+    {"name": "Final Group Project submission (code + report)", "type": "project", "date_start": "2026-12-04", "date_end": "2026-12-04", "time": "23:30", "weight": 40, "flag": null, "note": "Group project submission Dec 4. Due on myCourses by 11:30 PM."},
+    {"name": "Class Participation", "type": "participation", "date_start": null, "date_end": null, "time": null, "weight": 15, "flag": null, "note": "Includes cold calls."}
+  ],
+
+  "notes": "DRAFT from PDF text, check against the PDF. The grading table is jumbled in the extracted text: weights matched as Assignment 15, Project 60 (presentation 20 + submission 40), Quiz 10, Participation 15. The text says 'three individual assignments' but the table lists one. No class times, instructor or credits found in the text. Term from the file name 'Fall26'."
+}
