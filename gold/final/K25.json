@@ -1,0 +1,21 @@
+{
+  "syllabus_id": "K25",
+  "course": {"code": "COMM 394", "title": "Environment, Society and Government", "credits": 3, "university": "UBC"},
+  "term": {"name": "2024W1", "year": 2024, "year_inferred": false, "start_date": "2024-09-03", "end_date": "2024-12-06", "date_format": "mdy"},
+  "meetings": [
+    {"type": "lecture", "days": ["Tue", "Thu"], "start_time": "08:00", "end_time": "09:30", "location": "HA 345"},
+    {"type": "lecture", "days": ["Tue", "Thu"], "start_time": "09:30", "end_time": "11:00", "location": "HA 345"},
+    {"type": "lecture", "days": ["Tue", "Thu"], "start_time": "15:30", "end_time": "17:00", "location": "HA 345"}
+  ],
+  "people": [
+    {"role": "instructor", "name": "Steven Minns", "email": "steven.minns@sauder.ubc.ca", "office": "HA270", "office_hours": "Tuesdays 14.00-15.00"}
+  ],
+  "deliverables": [
+    {"name": "Current affairs presentation", "type": "presentation", "date_start": null, "date_end": null, "time": null, "weight": 10, "flag": null, "note": "2-3 minute presentation in a pair or group of three. Presentations start the week of Sep 16, student's date not given."},
+    {"name": "Debate", "type": "presentation", "date_start": "2024-11-19", "date_end": "2024-12-05", "time": null, "weight": 20, "flag": null, "note": "Team of about four, one-hour debate. Topics chosen by lottery. Debates 1-6 are Nov 19, 21, 26, 28 and Dec 3, 5."},
+    {"name": "Midterm exam", "type": "exam", "date_start": "2024-10-22", "date_end": "2024-10-22", "time": "19:00", "weight": 20, "flag": null, "note": "7.00-8.20pm."},
+    {"name": "Final exam", "type": "exam", "date_start": null, "date_end": null, "time": null, "weight": 40, "flag": null, "note": "Cumulative."},
+    {"name": "Class participation", "type": "participation", "date_start": null, "date_end": null, "time": null, "weight": 10, "flag": null, "note": "Based on attendance (iClicker Cloud), conduct and quality of contributions."}
+  ],
+  "notes": "Sections 105, 106 and 109 meet at 08:00, 09:30 and 15:30. Final exam date not given."
+}
