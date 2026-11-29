@@ -1,0 +1,150 @@
+{
+  "syllabus_id": "D2",
+  "course": {
+    "code": "CCOM315",
+    "title": "Writing the internet",
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Winter",
+    "year": "2022",
+    "year_inferred": false,
+    "start_date": "2022-01-05",
+    "end_date": "2022-04-06",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Wed"
+      ],
+      "start_time": "14:35",
+      "end_time": "17:25",
+      "location": "McLennan-Redpath Library, Main Floor, Room #02"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Dr. Eric Powell",
+      "email": "eric.powell@mcgill.ca",
+      "office": "https://mcgill.zoom.us/j/2813793284",
+      "office_hours": "By Appointment"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Twitter Bio",
+      "type": "assignment",
+      "date_start": "2022-01-16",
+      "date_end": "2022-01-16",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Video Introduction",
+      "type": "assignment",
+      "date_start": "2022-01-23",
+      "date_end": "2022-01-23",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "WordPress “About” Page",
+      "type": "assignment",
+      "date_start": "2022-02-06",
+      "date_end": "2022-02-06",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Blog Post #1 (How-to)",
+      "type": "assignment",
+      "date_start": "2022-02-13",
+      "date_end": "2022-02-13",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Blog Post #2 (Review)",
+      "type": "assignment",
+      "date_start": "2022-02-20",
+      "date_end": "2022-02-20",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Blog Post #3 (Backgrounder)",
+      "type": "assignment",
+      "date_start": "2022-03-13",
+      "date_end": "2022-03-13",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Blog Post #4 (Open Letter)",
+      "type": "assignment",
+      "date_start": "2022-03-20",
+      "date_end": "2022-03-20",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Wikipedia Challenge",
+      "type": "assignment",
+      "date_start": "2022-04-03",
+      "date_end": "2022-04-03",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "WordPress Final Portfolio (includes Action Plan + Reflection Video)",
+      "type": "assignment",
+      "date_start": "2022-04-14",
+      "date_end": "2022-04-14",
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Engagement Assessment",
+      "type": "assignment",
+      "date_start": "2022-04-14",
+      "date_end": "2022-04-14",
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Peer Group Interaction Assessment",
+      "type": "assignment",
+      "date_start": "2022-04-14",
+      "date_end": "2022-04-14",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}
