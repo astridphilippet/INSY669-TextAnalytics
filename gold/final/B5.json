@@ -1,0 +1,22 @@
+{
+  "syllabus_id": "B5",
+  "course": {"code": "NUTR 344", "title": "Clinical Nutrition I", "credits": 4, "university": "McGill"},
+  "term": {"name": "Winter 2019", "year": 2019, "year_inferred": false, "start_date": null, "end_date": null, "date_format": "mdy"},
+  "meetings": [
+    {"type": "lecture", "days": ["Tue"], "start_time": "14:35", "end_time": "17:00", "location": "R2-045"},
+    {"type": "lecture", "days": ["Thu"], "start_time": "15:05", "end_time": "17:25", "location": "R2-045"}
+  ],
+  "people": [
+    {"role": "instructor", "name": "Dr. Stéphanie Chevalier", "email": "stephanie.chevalier@mcgill.ca", "office": "MS2-043", "office_hours": "Tuesdays and Thursdays 12h30-14h00 by appointment and after class on a drop-in basis until 18h00"},
+    {"role": "TA", "name": "Nathalie Gharibeh", "email": "nathalie.gharibeh@mail.mcgill.ca", "office": null, "office_hours": null},
+    {"role": "TA", "name": "Marissa Lawson", "email": "marissa.lawson@mail.mcgill.ca", "office": null, "office_hours": null},
+    {"role": "TA", "name": "Maryam Razaghi", "email": "maryam.razaghi@mail.mcgill.ca", "office": null, "office_hours": null}
+  ],
+  "deliverables": [
+    {"name": "Midterm exam 1", "type": "exam", "date_start": null, "date_end": null, "time": null, "weight": 20, "flag": null, "note": "2.5 hours"},
+    {"name": "Midterm exam 2", "type": "exam", "date_start": null, "date_end": null, "time": null, "weight": 30, "flag": null, "note": "2.5 hours"},
+    {"name": "Quiz (meal plan)", "type": "exam", "date_start": null, "date_end": null, "time": null, "weight": 5, "flag": null, "note": null},
+    {"name": "Final exam", "type": "exam", "date_start": null, "date_end": null, "time": null, "weight": 45, "flag": null, "note": "3 hours. A passing grade on the final is required to pass the course."}
+  ],
+  "notes": "No exam or quiz dates are given. TA office hours and location are TBA. The diet assessment quiz and case studies posted on MyCourses are ungraded practice."
+}
