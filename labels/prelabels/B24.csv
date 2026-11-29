@@ -1,0 +1,123 @@
+block_id,text,llm_label,label,notes
+B24_0001,"Accounting, Volume 1 for McGill University 1e",reading,,
+B24_0002,"Author(s): PLS, .",reading,,
+B24_0003,Textbook ISBN-13: 9781323596166,reading,,
+B24_0004,The course codes are available at the MCSS Bookstore (Digital book),reading,,
+B24_0005,The MCSS Bookstore also has an optional written version of the first half of the,reading,,
+B24_0006,digital book. The E-book will be used greatly for problems in class. Although,reading,,
+B24_0007,"content will be similar in any accounting text(accounting is accounting), students",reading,,
+B24_0008,are strongly urged to obtain a digital copy. Also please feel encouraged to bring,other,,
+B24_0009,your laptops or to share a laptop in class.,other,,
+B24_0010,Course Outline,other,,
+B24_0011,Winter 2017,other,,
+B24_0012,Accounting and Cost Control,other,,
+B24_0013,NUTR-343-001 (3 Credits),other,,
+B24_0014,"Instructor: Steven Landry, MBA, CFA",contact information,,
+B24_0015,Phone: [PHONE] ext 5060,contact information,,
+B24_0016,Email: [EMAIL],contact information,,
+B24_0017,Office: MS2-045 (M 17:25-18:25 and by appointment),contact information,,
+B24_0018,Course Schedule: Monday 14:35-17:25 Raymond Building 2-046,course schedule,,
+B24_0019,Course Overview:,other,,
+B24_0020,An introduction to the basic principles and concepts of responsibility accounting and cost,other,,
+B24_0021,"control, analysis and utilization of financial statements and control system data for",other,,
+B24_0022,decision making.,other,,
+B24_0023,Learning Outcomes:,other,,
+B24_0024,● To familiarize the student with the basics of financial accounting and cost,other,,
+B24_0025,accounting.,other,,
+B24_0026,● To develop the abilities of students to understand and implement the common,other,,
+B24_0027,actions of financial accounting operations,other,,
+B24_0028,● To provide students with the ability to learn new tools in decision making from the,other,,
+B24_0029,management accounting side.,other,,
+B24_0030,● To perform and to operate at the basic level of accounting operations,other,,
+B24_0031,Instructional Method:,other,,
+B24_0032,"Exercises, discussions, case studies, and lectures are part of the teaching methodology",other,,
+B24_0033,for this course. Students are required to read the suggested material before class in,other,,
+B24_0034,order to fully participate in the class discussions. Class time will be devoted to review,other,,
+B24_0035,"and discussion of the textbook content, supplementary material/videos, and the review",other,,
+B24_0036,student work.,other,,
+B24_0037,Required Course Materials:,other,,
+B24_0038,NUTR 343,other,,
+B24_0039,Course Content:,other,,
+B24_0041,"LECTURE
+WEEK | TOPIC | Reference chapter(s)",course schedule,,
+B24_0042,"1
+2 | Jan 9th
+Jan 16th | Accounting concepts
+Accounting equation
+Overview of financial Statements
+Recording Business transactions
+Adjusting entries
+Correcting mistakes
+Closing entries
+Classification of assets | Chapter 1,2
+Chapter 2(continued),3,4",course schedule,,
+B24_0043,"3 | Jan 23th | Merchandise accounting
+Inventory measurement | Chapter 5,6",course schedule,,
+B24_0044,"4 | Jan 30th | Cash
+Petty Cash
+Receivables
+Allowance for Uncollectibles | Chapter 7 & notes",course schedule,,
+B24_0045,"Capital Assets
+Payroll | Chapter 8 & notes",course schedule,,
+B24_0046,5 | Feb 6th | Accounting cycle case 1 (in class),course schedule,,
+B24_0047,6 | Feb 13th | Catch-up Review,course schedule,,
+B24_0048,"7 | Feb 20th | MIDTERM: 3 hours (only covered material
+on financial accounting) | Location Ballroom during class
+time",course schedule,,
+B24_0049,"8 | March 6th | Midterm review
+Payroll
+Job Costing
+(No class Feb 27th for study break) | Chapter 8, 9, 10",course schedule,,
+B24_0050,"9 | March
+13th | Job Costing
+Cost-Value-Profit Analysis | Chapter 9, 10(modified)
+Special notes (NOT IN BOOK!)",course schedule,,
+B24_0051,"10 | March
+20th | Cost-Value-Profit Analysis
+Budgets & Decision-Making | Chapter 11, 12, 13",course schedule,,
+B24_0052,"11 | March
+27th | Case 2 (in class)
+Catch-up/Decision-Making/review
+Decision-Making(Perspective)",course schedule,,
+B24_0053,"12
+13 | April 3rd
+April 10th",course schedule,,
+B24_0054,Final Exam: CUMULATIVE MATERIAL ON FINAL EXAM,exam,,
+B24_0055,MIDTERM: 3 hours (only covered material,exam,,
+B24_0056,on financial accounting),exam,,
+B24_0057,Evaluation:,other,,
+B24_0058,Midterm Exam (in class week 7) 30%,exam,,
+B24_0060,Cases (Two hands-on application cases) 20%,assignment,,
+B24_0061,Final Exam (Exam period-cumulative) 50%,exam,,
+B24_0062,100%,other,,
+B24_0063,"Homework: Although specific problems will be done in class, students are encouraged",assignment,,
+B24_0064,to complete additional problems as they see appropriate to their comprehension level.,assignment,,
+B24_0065,Case: Students will be asked to complete assignments that will incorporate a simulation,assignment,,
+B24_0066,of events that will parallel what students should have learnt in class. The assignments,assignment,,
+B24_0067,give students the opportunity to apply what they learnt in a comprehensive fashion.,assignment,,
+B24_0068,Exams: The midterm will be held during class time. The final exam will be held during,policy,,
+B24_0069,the final exam period. There will be no make-up exams for students who miss the,policy,,
+B24_0070,midterm or final.,policy,,
+B24_0071,Practice Problems: Numerous problems will be done in class in an attempt to tie,assignment,,
+B24_0072,theory and practice together. Students are welcomed to bring their laptops to class.,other,,
+B24_0073,Class Structure: It is important to attend classes. The class is composed of lectures,policy,,
+B24_0074,"and class discussion of examples or practice-problems to highlight key concepts, or",policy,,
+B24_0075,clarify areas of difficulty.,policy,,
+B24_0076,McGill Policy Statements:,policy,,
+B24_0077,"In accord with McGill University’s Charter of Students’ Rights, students in this course",policy,,
+B24_0078,have the right to submit in English or in French any written work that is to be graded.,policy,,
+B24_0079,This does not apply to courses in which acquiring proficiency in a language is one of the,policy,,
+B24_0080,objectives.,policy,,
+B24_0081,"Conformément à la Charte des droits de l’étudiant de l’Université McGill, chaque",policy,,
+B24_0082,étudiant a le droit de soumettre en français ou en anglais tout travail écrit devant être,policy,,
+B24_0083,noté (sauf dans le cas des cours dont l’un des objets est la maîtrise d’une langue).,policy,,
+B24_0084,"McGill University values academic integrity. Therefore, all students must understand the",policy,,
+B24_0085,"meaning and consequences of cheating, plagiarism and other academic offences under",policy,,
+B24_0086,the Code of Student Conduct and Disciplinary Procedures” (see,policy,,
+B24_0087,www.mcgill.ca/students/srr/honest/ for more information).,policy,,
+B24_0088,L'université McGill attache une haute importance à l’honnêteté académique. Il incombe,policy,,
+B24_0089,"par conséquent à tous les étudiants de comprendre ce que l'on entend par tricherie,",policy,,
+B24_0090,"plagiat et autres infractions académiques, ainsi que les conséquences que peuvent avoir",policy,,
+B24_0091,"de telles actions, selon le Code de conduite de l'étudiant et des procédures disciplinaires",policy,,
+B24_0092,"(pour de plus amples renseignements, veuillez consulter le site",policy,,
+B24_0093,www.mcgill.ca/students/srr/honest/).,policy,,

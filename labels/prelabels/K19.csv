@@ -1,0 +1,595 @@
+block_id,text,llm_label,label,notes
+K19_0001,ITA 100Y1Y 20245 Lec 5101 and Lec 5102,other,,
+K19_0002,Italian Language for Beginners,other,,
+K19_0003,"Monday, 6:00 pm – 9:00 pm, ONLINE",other,,
+K19_0004,Summer 2024,other,,
+K19_0005,We are on Indigenous Land,other,,
+K19_0006,"We acknowledge the land on which the University of Toronto operates. For thousands of years, it",other,,
+K19_0007,"has been the traditional land of the Huron-Wendat, the Seneca, and most recently, the",other,,
+K19_0008,"Mississaugas of the Credit River. Today, this meeting place is still home to many Indigenous",other,,
+K19_0009,"people from across Turtle Island, and we are grateful to have the opportunity to work on this land.",other,,
+K19_0010,Description of course,other,,
+K19_0011,An introduction to the main elements of the,other,,
+K19_0012,Italian language. The development of,other,,
+K19_0013,"speaking, reading, and writing skills.",other,,
+K19_0014,Introduction to Italian culture and texts.,other,,
+K19_0015,Note: A questionnaire on students’ knowledge,other,,
+K19_0016,of and background in Italian will be,other,,
+K19_0017,administered shortly before or during the first,other,,
+K19_0018,class.,other,,
+K19_0019,Exclusion: Grade 11/12 Italian (U or M level),other,,
+K19_0020,or previous experience in instruction in Italian.,other,,
+K19_0021,This course follows the flipped-classroom,other,,
+K19_0022,model. You will be completing some,other,,
+K19_0023,asynchronous activities (which will include,other,,
+K19_0024,videos and short surveys) before attending the,other,,
+K19_0025,six synchronous weekly hours.,other,,
+K19_0026,"Fontana di Trevi (Trevi Fountain), Rome ãMLMosco",other,,
+K19_0027,Weekly Lessons Structure:,other,,
+K19_0028,Response Surveys on On Monday and,assignment,,
+K19_0029,"Quercus, done on your own Wednesday, a dynamic",assignment,,
+K19_0030,time and due on Sundays and interactive three (3),assignment,,
+K19_0031,"and Tuesdays at 8:00 pm., hour lesson.",assignment,,
+K19_0032,except for week 2 (see,assignment,,
+K19_0033,weekly program below),assignment,,
+K19_0035,Section | Time | Instructor | E-mail,other,,
+K19_0036,"LEC
+5101 | M 6-9
+online | Dr. Maria-Laura Mosco | [EMAIL]",contact information,,
+K19_0037,(Course Coordinator),contact information,,
+K19_0038,LEC | M 6-9 | Sylvia Gaspari | [EMAIL],contact information,,
+K19_0039,5102 | online,contact information,,
+K19_0040,LEC,other,,
+K19_0041,5101,other,,
+K19_0042,M 6-9,other,,
+K19_0043,online,other,,
+K19_0044,This course is for true beginners only. If you have some basic,other,,
+K19_0045,"knowledge of Italian or have studied it in the past, you must contact your",other,,
+K19_0046,"instructor as soon as possible. Also, you will be asked to complete a",other,,
+K19_0047,survey in Quercus.,other,,
+K19_0048,TEACHING TEAM,other,,
+K19_0049,(Zoom Class Links and Individual instructor’s office hours to be announced in class and,contact information,,
+K19_0050,posted in Quercus),contact information,,
+K19_0051,Course objectives,other,,
+K19_0052,This is a large course divided into small sections in order to foster an environment that allows,other,,
+K19_0053,"for frequent language production on the students’ part. Therefore, lessons are interactive and",other,,
+K19_0054,dynamic. This is not just a language course: it includes components to enhance your familiarity,other,,
+K19_0055,with the culture of the Italian-speaking world and it is intended to be your first step into a vast,other,,
+K19_0056,"universe of art, literature, design, and much more!",other,,
+K19_0057,In this course you will:,other,,
+K19_0058,1. learn basic morphological and syntactical structures in Italian,other,,
+K19_0059,"2. develop speaking, listening, reading, and writing skills in Italian",other,,
+K19_0060,3. learn to express your own ideas and interact with others in Italian,other,,
+K19_0061,4. familiarize yourselves with the most frequently used vocabulary in Italian,other,,
+K19_0062,5. learn aspects of Italian culture,other,,
+K19_0064,Academic Integrity – READ CAREFULLY,policy,,
+K19_0065,This course policy is designed to promote your learning and intellectual development and to,policy,,
+K19_0066,help you reach course learning outcomes. Teaching Assistants and Course Instructors are to report,policy,,
+K19_0067,all instances of suspected academic misconduct to the Chair of the Department and to the Office,policy,,
+K19_0068,of the Dean.,policy,,
+K19_0069,"This course adheres to the policies and procedure of the Code of Behaviour on Academic Matters,",policy,,
+K19_0070,"found here: http://uoft.me/CodeofBehaviour, which outlines the behaviours that constitute",policy,,
+K19_0071,"academic misconduct, the processes for addressing academic offences, and the penalties that may",policy,,
+K19_0072,be imposed. Students are expected to be familiar with the contents of this document.,policy,,
+K19_0073,"In particular, concerning generative artificial intelligence, please note:",policy,,
+K19_0074,"• The use of generative artificial intelligence tools or apps for assignments in this course,",policy,,
+K19_0075,"including tools like ChatGPT and other AI writing or coding assistants, is prohibited.",policy,,
+K19_0076,"• Students may not copy or paraphrase from any generative artificial intelligence applications,",policy,,
+K19_0077,"including ChatGPT and other AI writing and coding assistants, for the purpose of completing",policy,,
+K19_0078,assignments in this course.,policy,,
+K19_0079,"• The knowing use of generative artificial intelligence tools, including ChatGPT and other AI",policy,,
+K19_0080,"writing and coding assistants, for the completion of, or to support the completion of, an",policy,,
+K19_0081,"examination, term test, assignment, or any other form of academic assessment, may be",policy,,
+K19_0082,considered an academic offense in this course.,policy,,
+K19_0083,"For more info, see Using ChatGPT or other generative AI tool on a marked assessment",policy,,
+K19_0084,Among other serious offences is:,policy,,
+K19_0085,• Using others’ ideas or words without appropriate acknowledgement.,policy,,
+K19_0086,• Submitting your work in more than one course without permission.,policy,,
+K19_0087,• Making up sources or facts.,policy,,
+K19_0088,"• Obtaining or providing unauthorized assistance on any assignment (for example, individual work",policy,,
+K19_0089,is not to be carried out as group work).,policy,,
+K19_0090,• Using online translation tools.,policy,,
+K19_0091,"• Using an unauthorized aid, such as a phone, smart watch, during class assignments, mideterms",policy,,
+K19_0092,and final exam,policy,,
+K19_0093,• Misrepresenting your identity.,policy,,
+K19_0094,"• Falsifying any institutional documentation or form, such as a doctor’s note.",policy,,
+K19_0095,Your Instructor and the Course Coordinator are here to help you ensure you work within the,policy,,
+K19_0096,guidelines of academic integrity. You can reach out to course staff if you need extra help. You,policy,,
+K19_0097,may also contact a Writing Centre (www.writing.utoronto.ca) or the Academic Success Centre,policy,,
+K19_0098,(www.asc.utoronto.ca),policy,,
+K19_0100,Textbook | ISBN | Cost,reading,,
+K19_0101,Textbook With 24 Month Access,reading,,
+K19_0102,Online,reading,,
+K19_0103,"Sentieri 4e SSPlus (v) + wSAM (24
+M)
+Virtual textbook with 24 month
+access, including to companion
+website (VHL) | 9781543389487 | $192.50",reading,,
+K19_0104,"Sentieri 4e SE(LL) + SSPlus(v) +
+wSAM (24M)
+Loose leaf textbook + Virtual
+textbook with 24 month access,
+including to companion website
+(VHL) | 9781543394856 | $232.50",reading,,
+K19_0105,Textbook With 12 Month Access,reading,,
+K19_0106,"Sentieri 4e SSPlus(v) +
+wSAM(12M)
+Virtual textbook with 12 month
+access, including to companion
+website (VHL) | Sentieri 4e SSPlus(v) + | 9781543389463 | $172.50",reading,,
+K19_0107,wSAM(12M),reading,,
+K19_0108,"Sentieri 4e SE(LL) + SSPlus(v) +
+wSAM (12M)
+Loose leaf textbook + Virtual
+textbook, with 24 month access,
+including to companion website
+(VHL) | 9781543390698 | $204.50",reading,,
+K19_0109,Sentieri 4e SE(LL) + SSPlus(v) +,reading,,
+K19_0110,wSAM (24M),reading,,
+K19_0111,wSAM (12M),reading,,
+K19_0112,Textbook,reading,,
+K19_0113,"Cozzarelli, Julia M. Sentieri. Vista Higher Learning, 2024, 4th edition. This textbook comes with",reading,,
+K19_0114,an internet access code for the text which you will require for ancillary materials.,reading,,
+K19_0115,Please buy only the bundles we put together for you at a discounted price. Hard and digital copies,reading,,
+K19_0116,are available through the University of Toronto Bookstore platform:,reading,,
+K19_0117,https://www.uoftbookstore.com/adoption-search-results?ccid=179996›1&itemid=201116,reading,,
+K19_0118,Please note: This textbook is also used for ITA 250 – Italian Intermediate,reading,,
+K19_0120,"Participation
+You are expected to attend each class in full and to be attentive, respectful, and
+participate actively in group activities. You are also expected to prepare for class by
+completing the asynchronous section of the course online in Quercus. Any unjustified
+absences will constitute a participation grade of 0 for that particular class. | 10%",participation,,
+K19_0121,"Attendance
+Attendance is taken at each class in order to encourage students to attend classes and
+therefore derive the greatest benefits from the course. Credit will be given for
+attending full classes, not a fraction of a class.
+Cameras will have to be ON during synchronous portions of the course. | 5%",participation,,
+K19_0122,"Midterm & Final Exam*
+These may contain grammatical, vocabulary, composition, and aural tasks. The
+midterm is 50-60 minutes long and will take place in class. The exam will be 2 hours
+long and will take place during the final exam period (August 15 – 23, 2024), online. | 30%
+Midterm: 10%
+Final: 20%",exam,,
+K19_0123,"Online Exercise Lab (on the VHL Sentieri platform)
+Exercises are assigned with ample notice and will help you review and practice new
+grammar and vocabulary. To derive the maximum benefit from the online exercises,
+students are encouraged to complete these by the deadline. | 8%",assignment,,
+K19_0124,"2 Written Compositions*
+Topics will be announced as we progress through the course, one week before the
+deadline. These will take the form of short written compositions, allowing you to
+practice writing in Italian, and engage with the material in a thoughtful way. You will
+submit your compositions in Quercus by the deadline. Please note: the instructors
+reserve the right to request an online meeting with students should they wish to ask
+questions and clarifications on these assignments. | 5%
+Refl.1: 2%
+Refl. 2: 3%",assignment,,
+K19_0125,"2 Synchronous Oral Check-Ins*
+These are private or small group conversations with the instructor (10 minutes) during
+class time in the last days of each term. The Check-Ins serve as low-pressure and
+encouraging opportunities for you to practice and demonstrate understanding of and
+competency with Italian pronunciation, common context-appropriate vocabulary, and
+grammatical constructions learnt up to that point. | 20%
+Oral 1: 8%
+Oral 2: 12%",presentation,,
+K19_0126,"Language Fluency Videos*
+During class time, students will be encouraged to practice reading and speaking,
+focusing specifically on pronunciation and enunciation. By the end of each term, they
+will be asked to produce a 60-second video of themselves reading specific passages. | 7%
+(3.5%x2)",presentation,,
+K19_0127,"Response Surveys (Verifica & Sintesi)
+You will be asked to complete and submit a number of response surveys, mainly to
+the video lectures posted on Quercus (there may be others). These will be graded (a
+combination of automatic-graded and instructor-graded exercises). It is important that
+students complete view the videos and complete the surveys before they come to class
+so that, together with the instructor, they can build on those notions. For this reason,
+the surveys are due on Sundays at 8 pm for all sections of ITA100Y1Y 20245, and
+no lates will be accepted under any circumstances. | 15%",assignment,,
+K19_0128,Method of Evaluation,other,,
+K19_0129,no lates will be accepted under any circumstances.,policy,,
+K19_0130,"*Evaluation criteria, detailed instructions, and/or evaluation rubric will be provided separately.",other,,
+K19_0132,"Effective September 2023, the University has updated the guidelines for declaring absences in",policy,,
+K19_0133,"ACORN. Following this, Arts & Science has created a webpage that provides an overview of",policy,,
+K19_0134,"policies and processes for A&S student absences, incorporating the new University guidelines.",policy,,
+K19_0135,Students may use the ACORN Absence Declaration Tool to declare an absence once per academic,policy,,
+K19_0136,term (e.g. the fall term) for a maximum period of 7 consecutive calendar days. The ACORN,policy,,
+K19_0137,Absence Declaration Tool cannot be used to seek academic consideration for any matters that,policy,,
+K19_0138,requires a petition such as missing a final exam.,policy,,
+K19_0139,2 Written Compositions,assignment,,
+K19_0140,Please note: These assignments will be done at home. As topics will be announced as we progress,assignment,,
+K19_0141,"through the course, one week before the deadline, students will have ample time to prepare. You",assignment,,
+K19_0142,will submit your compositions in Quercus by the deadline. The assignments must demonstrate,assignment,,
+K19_0143,your ability to write in Italian so you must be the sole author of the composition. Assignments,assignment,,
+K19_0144,cannot be prepare using any external assistance and use of generative artificial intelligence tools,assignment,,
+K19_0145,is prohibited. The instructors reserve the right to request an online meeting with students should,assignment,,
+K19_0146,they wish to ask any type of clarification on the content and form of these assignments.,assignment,,
+K19_0147,Late policy,policy,,
+K19_0148,"10% per day, including Saturdays and Sundays, unless under special arrangements and",policy,,
+K19_0149,circumstances.,policy,,
+K19_0150,Missed In-class Assignments,policy,,
+K19_0151,"quiz or an assignment. If you missed your test for very legitimate, certifiable reasons (such as a",policy,,
+K19_0152,"medical issue), we may arrange a make-up assignment/quiz, or redistribute your grade. If",policy,,
+K19_0153,"notification of a missed assignment is given late, this may not be possible at all. The Course",policy,,
+K19_0154,Coordinator and the Instructor will make a decision based on the circumstances.,policy,,
+K19_0155,Attendance and Participation,participation,,
+K19_0156,• Attendance is taken at each class in order to encourage students to attend classes and therefore,participation,,
+K19_0157,derive the greatest benefits from the course. Attendance will also be taken during the third and,participation,,
+K19_0158,"final hour of class, usually dedicated to oral practice/conversation/readings. Credit will be",participation,,
+K19_0159,"given for attending full classes, not a fraction of a class.",participation,,
+K19_0160,• Participation in class is of the utmost importance. Please consider this fact: the portion of the,participation,,
+K19_0161,final mark alloted to attendance and participation is higher than any single assignment!,participation,,
+K19_0162,• A significant percentage (15%) of the final mark is allotted to attendance and class participation,participation,,
+K19_0163,because in a language class a significant portion of the work is done in class. Students cannot,participation,,
+K19_0164,"participate if they are not in class. On the other hand, simply being present and not contributing",participation,,
+K19_0165,to the class will not be enough to achieve full marks.,participation,,
+K19_0166,"• Students are expected to participate fully to the class, whether we are taking up homework or",participation,,
+K19_0167,reading or engaging in any other activity. Participation marks are awarded for active attention,participation,,
+K19_0168,"and constructive class interaction, for clear evidence of familiarity with assigned material, and",participation,,
+K19_0169,for focused attention and participation on in-class assignments and activities.,participation,,
+K19_0170,• Instructors will take note of who participates actively at every and each class. The participation,participation,,
+K19_0171,mark at the end of the year will be calculated on the basis of those notes.,participation,,
+K19_0173,"• If a series of absences is justified by a legitimate reason, then the Course Coordinator and the",participation,,
+K19_0174,"Instructor will consider adding that portion of the participation mark to another assignment, as",participation,,
+K19_0175,appropriate.,participation,,
+K19_0176,Accessibility and Accommodations,other,,
+K19_0177,"The University of Toronto is committed to accessibility. If you require accommodations, or have",policy,,
+K19_0178,"any accessibility concerns about the course, the classroom or course materials, please contact",policy,,
+K19_0179,Accessibility Services as soon as possible: http://studentlife.utoronto.ca/accessibility.,policy,,
+K19_0180,E-mail,other,,
+K19_0181,"Please, only use your University e-mail address to contact your Instructor. Other e-mails may be",policy,,
+K19_0182,ignored or end up in junk files. Your Instructor is committed to answering e-mails within 24 hours,policy,,
+K19_0183,during the week. It is better to use e-mail for questions or concerns that require short answers and,policy,,
+K19_0184,"to see your Instructor during office hours (or book an appointment, if necessary) for longer",policy,,
+K19_0185,conversations or explanations.,policy,,
+K19_0186,Health and Wellness,other,,
+K19_0187,The University of Toronto offers a wide range of services that may be of assistance to you. You,other,,
+K19_0188,are encouraged to seek out these services if you need them.,other,,
+K19_0189,On campus: your College Registrar’s Office or Dean of Students Office;,other,,
+K19_0190,Student Life http://www.studentlife.utoronto.ca,other,,
+K19_0191,Health and wellness Centre http://www.studentlife.utoronto.ca/hwc,other,,
+K19_0192,"Off-campus: Good2Talk, a post-secondary 24/7 helpline: 1-[PHONE]",other,,
+K19_0193,Equity and Diversity,other,,
+K19_0194,We are committed to creating an environment where everyone feels welcome and included.,other,,
+K19_0195,Everyone will be respected and valued. Behaviour that undermines the dignity of any individual,other,,
+K19_0196,of our learning community will not be tolerated. We acknowledge that there are systemic issues,other,,
+K19_0197,"that inform students’ experiences in the classroom and in the University, and we are committed to",other,,
+K19_0198,addressing them and working to bring about positive change.,other,,
+K19_0199,Copyright and Privacy,other,,
+K19_0200,Asynchronous materials will be available for at least 72 hours before the synchronous portion of,policy,,
+K19_0201,the course and will be accessible for the rest of the semester. These recordings are the intellectual,policy,,
+K19_0202,property of your Instructors. The synchronous portion of the course will not be recorded.,policy,,
+K19_0203,Students may not record any portion of a lecture without the prior and explicit written permission,policy,,
+K19_0204,of the course Instructor. Provostial guidelines on the Appropriate Use of Information and,policy,,
+K19_0205,Communication Technology (https://www.provost.utoronto.ca/planning-policy/information-,policy,,
+K19_0206,communication-technology-appropriate-use/) state that “the unauthorized use of any form of,policy,,
+K19_0207,"device to audiotape, photograph, video-record or otherwise reproduce lectures, course notes or",policy,,
+K19_0208,teaching materials provided by Instructors is covered by the Canadian Copyright Act and is,policy,,
+K19_0210,prohibited. Students must obtain prior written consent to such recording. In the case of private use,policy,,
+K19_0211,"by students with disabilities, the Instructor’s consent must not be unreasonably withheld.”",policy,,
+K19_0212,"Students may not take screenshots of class chats, class discussion board entries or any other",policy,,
+K19_0213,course content without the prior and explicit permission of the Instructor. Taking screenshots,policy,,
+K19_0214,"of class chats, discussion board entries or other class content and distributing them via the Internet",policy,,
+K19_0215,"using social media such as Facebook, peer-to-peer filesharing such as One Drive or Dropbox, or",policy,,
+K19_0216,other distribution channels may be considered a violation of privacy and of intellectual property,policy,,
+K19_0217,rights. Students violating this agreement will be subject to disciplinary actions under the Code of,policy,,
+K19_0218,"Student Conduct. In accordance with the Accessibility for Ontarians with Disabilities Act, 2005,",policy,,
+K19_0219,persons who have special needs will be accommodated.,policy,,
+K19_0221,"Week
+number | Dates | Testo
+Contesti/Pronuncia
+& Ortografia | Strutture
+grammaticali | Homework
+Assignments | Attività Orali
+a scelta:
+Fotoromanzo
+Cultura
+Ricapitolando",course schedule,,
+K19_0222,"Week 0 | May 6
+and
+May 8 | Cap. 1A pp. 2-5
+Come va?
+Cap.1B pp. 20-23.
+A scuola | Cap.1A pp.10-
+15
+1A1. Nouns
+1A2. Articles
+1A3. Numbers
+0-100
+Cap.1B pp.28-
+37
+1B1 Subject
+pronouns and
+the verb essere
+1B2 Adjective
+Agreement | VHL | p.8, Baci
+dall’Italia
+p.9,
+Buongiorno,
+Professoressa
+p.4, #6, 8
+p.18, #3
+p.26,
+All’università
+p.22, #6
+p.40, #1, 6
+p.42, Dove si
+parla italiano
+p.43, Dal
+latino all’i-
+taliano
+p.41, #7",course schedule,,
+K19_0223,"Week 1 | May 13
+and
+May 15 | Cap. 2A pp. 50-53
+I passatempi | 1B3 Telling
+time and days
+of the week
+Cap. 2A
+pp.58-64
+2A1 Regular –
+are verbs
+2A2 Irregular
+verbs andare /
+dare / fare /
+stare | VHL | p.56,
+Giochiamo a
+pallone
+p.52, #5
+p.66, #4",course schedule,,
+K19_0224,ITA100Y Tentative Weekly Program Outline,other,,
+K19_0225,First Term,other,,
+K19_0227,"Week 2
+Note:
+Monday,
+May 20
+Victoria
+Day - NO
+CLASS.
+Quercus
+deadline
+moved to
+Tuesday,
+May 21, 8
+pm | May
+22 | Cap. 2B pp.68-71
+Che tempo fa
+oggi? | Cap. 2B pp.76-
+87
+Cap. 2B pp.76-
+87
+2B1 The verb
+avere
+2B2 Regular –
+ere verbs &
+piacere | p. 75, Tanti
+auguri!
+p.70, #5
+p.88, #4
+p.89, #7
+p. 90, Roma",course schedule,,
+K19_0228,"Week 3 | May
+27 and
+May
+29 | Cap. 3A pp.98-101
+La famiglia di
+Alessia Bianchi | 2B3 Numbers
+100+
+Cap.3A
+pp.106-117
+Cap.3A
+pp.106-117
+3A1
+Possessives
+Cap.3A
+pp.106-117
+3A2
+Prepositions | VHL | p. 104, La
+famiglia
+italiana
+p.100, #6
+p.118, #2, 6",course schedule,,
+K19_0229,"Week 4
+June 5:
+Oral Check-
+in 1 in class | June 3
+and
+June 5 | 3A3 Regular -
+ire verbs | VHL | p.126,
+L’amicizia
+p.139, la
+bruschetta
+p.122, #6, 7
+p.136, #3, 7",course schedule,,
+K19_0230,"Week 5
+June 12:
+Midterm
+(50 min.) in
+class.
+Class held
+regularly.
+By June 15:
+Video 1 | June
+10 and
+June
+12 | Cap. 3B pp.120-
+123 Come sono? | Cap. 3B pp.
+106-117
+3B1
+Descriptive
+Adjectives
+3B2
+Interrogatives
+words and
+demonstratives
+adjectives | VHL | p.152, Gli
+italiani e le
+nuove
+tecnologie
+p.153, Gli SMS
+p.148, #4
+p.162, #2, 3
+p.166, #4",course schedule,,
+K19_0232,"June 17
+First Term Classes End
+July 2
+Classes Resume
+Second Term",course schedule,,
+K19_0233,"Week
+number | Dates: | Testo:
+Contesti/Pronunci
+a & Ortografia | Strutture
+grammaticali | Homework
+Assignments | Fotoromanzo
+Cultura
+Ricapitolando",course schedule,,
+K19_0234,"Week 6 | July
+3rd | Cap. 4A pp.146-
+149
+La tecnologia | Cap. 4A
+pp.154-161
+4A1 dovere,
+potere, volere
+4A2 dire,
+uscire, venire | VHL",course schedule,,
+K19_0235,"Week 7
+Compositio
+n 1 to be
+submitted
+by July 12
+@ 11:59 pm
+in Quercus | July 8
+and
+July 10 | Cap. 4B pp.164-
+167
+Facciamo spese | Cap. 4B
+pp.172-179
+4B1 The
+passato
+prossimo with
+avere
+4B2 conoscere
+& sapere | VHL | p.170, Un giro
+per I negozi
+p.183, Tutti a
+teatro
+p.180, #5
+p.181, #7, 8",course schedule,,
+K19_0236,"Week 8 | July 15
+and
+July 17 | Cap. 5A pp.190-
+193
+La spesa | Cap. 5A
+pp.198-209
+5A1 The
+passato
+prossimo with
+essere
+Cap. 5A
+pp.198-209
+5A2 Direct
+Object
+Pronouns | VHL | p.196, Mercato
+o
+supermercato?
+p.197, Che
+aroma!
+p.197, Com’è
+buona la pasta
+p.192, #6, 8
+p.210, #1, 4, 5",course schedule,,
+K19_0238,"Week 9 | July 22
+and
+July 24 | Cap. 5A pp.190-
+193
+La spesa | 5A3 Partitives
+& expressions
+of quantity
+Cap. 5B
+pp.220-227
+5B1 Indirect
+object
+pronouns | VHL | p.218, I pasti in
+famiglia
+p.219, Un dolce
+per ogni festa
+p.214, 5, 6, 7",course schedule,,
+K19_0239,"Week 10 | July 29
+and
+July 31 | Cap. 5B pp. 212-
+215
+A tavola
+Cap. 6A pp. 238-
+241
+La routine del
+mattino | Cap. 5B
+pp.220-227
+5B2 Adverbs
+Cap. 6A
+pp.246-253
+6A1& 6A2
+Reflexive
+verbs &
+Reciprocal
+reflexives and
+reflexives in
+the passato
+prossimo | VHL",course schedule,,
+K19_0240,"Week 11
+August 5
+NO CLASS.
+Compositio
+n 2 to be
+submitted
+by August 9
+@ 11:59 pm
+in Quercus | August
+7 | Cap. 6B pp. 260-
+263
+Dal dottore | Cap. 6B
+pp.268-275
+6B1 and 6B2
+The imperfetto
+Imperfetto vs.
+passato
+prossimo | VHL | p.244, Farsi
+belli la mattina
+p. 240, #4
+p.258, #1, 2, 6",course schedule,,
+K19_0241,"Week 12
+August 13:
+Oral Check
+– in 2
+By August
+14: Video 2 | Augus
+t 12
+and
+Augus
+t 13 | Cap. 7A pp.290-
+293
+A casa | Cap. 7A
+pp.298-309
+7A1 The
+futuro
+semplice
+7A2 Usage of
+the futuro
+semplice | VHL | p.296, Case per
+tutti i gusti
+p.297, Andrea
+Palladio
+p.292, #4,
+5, 6
+p.310, #1,
+3, 4",course schedule,,
+K19_0243,"N.B. Classes end August 12, 2024. However, as per Arts and Science Summer 2024 Calendar, on",course schedule,,
+K19_0244,August 13 ITA 100Y will make up the class missed because of Civic Holiday on August 5. Final,course schedule,,
+K19_0245,"exams will be held August 15 – 23, 2024.",course schedule,,
+K19_0246,l,other,,
+K19_0247,Evaluation Dates Summary,other,,
+K19_0248,Response Surveys: Ongoing with a firm deadline of Sundays by 8:00 pm,participation,,
+K19_0249,"Synchronous Oral Check-Ins: in class, June 5 (# 1) and August 13 (# 2)",presentation,,
+K19_0250,"Midterm: in class, June 12",exam,,
+K19_0251,Language Fluency Videos*: To be submitted by June 15 (Video 1) and August 14 (Video 2),assignment,,
+K19_0252,Compositions: to be submitted in Quercus by July 12 (Comp. 1) and August 9 (Comp. 2),assignment,,
+K19_0253,Online Exercises on the VHL platform: Ongoing - deadlines will be set by instructors and,assignment,,
+K19_0254,appear on your VHL account dashboard for your ITA 100Y1Y 20245 section.,assignment,,
+K19_0255,.,assignment,,

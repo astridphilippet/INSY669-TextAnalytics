@@ -1,0 +1,384 @@
+block_id,text,llm_label,label,notes
+A20_0001,BMK 321,other,,
+A20_0002,Marketing Research,other,,
+A20_0003,Fall 2025,other,,
+A20_0004,INSTRUCTOR AND CONTACT INFORMATION,other,,
+A20_0005,"Instructor: Hamid Shirdastian, PhD E-mail: [EMAIL]",contact information,,
+A20_0006,Phone: (819)822-9600 Ext 2138 Office: H – 215,contact information,,
+A20_0007,Class Time,other,,
+A20_0008,Office Hours: Fri 10:00 – 11:00 AM Wed - Fri 8:30 AM – 10:00 AM,contact information,,
+A20_0009,and,other,,
+A20_0010,"Nicolls, Room 215",other,,
+A20_0011,Location:,other,,
+A20_0012,COURSE DESCRIPTION,other,,
+A20_0013,"In a world swamped with data, making informed business decisions is more crucial than ever.",other,,
+A20_0014,Mastering the art of research is not just an added skill but a necessity for professionals across all,other,,
+A20_0015,industries. Recognizing the right methodologies and adopting sound techniques is imperative to,other,,
+A20_0016,achieve the desired research objectives.,other,,
+A20_0017,This comprehensive course is meticulously designed to equip students with the essential skills and,other,,
+A20_0018,knowledge required to conduct market research like a seasoned professional. From clearly defining,other,,
+A20_0019,"the research objective to conducting secondary and qualitative primary research, developing",other,,
+A20_0020,"surveys, employing appropriate sampling techniques, distributing surveys, analyzing data, and",other,,
+A20_0021,effectively communicating results - this course covers it all.,other,,
+A20_0022,"Each module is structured to provide a deep dive into the critical aspects of market research,",other,,
+A20_0023,enabling students to grasp the intricacies and nuances that will empower them to not only conduct,other,,
+A20_0024,their own research but also critically evaluate research conducted by others. Practical exercises and,other,,
+A20_0025,"real-world case studies will reinforce the theoretical concepts, ensuring students can readily apply",other,,
+A20_0026,their learning in today's dynamic business environment.,other,,
+A20_0027,"Moreover, students will be encouraged to develop critical thinking and analytical skills that will",other,,
+A20_0028,"help them assess the relevance and usefulness of research, a skill that is invaluable in a world of",other,,
+A20_0029,information overload.,other,,
+A20_0030,"Upon completing the course, students will master conducting professional-level research and",other,,
+A20_0031,"assessing the value of others' research. They will become confident and competent professionals,",other,,
+A20_0032,making well-informed decisions based on solid research in today's complex business world.,other,,
+A20_0033,All authorized course material is posted on BMK 321 Moodle page and cannot be redistributed without the prior consent of the instructor.,other,,
+A20_0034,Evaluation Component | Due Date | Value,other,,
+A20_0035,Participation and in-Class Activities | Each session | 24%,participation,,
+A20_0036,"Assignments | W3, W7, and W10 | 7%",assignment,,
+A20_0037,Quizzes | W5 and W12 | 14%,exam,,
+A20_0038,Mid-Term Examination | W8 | 20%,exam,,
+A20_0039,Group Project | Final Exam Date (TBA) | 35%,assignment,,
+A20_0040,LEARNING OUTCOMES,other,,
+A20_0041,"Upon succeeding in this course, students will be able to complete the following tasks:",other,,
+A20_0042,"✓ Purpose of Market Research: Articulate the importance and components of research,",other,,
+A20_0043,"functioning of research teams, and ethical conduct in the marketing research process.",other,,
+A20_0044,"✓ Defining and Requesting Research: Develop clear research objectives, questions, and select",other,,
+A20_0045,"appropriate methodologies for different research needs, including designing secondary and",other,,
+A20_0046,primary research.,other,,
+A20_0047,"✓ Conducting Research: Execute secondary and qualitative primary research, understand",other,,
+A20_0048,"sampling basics, and develop and analyze qualitative and quantitative research.",other,,
+A20_0049,"✓ Survey Development and Distribution: Craft effective surveys, develop measurement scales,",other,,
+A20_0050,"craft compelling survey invitations, calculate and increase response rates, and adhere to",other,,
+A20_0051,ethical standards.,other,,
+A20_0052,"✓ Data Analysis: Prepare and analyze raw data, develop hypothesis statements, and determine",other,,
+A20_0053,correct inferential statistical tests.,other,,
+A20_0054,"✓ Interpreting Data: Identify appropriate descriptive statistics, interpret quantitative data, and",other,,
+A20_0055,understand the value of cross-tabulations.,other,,
+A20_0056,"✓ Communicating Results: Select appropriate reporting tools, represent data correctly",other,,
+A20_0057,"through proper visualization, and develop a comprehensive research report.",other,,
+A20_0058,COURSE MATERIALS AND READINGS,other,,
+A20_0059,Optional books,reading,,
+A20_0060,"1. Marketing Research for Marketers (2nd edition) by Jon Callegher, Julie Kellershohn, and",reading,,
+A20_0061,Ted Langschmidt - Pearson Canada,reading,,
+A20_0062,2. Marketing Research (10th Edition) by Alvin C. Burns and Ann F. Veeck - Pearson,reading,,
+A20_0063,"3. Essentials of Marketing Research (6th Edition) by Joseph Hair, David Ortinau and Dana E.",reading,,
+A20_0064,Harrison - McGraw Hill,reading,,
+A20_0065,COURSE EVALUATION,other,,
+A20_0066,The assessment and grading system are intended to reflect student learning and performance.,other,,
+A20_0068,Participation and in-Class Activities (24%),participation,,
+A20_0069,"This course will be accomplished through instructor lectures, in-class activities, peer discussions,",participation,,
+A20_0070,"case studies, and group assignments. To encourage engagement and active participation, students",participation,,
+A20_0071,can earn up to 24 points over the semester.,participation,,
+A20_0072,• Attendance: Attendance will be taken at various moments throughout the semester. Each,participation,,
+A20_0073,"recorded absence results in a deduction of 1 point. If you miss class, there is no need to",participation,,
+A20_0074,"email the instructor, absences are your responsibility and will be reflected in your record.",participation,,
+A20_0075,"• Participation: Students are expected to contribute relevant, thoughtful insights to",participation,,
+A20_0076,discussions and share perspectives on assigned articles or course topics.,participation,,
+A20_0077,Attendance and participation points are designed to reward consistent engagement and meaningful,participation,,
+A20_0078,contributions. Students will also be evaluated on their performance in in-class exercises. Every,participation,,
+A20_0079,"student is expected and encouraged to participate regularly in lectures, class discussions, and",participation,,
+A20_0080,activities. A substantial portion of the course’s value depends on your willingness to share your,participation,,
+A20_0081,viewpoints and build on others’ ideas. You must be prepared for each class by completing the,participation,,
+A20_0082,assigned readings in advance.,policy,,
+A20_0083,"If you are not planning to attend class every Tuesday and Thursday, including completing readings,",policy,,
+A20_0084,"assignments, and group projects outside of class, you should find another course better suited to your",policy,,
+A20_0085,needs.,policy,,
+A20_0086,"Starting session 4, a group of students (preferably the same group for the final project) could",presentation,,
+A20_0087,present to the class the assigned articles and videos and be the facilitator for discussions for 2%,presentation,,
+A20_0088,"extra points being redeemed toward your group project (for week 1 to 3, everyone should be ready",presentation,,
+A20_0089,to give their viewpoints).,presentation,,
+A20_0090,Assignments (7%),assignment,,
+A20_0091,"Besides in-class activities, which will be mostly done in groups, there are three individual",assignment,,
+A20_0092,"assignments (3%, 1%, 3%).",assignment,,
+A20_0093,Quizzes (14%),exam,,
+A20_0094,Two quizzes will evaluate students’ understanding of the material and provide feedback to help,exam,,
+A20_0095,"them improve. Quiz 1 (covering Weeks 1–4, inclusively) is scheduled for October 1, and Quiz 2",exam,,
+A20_0096,"(covering Weeks 9–12, inclusively) is scheduled for November 28.",exam,,
+A20_0097,Mid-Term Examination (20%),exam,,
+A20_0098,The midterm exam may include multiple-choice questions as well as true/false questions. It covers,exam,,
+A20_0099,"the materials covered from W1 to W7, inclusively.",exam,,
+A20_0101,Group Project (35%: 15% on Week 8 + 20% on the final presentation date),assignment,,
+A20_0102,You will work in teams on behalf of a client (assigned by the instructor) to help address that client’s,assignment,,
+A20_0103,research objective. The project could provide students with hands-on experience in applying,assignment,,
+A20_0104,Marketing Research to real-world business challenges and opportunities.,assignment,,
+A20_0105,1. Understanding of Marketing Research Concepts: Did the group demonstrate a strong,assignment,,
+A20_0106,understanding of the key concepts and methodologies related to marketing research and its,assignment,,
+A20_0107,business applications?,assignment,,
+A20_0108,"2. Research Design and Execution: Did the group conduct thorough research, including",assignment,,
+A20_0109,"designing the research, selecting appropriate methodologies, and executing secondary and",assignment,,
+A20_0110,primary research effectively?,assignment,,
+A20_0111,"3. Data Analysis and Interpretation: Did the group appropriately prepare and analyze raw data,",assignment,,
+A20_0112,"develop hypothesis statements, determine correct inferential statistical tests, and interpret",assignment,,
+A20_0113,the data accurately?,assignment,,
+A20_0114,4. Creativity and Originality in Problem Solving: Did the group come up with original and,assignment,,
+A20_0115,creative ideas for solving business problems or identifying new opportunities using the,assignment,,
+A20_0116,research conducted?,assignment,,
+A20_0117,5. Presentation Skills: Did the group effectively communicate their ideas and findings through,assignment,,
+A20_0118,"the presentation, using clear and concise language and appropriate visual aids?",assignment,,
+A20_0119,"6. Teamwork and Collaboration: Did the group work effectively as a team, dividing tasks and",assignment,,
+A20_0120,"responsibilities appropriately, and demonstrating strong collaboration skills?",assignment,,
+A20_0121,"7. Overall Quality and Professionalism: Was the final project of high quality, and was it",assignment,,
+A20_0122,"presented in a professional manner, including the development of a comprehensive",assignment,,
+A20_0123,research report and appropriate use of reporting tools and data visualization?,assignment,,
+A20_0124,Here are the six phases of the project:,assignment,,
+A20_0125,"I. Form the Team, Contact the Client, and Understand Research Objective: Form a team",assignment,,
+A20_0126,"of 4-5 members, contact the client, and understand the research objective that aligns with",assignment,,
+A20_0127,the course content. (Due week 3),assignment,,
+A20_0128,II. Conduct Preliminary and Secondary Research: Engage in a thorough examination of,assignment,,
+A20_0129,"existing literature, articles, industry-level databases, videos, and expert opinions, and",assignment,,
+A20_0130,develop a secondary research report summarizing the findings. This will help understand,assignment,,
+A20_0131,the current state of the field and the specific business problem to solve. (Due week 5),assignment,,
+A20_0132,III. Research involving “Human Participants” requires ethics approval before the,assignment,,
+A20_0133,research is started. The ethics ERCSR board is responsible for the review and approval of,assignment,,
+A20_0134,research protocols involving human participants (with minimal risk – which our projects,assignment,,
+A20_0135,are considered) and ensures that the highest ethical standards in the conduct of research by,assignment,,
+A20_0136,undergraduate student researchers are upheld. Students must complete the Ethics,assignment,,
+A20_0137,Submission Form for Research Involving Human Participants and attach all required,assignment,,
+A20_0138,"appendices (ex. Consent forms, questionnaires, recruitment materials) and the signature",assignment,,
+A20_0139,page. Protocols are accepted by the ERCSR committee for review on a monthly basis. For,assignment,,
+A20_0140,"you, the deadline for submission to your instructor is no later than October 17th. The",assignment,,
+A20_0141,ERCSR meets on the last Friday of each month. You need to consult the webpage of,assignment,,
+A20_0143,"WEEK
+Date | TOPICS | READINGS/
+LECTURES | ARTICLES/VIDEOS | Assignments/
+Project/Quiz",course schedule,,
+A20_0144,"W1,
+Sep 03
+Sep 05 | Course Introduction
+Marketing Research
+Explained | Marketing Research
+for Marketers:
+Chapter 1 | Article(s):
+Forbes: Why Businesses Can’t Afford To Skip
+Market Research",course schedule,,
+A20_0145,"W2,
+Sep 10
+Sep 12 | The Marketing
+Research Process
+Requesting and
+Designing Research | Marketing Research
+for Marketers:
+Chapter 2 and 4 | Article(s):
+Qualtrics: Market Research Example: How Coca-
+Cola Lost Millions with This Mistake
+Video(s):
+MarketResearch.com: Top 10 Mistakes to Avoid in
+Market Research",course schedule,,
+A20_0146,"Research with Human Participants to obtain more information, download and fill out",course schedule,,
+A20_0147,"ERCSR Consent Forms, Non-Disclosure Agreement, and Signature page for students",course schedule,,
+A20_0148,"submitting protocols in Romeo (Due week 6 – Oct 17). To facilitate the process, you’re",course schedule,,
+A20_0149,"just submitting to your instructor, and the instructor submits on behalf of the class.",course schedule,,
+A20_0150,IV. Develop the Research Plan: Create a comprehensive research plan which includes,assignment,,
+A20_0151,"determining an appropriate sample size and plan, research designing, and distributing the",assignment,,
+A20_0152,survey using online survey software. This may also include conducting a qualitative,assignment,,
+A20_0153,research study.,assignment,,
+A20_0154,"Group Project Presentations (1/2): After the midterm, we have time to work on the project",presentation,,
+A20_0155,in the class. Be prepared for the presentation of where your project is and where it is heading,presentation,,
+A20_0156,to (Due week 8 - 15% evaluation for up to this point).,presentation,,
+A20_0157,"V. Execute Research Plan and Analyze Results: Execute the research plan, analyze the",assignment,,
+A20_0158,"results of the survey, including cleaning the data, conducting statistical analyses, and",assignment,,
+A20_0159,interpreting the results. (Due week 11),assignment,,
+A20_0160,VI. Develop Report and Prepare Presentation: Develop a comprehensive research,assignment,,
+A20_0161,presentation with client recommendations. It must be based on the discussed best practices,assignment,,
+A20_0162,"in W12 and includes an overview of the problem, a description of the research design, an",assignment,,
+A20_0163,"analysis of the results, and conclusions. Be prepared to answer questions about the work",assignment,,
+A20_0164,and discuss any important considerations encountered during the project. (Due final exam,assignment,,
+A20_0165,date - 20% evaluation for the whole project with focus on phase 5th and 6th),assignment,,
+A20_0166,"Since a significant portion of your final grade is based on teamwork, you must be prepared to invest",participation,,
+A20_0167,"a considerable amount of time working effectively, efficiently, and diligently with your teammates.",participation,,
+A20_0168,A TEAM MEMBER EVALUATION form must be completed confidentially by each team member and,participation,,
+A20_0169,submitted individually to your professor as instructed by the end of presentation date. Please note,participation,,
+A20_0170,"that your final grade can be affected by this peer evaluation process, i.e. the assessment of your",participation,,
+A20_0171,overall contribution to the group’s performance as judged by your group members. Note that this is,participation,,
+A20_0172,"a team assignment, and your instructor will not accept individual work.",participation,,
+A20_0173,COURSE SCHEDULE,other,,
+A20_0175,"W3,
+Sep 17
+Sep 19 | Secondary Research | Marketing Research
+for Marketers:
+Chapter 5 | Article(s):
+OutFind.ca: Marketing Research
+Video(s):
+Concordia University: Finding the Best Sources for
+Your Business Paper | Group project
+phase I
+(Deadline Sep 18,
+midnight)
+Assignment 1
+(Deadline Sep 23,
+midnight)",course schedule,,
+A20_0176,"W4,
+Sep 24
+Sep 26 | Quantitative
+Marketing Research | Marketing Research
+for Marketers:
+Chapter 8 | Article(s):
+Quantilope: 8 Types of Market Research Studies
+and How To Use Them
+Video(s):
+Jotform: 5 Quantitative Market Research Best
+Practices",course schedule,,
+A20_0177,"W5,
+Oct 01
+Oct 03 | Questionnaire
+Design and
+Measurement Scales | Marketing Research
+for Marketers:
+Chapter 9 | Article(s):
+Qualtrics: Your Ultimate Guide to Questionnaires
+and How to Design a Good One
+Video(s):
+SAGE Video: Designing a Survey | Quiz 1
+(On Oct 1)
+Group project
+phase II
+(No submission)",course schedule,,
+A20_0178,"W6,
+Oct 08
+Oct 10 | Conducting
+Marketing Research
+Ethically
+Sampling Basics | Marketing Research
+for Marketers:
+Chapter 3 and 6 | Article(s):
+Journal of Marketing Research: Ethical Problems
+of Marketing Researchers
+What Is a Biased Sample? Ethical Problems of
+Marketing Researchers
+Video(s):
+Statistics Canada: Data Ethics: An Introduction",course schedule,,
+A20_0179,"Oct 15
+Oct 17 | No Class – Fall Reading Week | Group project
+phase III
+(Deadline Oct 17)",course schedule,,
+A20_0180,"W7,
+Oct 22
+Oct 24 | Qualitative
+Marketing Research
+and Analysis | Marketing Research
+for Marketers:
+Chapter 7 | Article(s):
+HubSpot: The Best 10 Qualitative Data Analysis
+Software Platforms in 2023 | Assignment 2
+(Deadline Oct 28,
+midnight)",course schedule,,
+A20_0181,"W8,
+Oct 29
+Oct 31 | Midterm
+Group Project
+Presentations (1/2) | Group project
+phase IV
+(Deadline Oct 28¸
+midnight)
+Midterm
+(On Oct 29)
+Group project
+presentations
+(On Oct 29 & 31)",course schedule,,
+A20_0183,"W9,
+Nov 05
+Nov 07 | Quantitative Data
+Analysis and
+Interpretation:
+Part 1 | Marketing Research
+for Marketers:
+Chapter 10 | Article(s):
+Forbes: Testing The Right Things: Don’t Forget
+Qualitative Arguments In Quantitative
+Comparisons
+Video(s):
+Grad Coach: Quantitative Data Analysis 101
+Tutorial: Statistics Explained Simply + Examples",course schedule,,
+A20_0184,"W10,
+Nov 12
+Nov 14 | Quantitative Data
+Analysis and
+Interpretation:
+Part 2 | Marketing Research
+for Marketers:
+Chapter 11 | Article(s):
+Forbes: When Good Data Analytics Is Bad (And
+How To Stop It)
+Video(s):
+Grad Coach: Quantitative Data Analysis Basics: 5
+Killer Mistakes to Avoid (+ Examples) | Assignment 3
+(Deadline Nov 18,
+midnight)",course schedule,,
+A20_0185,"W11,
+Nov 19
+Nov 21 | Quantitative Data
+Analysis and
+Interpretation:
+Part 3 | Marketing
+Research:
+Chapters 10, 11, 12,
+13 | Group project
+in-class hands-
+on analysis
+Group project
+phase V
+(No submission)",course schedule,,
+A20_0186,"W12,
+Nov 26
+Nov 28 | Communicating the
+Results | Marketing Research
+for Marketers:
+Chapter 13 | Article(s):
+NewMR: What does communicating results mean?
+Insightrix: 6 Creative Ways to Present Your
+Market Research Data
+Video(s):
+Lori Ballen: 50 Social Media Posts in 5 Minutes
+with ChatGPT and Canva! | Quiz 2
+(On Nov 28)",course schedule,,
+A20_0187,"TBA | Group Project
+Presentations (2/2) | Group project
+phase VI
+(Deadline: 1 min
+before session)",course schedule,,
+A20_0188,"Tuesday, September 16, 2025, Midnight – Last day to add/drop courses",course schedule,,
+A20_0189,IMPORTANT: This schedule could change depending on the situation and pace of learning.,course schedule,,
+A20_0190,Always refer to Moodle for an updated schedule.,course schedule,,
+A20_0191,AI POLICY,other,,
+A20_0192,"I encourage the use of Generative AI tools (text, audio, video, and image generation platforms and",policy,,
+A20_0193,"models), in this class as they are essential in the modern world. Some assignments will specifically",policy,,
+A20_0194,necessitate the use of these tools. I am available to assist with these tools during office hours or after,policy,,
+A20_0195,"class. Please be mindful of the limitations of these tools, such as ChatGPT:",policy,,
+A20_0196,✓ Providing minimal effort prompts will result in low-quality responses. It is crucial to,policy,,
+A20_0197,carefully craft your prompts to obtain satisfactory outcomes. This requires practice.,policy,,
+A20_0199,"✓ Do not blindly trust the information it provides. For example, if ChatGPT provides a number",policy,,
+A20_0200,"or fact, it is your responsibility to verify its accuracy either through your own knowledge or",policy,,
+A20_0201,by consulting other reliable sources. You will be held accountable for any errors or,policy,,
+A20_0202,omissions provided by the tool. It is most effective when used for topics you are familiar,policy,,
+A20_0203,with.,policy,,
+A20_0204,✓ AI is a powerful tool that must be used responsibly and acknowledged appropriately. At the,policy,,
+A20_0205,"end of any assignment that utilizes AI, include a paragraph detailing the purpose for which",policy,,
+A20_0206,you used the AI and the prompts that were employed to obtain the results. Failure to do so,policy,,
+A20_0207,constitutes a violation of academic honesty policies.,policy,,
+A20_0208,✓ Use discernment when deciding whether this tool is suitable for a particular task or,policy,,
+A20_0209,situation. Do not use it if it is not appropriate for the case or circumstance.,policy,,
+A20_0210,RIGHTS & RESPONSIBILITIES,other,,
+A20_0211,"As a Bishop’s student, you are expected to conduct yourself in a manner consistent with the",policy,,
+A20_0212,educational objectives of the University and consistent with the standards of behavior and decorum,policy,,
+A20_0213,that are appropriate to the University environment. Make sure you are familiar with your latest,policy,,
+A20_0214,"rights and responsibilities and Bishop’s Code of Student Conduct. For example, under Academic",policy,,
+A20_0215,"Rights and Responsibilities, it says: “it is the student’s RESPONSIBILITY to be aware of and to respect",policy,,
+A20_0216,"the principle of academic honesty and the rules against plagiarism, as well as the intellectual property",policy,,
+A20_0217,rights of others.” Students share the responsibility of preserving a positive environment that is,policy,,
+A20_0218,conducive to the academic and personal growth of all members of the Bishop’s Community,policy,,
+A20_0219,(whether in an in-person or remote learning setting).,policy,,
+A20_0220,The instructor will be alert to any kind of inappropriate conduct in this course. Suspicion of,policy,,
+A20_0221,academic misconduct shall be handled by the official rules and policies of Bishop's University.,policy,,
+A20_0222,"Penalties for cheating or plagiarism may range from a failing grade on an exam or assignment, a",policy,,
+A20_0223,"failing grade in the course, or expulsion from the university.",policy,,
+A20_0224,Bishop’s University expects students to adhere to certain standards of classroom and academic,policy,,
+A20_0225,etiquette. Classroom etiquette refers to the way students should act when in class and when,policy,,
+A20_0226,interacting with their professors. Below are a few points:,policy,,
+A20_0227,• Be respectful to your classmates and professor: Be on time and stay the entire class; Turn off,policy,,
+A20_0228,"your mobile device; Ask before using technology (laptops /tablets, recording devices, etc.);",policy,,
+A20_0229,Only pack-up when class ends; Address your professor appropriately using the standard,policy,,
+A20_0230,academic etiquette.,policy,,
+A20_0231,• Participate fully: Prepare and read ahead of time; Raise your hand; Ask questions; Stay on,policy,,
+A20_0232,task.,policy,,
+A20_0233,"• E-mail communications: As per University regulations, the “@ubishops.ca” address is deemed",policy,,
+A20_0234,to be the official e-mail between the University and its students.,policy,,

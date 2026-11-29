@@ -1,0 +1,126 @@
+block_id,text,llm_label,label,notes
+B23_0001,Nutrition and Health,other,,
+B23_0002,NUTR 207 2016 DRAFT Syllabus,other,,
+B23_0003,Location: RAYMOND 2-045,other,,
+B23_0004,"Dr. Wykes, Professor and Director",contact information,,
+B23_0005,School of Dietetics and Human Nutrition Email: [EMAIL],contact information,,
+B23_0006,"Office hours: Tues 9-10, Thurs 2:30-3:30 Office: Room MS2-042",contact information,,
+B23_0007,Teaching assistants will monitor the discussion board on MyCourses also hold office hours TBA,contact information,,
+B23_0008,Neil Brett: [EMAIL],contact information,,
+B23_0009,Patricia Roque: [EMAIL],contact information,,
+B23_0010,NOTE: This course is NOT open to most students in the Faculty of Science. Check with your Faculty. This course requires a,other,,
+B23_0011,background in biology and chemistry. Specific Prerequisites are: AEBI 122 or CEGEP Objective 00XU or FDSC 230 (co-,other,,
+B23_0012,requisite possible) or CEGEP Objective 00XV,other,,
+B23_0013,Learning Outcomes:,other,,
+B23_0014,"1. To explain relationships between foods and nutrients, to identify food sources of nutrients, to interpret food labels, and to",other,,
+B23_0015,"understand and evaluate the rationale behind our nutrient recommendations, dietary guidelines and public health policies.",other,,
+B23_0016,2. To identify ways in which supply of individual nutrients act and interact to affect general health and specific body,other,,
+B23_0017,"functions, and to understand how deficiencies and excesses compromise health.",other,,
+B23_0018,3. To evaluate the impact of nutrition on health throughout our lifecycle and on chronic disease prevention.,other,,
+B23_0019,Resources:,other,,
+B23_0020,Required Text:,reading,,
+B23_0021,"Understanding Nutrition, Second Canadian Edition by EN Whitney et al, Nelson Education 2016.",reading,,
+B23_0022,(available in the bookstore and on reserve in the campus library),reading,,
+B23_0023,Electronic resources:,other,,
+B23_0024,"Course materials are available on MyCourses. The NUTR 207 site contains syllabus/course outline, notes,",other,,
+B23_0025,required readings/websites. Copies of lecture slides (in Adobe Acrobat format) will be available before class.,other,,
+B23_0026,Bring a copy of the lecture slides to class to use as a template for your own notes.,other,,
+B23_0027,For reference: DRI Reports. The summary report is viewable or downloadable in pdf at,reading,,
+B23_0028,http://www.iom.edu/Reports/2006/Dietary-Reference-Intakes-Essential-Guide-Nutrient-Requirements.aspx,reading,,
+B23_0029,Individual reports are searchable at this Institute of Medicine site by searching “nutrient requirements”.,reading,,
+B23_0030,Important: The lecture notes provided are a template only. They are intended to be used in conjunction with additional,other,,
+B23_0031,"notes taken in class and required reading assignments for in-depth study. They contain additional questions, problems and",other,,
+B23_0032,links to be investigated independently. The notes are not sufficient in themselves to provide all the information that will be,other,,
+B23_0033,tested in the midterm and final exams. Please read the text and supplemental readings/websites referred to in the notes,reading,,
+B23_0034,before class. Students are responsible for missed lectures; class notes and announcements should be obtained from,policy,,
+B23_0035,fellow students.,policy,,
+B23_0036,"© Instructor generated course materials (e.g., handouts, notes, summaries, exam questions, etc.) are protected by law",policy,,
+B23_0037,and may not be copied or distributed in any form or in any medium without explicit permission of the instructor. Note that,policy,,
+B23_0038,infringements of copyright can be subject to follow up by the University under the Code of Student Conduct and Disciplinary,policy,,
+B23_0039,Procedures.,policy,,
+B23_0040,Evaluation:,other,,
+B23_0041,Midterm 40% (multiple choice + short answer),exam,,
+B23_0042,Final Exam 60% (multiple choice + short and longer answer),exam,,
+B23_0043,Yes it is comprehensive covering the entire term but with an emphasis on the material after the,exam,,
+B23_0044,midterm and on integrating information.,exam,,
+B23_0045,Bonus Assignments: up to 3 additional marks based of submitted assignments,assignment,,
+B23_0046,"(to be applied only if submitted in strict accordance with instructions, and if a passing grade of at",assignment,,
+B23_0047,least a C is obtained based on the midterm and final exam). DON’T leave it to the last minute!,assignment,,
+B23_0048,"Note: non-programmable calculators are allowed in the midterm and final exam. Neither dictionaries, phones nor",policy,,
+B23_0049,other electronic devices are allowed.,policy,,
+B23_0050,"In accord with McGill University’s Charter of Students’ Rights, students in this course have the right to submit in",policy,,
+B23_0051,English or in French any written work that is to be graded.,policy,,
+B23_0052,Missed Exam,policy,,
+B23_0053,Students who are unable to write the midterm exam due to medical/personal reasons MUST submit a Medical,policy,,
+B23_0054,Certificate/formal documentation immediately to The Student Affairs Office according to written policy,policy,,
+B23_0055,"http://www.mcgill.ca/macdonald/studentinfo/medical-notes. Once approved by SAO, it is up to the instructor and student to",policy,,
+B23_0056,come to an agreement on how to handle the class test deferral. Problems attending the final exam MUST also be dealt with,policy,,
+B23_0057,through the Student Affairs Office.,policy,,
+B23_0058,Academic Integrity,policy,,
+B23_0059,"""McGill University values academic integrity. Therefore, all students must understand the meaning and",policy,,
+B23_0060,"consequences of cheating, plagiarism and other academic offences under the Code of Student Conduct and",policy,,
+B23_0061,Disciplinary Procedures (see www.mcgill.ca/students/srr/honest/ for more information).”,policy,,
+B23_0062,Hints for success in this course,other,,
+B23_0063,Good study habits should begin early in the term. Plan your time! Students find it very helpful to go over the related chapters,other,,
+B23_0064,in the textbook prior to coming to class. Make sure you complete the lecture notes with notes taken in class. In order to,other,,
+B23_0065,"optimise your retention of the information taught in class, review the lecture and record details given in class before the",other,,
+B23_0066,following lecture. This will aid you in both in understanding the topics and creating useful links between lecture content (i.e.,other,,
+B23_0067,pulling the recommendations together and developing your understanding of important concepts and relationships). Study,other,,
+B23_0068,"Actively: make summaries, identify and explain key concepts, study as a group explaining processes etc to each other.",other,,
+B23_0069,Week | Date | Topic,course schedule,,
+B23_0070,"1 | T Sep 6
+R Sep 8 | Science Behind Nutrient Requirements
+Nutrition Concepts in Context
+Nutrient Requirements",course schedule,,
+B23_0071,"2 | T Sep 13
+R Sep 15 | Public Health Nutrition Messages
+Translating Nutrient Intakes into Healthy Food Choices,
+Food Composition, Food Labelling",course schedule,,
+B23_0072,"3 | T Sep 20
+R Sep 22 | Intro to Nutrition-related Anatomy and Physiology
+Intro to Chronic Disease, Atherosclerosis
+GI Anatomy and Physiology: Digestion and Absorption",course schedule,,
+B23_0073,"4 | T Sep 27
+R Sep 29 | Macronutrients Metabolism and Health Issues
+Carbohydrate Metabolism Diabetes and Dietary Fibre,
+Lipids: Triacylglycerols and Cholesterol
+Lipids: Lipoproteins and Cardiovascular Disease
+Amino Acid and Protein Metabolism
+Amino Acid and Protein Metabolism
+Intermediary Metabolism and Integration of Macronutrients, Nutritional Status Assessment",course schedule,,
+B23_0074,"5 | T Oct 4
+R Oct 6",course schedule,,
+B23_0075,"6 | T Oct 11
+R Oct 13",course schedule,,
+B23_0076,"7 | T Oct 18 | Body Composition and Obesity
+Body Composition, Energy Expenditure and Balance",course schedule,,
+B23_0077,R Oct 20 | MIDTERM - During class time in the CC ballroom covering up to end of October 18th class,course schedule,,
+B23_0078,8 | T Oct 25 | Obesity and Weight Control,course schedule,,
+B23_0079,"R Oct 27 | Micronutrients and Health Issues
+Calcium, Vitamin D and Bone Health
+Calcium, Vitamin D and Bone Health, Iron, Zinc and Other Minerals
+Iron, Zinc and Other Minerals, Folate and B12-related Anemias
+Guest Speaker: Dr Kevin Cockell, Chief, Nutrition Research Division, Health Canada
+(Yes this lecture is testable material and will be on the exam)
+Folate, B12: Anemias, Antioxidants and Supplementation Issues",course schedule,,
+B23_0080,"9 | T Nov 1
+R Nov 3",course schedule,,
+B23_0081,"10 | T Nov 8
+R Nov 10",course schedule,,
+B23_0082,"11 | T Nov 15
+R Nov 17 | Lifestyle and Lifecycle Issues
+Nutrition in Pregnancy, Lactation and Infancy
+Childhood Growth and Obesity
+Childhood Protein Energy Undernutrition and Eating Disorders
+Alcohol, Water and Hypertension
+Sports Nutrition, Exercise and Long Term Health
+Last Class - Pulling the Recommendations Together, BONUS Assignment due 4 pm
+December 1. See Bonus Assignment Opportunity file on MyCourses for specific",course schedule,,
+B23_0083,"12 | T Nov 22
+R Nov 24",course schedule,,
+B23_0084,"13 | T Nov 29
+R Dec 1",course schedule,,
+B23_0085,TBD | FINAL - In the CC ballroom covering entire term,exam,,
+B23_0086,Nutrition and Health NUTR 207 2016 Schedule,other,,
+B23_0087,"Important: In the event of extraordinary circumstances beyond the University's control, the content and/or",other,,
+B23_0088,evaluation scheme in this course is subject to change.,other,,

@@ -1,0 +1,287 @@
+block_id,text,llm_label,label,notes
+D6_0001,Course title | Advanced Topics in Information Systems 3,other,,
+D6_0002,Topic | Advanced Visualization with Power BI,other,,
+D6_0003,Term/Year | Winter 2025,other,,
+D6_0004,Subject Code | INSY 697 075,other,,
+D6_0005,Location | ARMST 065,other,,
+D6_0006,"Start Date | Monday January 6, 2025",other,,
+D6_0007,"End Date | Wednesday February 19, 2025",other,,
+D6_0008,Schedule | Mondays & Wednesdays 18h05 -19h25,course schedule,,
+D6_0009,Credits | 1.5,other,,
+D6_0010,Instructor | Franck Mercier ([EMAIL]),contact information,,
+D6_0011,"Office hours | Friday 4PM-5PM
+(Virtual office hours are available with advance appointment via email)",contact information,,
+D6_0012,1/12,other,,
+D6_0013,Contents,other,,
+D6_0014,Course overview: Introduction to Data Visualization ........................................................ 3,other,,
+D6_0015,Why good visualization matters ...................................................................................... 4,other,,
+D6_0016,Building reports and dashboards .................................................................................... 4,other,,
+D6_0017,Connecting to data .................................................................................................... 4,other,,
+D6_0018,Cleaning and Shaping data ......................................................................................... 4,other,,
+D6_0019,Creating data model .................................................................................................. 5,other,,
+D6_0020,Building report ........................................................................................................... 5,other,,
+D6_0021,Storytelling ................................................................................................................ 6,other,,
+D6_0022,Scaling to enterprise ..................................................................................................... 6,other,,
+D6_0023,Sharing ..................................................................................................................... 6,other,,
+D6_0024,Data Governance....................................................................................................... 6,other,,
+D6_0025,About this course .......................................................................................................... 7,other,,
+D6_0026,Prerequisites ............................................................................................................. 7,other,,
+D6_0027,Recommended reads ................................................................................................ 7,other,,
+D6_0028,Evaluation ............................................................................................................... 11,other,,
+D6_0029,Statements ................................................................................................................. 12,other,,
+D6_0030,Academic Integrity statement ................................................................................... 12,other,,
+D6_0031,Right to submit in English or French written work that is to be graded .......................... 12,other,,
+D6_0032,"Desautels Equity, Diversity and Inclusion statement .................................................. 12",other,,
+D6_0033,McGill Preparedness Planning .................................................................................. 12,other,,
+D6_0034,2/12,other,,
+D6_0035,Course overview: Introduction to Data Visualization,other,,
+D6_0036,Data visualization is everywhere! From your smartphone apps to track your reward,other,,
+D6_0037,progression in your favorite coffee shop to a complex enterprise report to track monthly,other,,
+D6_0038,performances across several time intelligence complex visuals. According to the message,other,,
+D6_0039,"you would like to communicate to your audience, Data can be represented as a simple Key",other,,
+D6_0040,"Performance Indicator (KPI) like a gauge, to motivate you to reach next level of reward, or in",other,,
+D6_0041,a set of interactive visuals to allow user to drill through data across several analysis axis.,other,,
+D6_0042,"Although data visualization has always been an important technique, in today’s world",other,,
+D6_0043,"where Artificial Intelligence (AI) starts to change data consumption, data visualization is",other,,
+D6_0044,more important than ever to understand data used in training and testing AI models. Data,other,,
+D6_0045,visualization can help to validate data quality before building an AI model but also to,other,,
+D6_0046,measure its performance and control its behavior to avoid bias and abuses.,other,,
+D6_0047,"But for any kind of purpose like creating reports, building AI models, analysing trends and",other,,
+D6_0048,"so on, data visualization is the core technique to understand your data and avoid “Garbage",other,,
+D6_0049,"in, garbage out” phenomena.",other,,
+D6_0050,"In this course, you will learn all steps to transform your data in valuable insights.",other,,
+D6_0051,"We'll look at how to connect to the data regardless of whether it's volume, velocity, variety",other,,
+D6_0052,or veracity. Then we will see how to clean and transform data to build semantic models can,other,,
+D6_0053,be used for report creation or training machine learning model.,other,,
+D6_0054,"Last but lost least, we will learn data visualization techniques to consume a clean",other,,
+D6_0055,semantic model to build impactful reports and dashboards and we also learn how to use,other,,
+D6_0056,reports and dashboards in the art of storytelling… to transform data into action!,other,,
+D6_0057,This course will be divided into 3 main parts:,other,,
+D6_0058,• Data visualization techniques: How to present complex data in easy understandable,other,,
+D6_0059,visual format,other,,
+D6_0060,• Building reports and dashboards: Translate data to visuals for analytic outputs,other,,
+D6_0061,• Scaling to enterprise: Share and govern your reports,other,,
+D6_0062,3/12,other,,
+D6_0063,Why good visualization matters,other,,
+D6_0064,Data visualization helps to represent complex datasets to an understandable visual format,other,,
+D6_0065,"by using visual elements like graphs, charts, maps or advanced visuals to understand your",other,,
+D6_0066,data and find patterns and trends.,other,,
+D6_0067,"Although there are several data visualization type, it’s crucial to choose the right ones",other,,
+D6_0068,"according to what you would like to do (comparison, trend analysis overt time, emphasis",other,,
+D6_0069,"proportion, events localization…). Choosing the right visualizations for your data will allow",other,,
+D6_0070,"you to understand what happened in the past, help to detect hidden patterns, trends or",other,,
+D6_0071,anomalies and start the decision process to take future actions.,other,,
+D6_0072,A good decision relies on good data visualization.,other,,
+D6_0073,Building reports and dashboards,other,,
+D6_0074,Connecting to data,other,,
+D6_0075,"Today, data sources can have any volume, velocity and variety. From an Excel of pdf file to a",other,,
+D6_0076,near-real time oData feed. Data sources should not be a blocker to data visualization and,other,,
+D6_0077,it’s important to have a tool agile enough to deal with any kind of data sources.,other,,
+D6_0078,"In this section, we'll learn how to set up connections based on the options offered by the",other,,
+D6_0079,"different connectors, but also based on the data source itself. We will see in detail the",other,,
+D6_0080,differences between the different connection modes and when to use it.,other,,
+D6_0081,"In a world where the volume of data can be large and the velocity ultra-fast, it is essential to",other,,
+D6_0082,choose the right connection to the data source.,other,,
+D6_0083,Cleaning and Shaping data,other,,
+D6_0084,"One of the most critical steps in data visualization is shaping your data, and more",other,,
+D6_0085,"specifically, transforming your data so that it can meet your business needs. A first",other,,
+D6_0086,"fundamental step will be ""cleaning"" the data to facilitate its subsequent use. It is therefore",other,,
+D6_0087,important to correct or remove errors as early as possible in the transformation process.,other,,
+D6_0088,"After the data is cleaned, you may want to combine it with one or more other data sources.",other,,
+D6_0089,You will then have to make sure to perform the necessary transformations for all your data,other,,
+D6_0090,sources in order to facilitate the link between the different data sources.,other,,
+D6_0091,"Finally, it is necessary to remember that the data is mainly going to be exposed to people in",other,,
+D6_0092,the business lines. It is therefore necessary to make sure to present a clear semantic layer,other,,
+D6_0093,4/12,other,,
+D6_0094,by renaming the columns with understandable names and to add comments in case of,other,,
+D6_0095,ambiguity on the name of the columns or other objects exposed to end users.,other,,
+D6_0096,"In this part, we will learn how to use the out-of-the box set of transformations available as",other,,
+D6_0097,well as advanced transformations by using programming languages available in Power BI,other,,
+D6_0098,"Desktop (M, R and Python) and measure creation with the formula expression language",other,,
+D6_0099,called Data Analysis eXpressions (DAX).,other,,
+D6_0100,Creating data model,other,,
+D6_0101,"In this part of the course, you will create what we called a “Semantic Model”.",other,,
+D6_0102,Modeling your data model is a critical part of data visualization. During this phase you have,other,,
+D6_0103,the mission to create the semantic layer you will expose to your final users. You will create,other,,
+D6_0104,relationships between tables from one or several data sources to allow aggregations and,other,,
+D6_0105,filtering. You will create custom calculations to bring value to your semantic model and,other,,
+D6_0106,propose pre-calculated measures but also business metrics and even advances Key,other,,
+D6_0107,Performance Indicators (KPI).,other,,
+D6_0108,"To leverage advanced scenarios like integration with Artificial Intelligence (AI), a well-",other,,
+D6_0109,"defined semantic model with data categorized, typed and formatted will help to obtain",other,,
+D6_0110,relevant results.,other,,
+D6_0111,Building report,other,,
+D6_0112,Could be the fun part of the course…or not! All depend how well you performed with the,other,,
+D6_0113,previous steps.,other,,
+D6_0114,Building a report is the art to consume a semantic model (or semantic layer). Better the,other,,
+D6_0115,"semantic model is, easier the report designment will be.",other,,
+D6_0116,Designing a report will be done through visualizations. You will learn how to choose the,other,,
+D6_0117,best one to convey your message and respect some technical and design rules to avoid a,other,,
+D6_0118,super charged reports.,other,,
+D6_0119,5/12,other,,
+D6_0120,Storytelling,other,,
+D6_0121,Data visualization also opens the door to the storytelling. Data and visuals together bring,other,,
+D6_0122,"clarity to your audience. By adding narrative, you will be able to explain but also engage",other,,
+D6_0123,your audience to transform data into actions.,other,,
+D6_0124,You will learn how to use clear and impactful visuals to tell your audience a story around,other,,
+D6_0125,your data.,other,,
+D6_0126,Scaling to enterprise,other,,
+D6_0127,Sharing,other,,
+D6_0128,"When your report is well designed and ready, sharing it is the natural next step. While there",other,,
+D6_0129,"are several ways to share it (file share, through email, online document library…), it would",other,,
+D6_0130,be better to have a central place to publish the report to a selected audience and apply,other,,
+D6_0131,security according to who is consuming the report.,other,,
+D6_0132,You will learn how to securely publish a report and control who can access the report. You,other,,
+D6_0133,will also learn how to change report behavior and only display relevant information,other,,
+D6_0134,according to user permissions.,other,,
+D6_0135,Data Governance,other,,
+D6_0136,This section of the course is designed to give you an overview of other sides of data,other,,
+D6_0137,"visualization. You may not to see it now, but data governance fixes the rules about data",other,,
+D6_0138,exposition. You will scratch the surface of data governance to answer questions like: “what,other,,
+D6_0139,"kind of data are you using in your report?”, “Are you using sensible data?”, “where your data",other,,
+D6_0140,"comes from?”, “Are you compliant with law 25?”. All interesting questions that data",other,,
+D6_0141,governance can help to answer.,other,,
+D6_0142,6/12,other,,
+D6_0143,"o Aspin, A.(2022). Pro Power BI Dashboard Creation: Building Elegant and",reading,,
+D6_0144,Interactive Dashboards with Visually Arresting Analytics.,reading,,
+D6_0145,Apress. https://doi.org/10.1007/978-1-4842-8227-4.,reading,,
+D6_0146,The electronic version of this book is available at McGill Library:,reading,,
+D6_0147,"https://mcgill.on.worldcat.org/oclc/1336459997 (unlimited access, no download)",reading,,
+D6_0148,"o Aspin, A. (2022). Pro DAX and Data Modeling in Power BI: Creating the Perfect",reading,,
+D6_0149,Semantic Layer to Drive Your Dashboard Analytics ([First edition]),reading,,
+D6_0150,Apress. https://doi.org/10.1007/978-1-4842-8995-2.,reading,,
+D6_0151,"https://mcgill.on.worldcat.org/oclc/1351986727 (unlimited access, no download)",reading,,
+D6_0152,About this course,other,,
+D6_0153,Prerequisites,other,,
+D6_0154,• Download Microsoft Power BI Desktop from here.,other,,
+D6_0155,• Students are required to install Microsoft Power BI desktop on their personal,other,,
+D6_0156,computer. Feel free to contact the instructor in case of installation issue.,other,,
+D6_0157,• Power BI desktop can only be installed on Windows systems. To run on MAC,other,,
+D6_0158,"system, you need to use virtualization solutions like:",other,,
+D6_0159,o Parallel Desktop,other,,
+D6_0160,o VirtualBox,other,,
+D6_0161,o Apple Boot Camp,other,,
+D6_0162,o Turbo.net,other,,
+D6_0163,o A tutorial video is available here,other,,
+D6_0164,Recommended reads,reading,,
+D6_0165,• Online materials:,reading,,
+D6_0166,o Online documentation: What is Power BI desktop,reading,,
+D6_0167,o Get Started online training https://learn.microsoft.com/en-,reading,,
+D6_0168,us/training/modules/get-data-power-bi/,reading,,
+D6_0169,• Books and eBooks:,reading,,
+D6_0170,7/12,other,,
+D6_0171,# | Dates | Topics | Due dates,course schedule,,
+D6_0172,"1 | Jan 6 | Course Introduction:
+o The purpose of data visualization
+o How to choose the right
+visualization
+o Report design concepts",course schedule,,
+D6_0173,"2 | Jan 8 | Hands-on course
+Setup and overview:
+Power BI Desktop installation
+Explore Power BI basics
+Create your first report",course schedule,,
+D6_0174,"3 | Jan 13 | Storytelling
+Connect/Prepare/Shaping (Overview):
+o How to choose the right mode
+o Power Query Editor
+o Data Quality check
+o Data Cleaning | Assignment 1 posted
+after class.
+Create a basic report
+And tell a story about
+your data.
+Due Date Jan 29",course schedule,,
+D6_0175,"4 | Jan 15 | Hands-on course
+Connect to your data
+Prepare your data",course schedule,,
+D6_0176,"5 | Jan 20 | Create Semantic Model
+o Data / Model Views
+o Relationships
+o Data Type / Category
+o Sort by column
+o Hierarchies",course schedule,,
+D6_0177,Jan 22 | NO COURSE: Career Management,course schedule,,
+D6_0178,Toronto Trip,course schedule,,
+D6_0179,"6 | Jan27 | Hands-on course
+Create a Semantic Model | Assignment 2 posted
+after class
+Due date Feb 13",course schedule,,
+D6_0180,8/12,other,,
+D6_0181,"7 | Jan 29 | Collaboration:
+o What is Power BI service?
+o Personal workspace
+o App workspace
+o Publish a report
+o Share a semantic model
+Advanced Analytics Features (if time
+permits):
+o Power BI Goals
+o Publish an App | Teamwork
+announcement
+Due date Feb 13",course schedule,,
+D6_0182,"8 | Feb 3 | Advanced Modeling:
+o Parameters
+o Query Folding
+o Data Model types
+o Data Model optimization
+o Composite model
+Calculations:
+o DAX Basics
+o Calculated Columns
+o Measures
+o Advanced Calculations
+o Time intelligence",course schedule,,
+D6_0183,"9 | Feb 5 | Hands-on course
+Advanced Modeling
+Calculations",course schedule,,
+D6_0184,"10 | Feb 10 | Artificial Intelligence (AI) in Data
+Visualization",course schedule,,
+D6_0185,"11 | Feb 12 | Data Governance:
+o Why Data Governance?
+o Manage data access
+o Manage name convention
+o Data lineage
+o Classification / Label",course schedule,,
+D6_0186,Feb 17 | Final Project Presentation | Final Project Delivery,course schedule,,
+D6_0187,Feb 19 | Final Project Presentation | Final Project Delivery,course schedule,,
+D6_0188,9/12,other,,
+D6_0189,10/12,other,,
+D6_0190,Topic | Due date | Weight,other,,
+D6_0191,Assignment 1 | Jan 29 | 20%,assignment,,
+D6_0192,Assignment 2 | Feb 12 | 40%,assignment,,
+D6_0193,Final Project | Feb 17 | 30%,assignment,,
+D6_0194,Participation | - | 10%,participation,,
+D6_0195,Evaluation,other,,
+D6_0196,11/12,other,,
+D6_0197,Statements,other,,
+D6_0198,Academic Integrity statement,policy,,
+D6_0199,"McGill University values academic integrity. Therefore, all students must understand the",policy,,
+D6_0200,"meaning and consequences of cheating, plagiarism and other academic offences under the Code",policy,,
+D6_0201,of Student Conduct and Disciplinary Procedures (www.mcgill.ca/students/srr/honest).,policy,,
+D6_0202,N.B. Failure by an instructor to include a statement about academic integrity on a course outline,policy,,
+D6_0203,shall not constitute an excuse by a student for violating the Code of Student Conduct and,policy,,
+D6_0204,Disciplinary Procedures.,policy,,
+D6_0205,Right to submit in English or French written work that is to be graded,policy,,
+D6_0206,"In accord with McGill University’s Charter of Students’ Rights, students in this course have the right",policy,,
+D6_0207,to submit in English or in French any written work that is to be graded.,policy,,
+D6_0208,This right applies to all written work. Instructors who are unable to grade French written work,policy,,
+D6_0209,should consult the program’s Academic Director to make arrangements for grading French,policy,,
+D6_0210,submissions.,policy,,
+D6_0211,"Desautels Equity, Diversity and Inclusion statement",policy,,
+D6_0212,"As the instructor of this course, I try to provide an inclusive learning environment. I work to",policy,,
+D6_0213,"include topics related to equity, diversity, and inclusion in the class; to use gender-neutral",policy,,
+D6_0214,language where possible; and to include diverse representation in cases and class,policy,,
+D6_0215,"perspectives. If you have experienced or witnessed issues related to EDI, please contact the",policy,,
+D6_0216,Desautels EDI office for guidance on how to respond or contact the University Office for,policy,,
+D6_0217,Mediation and Reporting (OMR).,policy,,
+D6_0218,McGill Preparedness Planning,policy,,
+D6_0219,In keeping with McGill’s preparedness planning strategies with respect to potential pandemic or,policy,,
+D6_0220,"other concerns, the Administration suggests that all course outlines contain the statement: “In the",policy,,
+D6_0221,"event of extraordinary circumstances beyond the University’s control, the content and/or",policy,,
+D6_0222,evaluation scheme in this course is subject to change.”,policy,,
+D6_0223,"Generally, the course should run as described in the course outline. It is important to note that",policy,,
+D6_0224,these points are included in the Charter of Student’s Rights (see Part III – Academic Rights). If,policy,,
+D6_0225,"disputes arise involving course changes and these are referred to the level of the Vice Dean,",policy,,
+D6_0226,"Programs, the written course outline will form the basis upon which these disputes are evaluated.",policy,,
+D6_0227,12/12,other,,

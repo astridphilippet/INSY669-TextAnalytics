@@ -1,0 +1,378 @@
+block_id,text,llm_label,label,notes
+D15_0001,ACCT 626: Data Analytics in Accounting,other,,
+D15_0002,2025 Winter: Thu 2:35-5:25 Bronf 205,other,,
+D15_0003,"Instructor: Dr. Hongping Tan, Professor of Accounting and Finance",contact information,,
+D15_0004,Office: Bronfman 472 Zoom: https://mcgill.zoom.us/j/7401806123,contact information,,
+D15_0005,Email: [EMAIL] Office hours: Fri: 1-4pm or by appointment,contact information,,
+D15_0006,TA: [EMAIL],contact information,,
+D15_0007,Brief Introduction,other,,
+D15_0008,This course explores how financial and non-financial metrics can be linked to business,other,,
+D15_0009,"performance through experiential learning, with a focus on financial statement analysis,",other,,
+D15_0010,"earnings and return predictability, textural analysis, earnings management and fraud",other,,
+D15_0011,detection. It introduces you to SAS and SQL programming and financial accounting,other,,
+D15_0012,"databases such as CRSP, Compustat, and I/B/E/S, and alternative data sources such as",other,,
+D15_0013,SEC Edgar that enable you to work across different database to make better financial,other,,
+D15_0014,statement analysis and decisions.,other,,
+D15_0015,"While this course covers a few academic papers from top accounting and finance journals,",other,,
+D15_0016,"most of the selected papers are intuitive to follow. More importantly, they mainly",other,,
+D15_0017,introduce some prominent patterns/strategies/methods which are widely applied in the,other,,
+D15_0018,industry. You will have the opportunity to do projects to explore some financial,other,,
+D15_0019,accounting patterns and the underlying trading strategies. The course goal is to develop,other,,
+D15_0020,your SAS/SQL programming thought and equip you with accounting analytics framework,other,,
+D15_0021,and tools to better interpret and predict a variety of accounting information in your future,other,,
+D15_0022,"roles as managers, analysts, accountants, consultants, and sophisticated investors.",other,,
+D15_0023,Learning outcomes,other,,
+D15_0024,"After completing this course, the participants will be able to:",other,,
+D15_0025,1. Understand basic accounting concepts and major financial statements;,other,,
+D15_0026,2. Identify major sources of structured and non-structured financial accounting data;,other,,
+D15_0027,3. Use data analytics to construct accounting performance indicators to assess the,other,,
+D15_0028,financial strengths / weaknesses of underlying entities;,other,,
+D15_0029,4. Get familiar with some financial accounting regularities and trends;,other,,
+D15_0030,"5. Skillfully use SQL, SAS for data manipulation, visualization and regression analysis;",other,,
+D15_0031,6. Use quantitative and linguistic-based models to detect earnings management.,other,,
+D15_0032,Recommended Text Reading material as indicated in the course schedule.,reading,,
+D15_0033,Open Textbook: Introduction to Financial Analysis,reading,,
+D15_0035,Grading,other,,
+D15_0036,Class participation 5%,participation,,
+D15_0037,2 Mini projects 13%*2=26%,assignment,,
+D15_0038,Midterm exam 35%,exam,,
+D15_0039,Group project presentation and report 20%+14%=34%,presentation,,
+D15_0040,Total 100%,other,,
+D15_0041,Recommended SAS software,other,,
+D15_0042,Access SAS software either by,other,,
+D15_0043,• Remote access a workstation in a Desautels lab via VPN AnyDesk with your McGill,other,,
+D15_0044,"Two-Factor Authentication (2FA), Or",other,,
+D15_0045,• Installing SAS program (Free to McGill students) on your local Windows-OS,other,,
+D15_0046,computer (For MacBook you first need to install a Parallel Windows OS). See the,other,,
+D15_0047,Appendix for more details.,other,,
+D15_0048,Use of Generative AI,policy,,
+D15_0049,We will discuss in class its benefits of Generative AI and how it can be used to enhance,policy,,
+D15_0050,the strength of your work while fostering the kind of learning which will nurture your,policy,,
+D15_0051,critical and independent thinking that can benefit you in your professions. Any use of,policy,,
+D15_0052,"artificial intelligence or similar technology may imply a breach of academic integrity and,",policy,,
+D15_0053,"therefore, a violation of the McGill Code of Student Conduct. Though artificial",policy,,
+D15_0054,"intelligence can be beneficial in some contexts, the kind of work we do in this class",policy,,
+D15_0055,includes crafting original language to clearly convey your own and independent critical,policy,,
+D15_0056,thinking. Its use in this class may constitute cheating under the Code of Student Conduct.,policy,,
+D15_0057,Please listen carefully in class to understand when the use of AI is permitted and ensure,policy,,
+D15_0058,that you carefully read assignment and exam instructions so that you understand when and,policy,,
+D15_0059,how AI may be used.,policy,,
+D15_0060,Missed Examination (Time conflict),policy,,
+D15_0061,Students who miss the exam or have a time conflict must provide timely justification to the,policy,,
+D15_0062,"instructor. For valid reasons, we will first schedule the quiz at an alternate time.",policy,,
+D15_0063,Students who miss the project presentation must consult the MMA office (or other,policy,,
+D15_0064,appropriate program office if you are not from the Desautels Faculty of Management) on the,policy,,
+D15_0065,appropriate procedure to follow. You should also notify your instructor of the situation and,policy,,
+D15_0066,of the course of action proposed by the service in charge.,policy,,
+D15_0067,Professionalism & Participation: Students are expected to come to class punctually and,participation,,
+D15_0068,prepared. They are expected to participate in class discussions and to answer questions.,participation,,
+D15_0069,Professionalism and participation would be judged by lectures attended. Some examples,participation,,
+D15_0070,of class participation are listed below:,participation,,
+D15_0071,• Class attendance,participation,,
+D15_0072,• Instructor evaluation of in-class participation,participation,,
+D15_0073,• Voluntary lead discussion of a paper or a mini-project demo in class (for 5-10 minutes),participation,,
+D15_0074,• Self reported class participation at the end of the term.,participation,,
+D15_0075,Mini projects,other,,
+D15_0077,Students will work on mini projects to get familiar with financial accounting knowledge and,assignment,,
+D15_0078,develop familiarity with programming coding in SQL / SAS. These assignments should help,assignment,,
+D15_0079,prepare for the exam and group project.,assignment,,
+D15_0080,Group Project,other,,
+D15_0081,Students will work on a project in a group of up to 3 students to replicate the main findings,assignment,,
+D15_0082,"of a paper from the assigned reading list or of your own choice, to present the results to the",assignment,,
+D15_0083,class. Provide a table detailing the contributions and tasks of each member on the cover,assignment,,
+D15_0084,page of the report. The contributions of all three group members sum up to 100%.,assignment,,
+D15_0085,Each group should arrange a half an hour group meeting with the instructor in the end of,participation,,
+D15_0086,January. ALL group members are required to attend to make sure that (1) all members are,participation,,
+D15_0087,"engaged in the group project discussion, and (2) as a team you have seriously started",participation,,
+D15_0088,working on the group project. The meeting would be a good opportunity to discuss any,participation,,
+D15_0089,difficulties related to your project. Please refer to Appendix below for the rubric for peer,participation,,
+D15_0090,evaluation.,participation,,
+D15_0091,Communication:,policy,,
+D15_0092,Official means of communication from lecturer to students will be via McGill e-mail,policy,,
+D15_0093,account or MyCourses. It is the student’s responsibility to check their McGill e-mail on a,policy,,
+D15_0094,"regular basis. For more information, please refer to McGill’s policy on e-mail",policy,,
+D15_0095,communications with students at http://www.mcgill.ca/files/secretariat/E-mail-,policy,,
+D15_0096,Communications-with-Students-Policy-on.pdf.,policy,,
+D15_0097,Language:,policy,,
+D15_0098,"In accordance with McGill University’s Charter of Students’ Rights, students in this course",policy,,
+D15_0099,have the right to submit in English or in French any written work that is to be graded.,policy,,
+D15_0100,Academic Integrity:,policy,,
+D15_0101,"McGill University values academic integrity. Therefore, all students must understand the",policy,,
+D15_0102,"meaning and consequences of cheating, plagiarism and other academic offences under the",policy,,
+D15_0103,Code of Student Conduct and Disciplinary Procedures.,policy,,
+D15_0104,"Desautels Equity, Diversity, and Inclusion Statement",policy,,
+D15_0105,"As the instructor of this course, I work to intentionally provide an inclusive learning",policy,,
+D15_0106,"environment. As such, I strive to include topics related to equity, diversity, and inclusion",policy,,
+D15_0107,in the class; to use gender-neutral language where possible; to include diverse,policy,,
+D15_0108,representation in cases and class perspectives; and to include various ways to contribute to,policy,,
+D15_0109,the course so all students have a voice and space to contribute in their own ways. If you,policy,,
+D15_0110,"experience barriers to learning in this course, do not hesitate to discuss them with me",policy,,
+D15_0111,"and/or with the Office of Student Accessibility and Achievement, [PHONE].",policy,,
+D15_0112,Copyright,policy,,
+D15_0113,"Course materials (handouts, notes, summaries, exam questions, etc.) are protected by law",policy,,
+D15_0114,and may not be copied or distributed in any form or in any medium without explicit,policy,,
+D15_0115,permission of the instructor. Infringements of copyright can be subject to the Code of,policy,,
+D15_0116,Student Conduct and Disciplinary Procedures.,policy,,
+D15_0117,"In the event of extraordinary circumstances beyond the University’s control, the",policy,,
+D15_0118,content and/or evaluation scheme in this course is subject to change.,policy,,
+D15_0120,Course schedule (Tentative),course schedule,,
+D15_0121,Jan 9 Session 1: Introduction to accounting,course schedule,,
+D15_0122,• Course structure and logistics,course schedule,,
+D15_0123,• SAS 9.4 download and installation,course schedule,,
+D15_0124,• Access lab Computers for SAS via VPN AnyDesk with your McGill Two-Factor,course schedule,,
+D15_0125,Authentication (2FA),course schedule,,
+D15_0126,• Accounting in General,course schedule,,
+D15_0127,• Review of 3 financial statements,course schedule,,
+D15_0128,Jan 9 Session 2: Introduction to SAS,course schedule,,
+D15_0129,• SAS interface and basics,course schedule,,
+D15_0130,• SAS Data step; Proc means; Proc sort,course schedule,,
+D15_0131,Jan 16 Session 3: Data analytics for financial ratios,course schedule,,
+D15_0132,• Financial ratios,course schedule,,
+D15_0133,• Du Pont analysis,course schedule,,
+D15_0134,• Access to database via WRDS,course schedule,,
+D15_0135,• Optional reading: Nissim Doron and Stephen Penman. 2001. Ratio Analysis and Equity,course schedule,,
+D15_0136,"Valuation: From Research to Practice. Review of Accounting Studies 6, 109–154.",course schedule,,
+D15_0137,Jan 16 Session 4: SAS essentials,course schedule,,
+D15_0138,• Introduction to Financial Statement Analysis,course schedule,,
+D15_0139,• Proc contents; Proc print; Proc sgplot; Proc reg;,course schedule,,
+D15_0140,• SQL via SAS,course schedule,,
+D15_0141,• Mini project 1: Financial ratios Due Jan 20 at 11:30pm.,course schedule,,
+D15_0142,Jan 23 Session 5: Introduction to major financial database,course schedule,,
+D15_0143,• Financial Database via WRDS,course schedule,,
+D15_0144,• Merging data from different sources,course schedule,,
+D15_0145,"o Common identifiers: cusip, trading ticker, company name",course schedule,,
+D15_0146,Jan 23 Session 6: Earnings surprise,course schedule,,
+D15_0147,• Analyst earnings forecasts from the I/B/E/S database,course schedule,,
+D15_0148,• Earnings surprise,course schedule,,
+D15_0149,• Mini project 2: Financial ratios Due Jan 28 at 11:30pm.,course schedule,,
+D15_0150,Jan 30 Session 7: Event studies and CAR computation,course schedule,,
+D15_0151,• Event study methodology,course schedule,,
+D15_0152,• CAR computation,course schedule,,
+D15_0153,Jan 30 Session 8: Midterm exam,course schedule,,
+D15_0154,Feb 6 Session 9: Post earnings announcement drift (PEAD),course schedule,,
+D15_0155,"• *Ball, Ray, and Brow Philip, 2019, Ball and Brown (1968) after fifty years. Pacific-Basin",course schedule,,
+D15_0156,Finance Journal. 410-431.,course schedule,,
+D15_0157,Feb 6 Session 10: Momentum trading strategies,course schedule,,
+D15_0158,"• *De Bondt, Werner F. M. and Richard Thaler, 1985, Does the stock market overreact?",course schedule,,
+D15_0159,"Journal of Finance 40, 793-805.",course schedule,,
+D15_0160,• Exercise: Contrarian trading strategies.,course schedule,,
+D15_0162,Feb 13 Session 11 Textual analysis of social media and analyst reports,course schedule,,
+D15_0163,"• *Bartov, Eli, Lucile Faurel, and Partha S. Mohanram, 2017. Can Twitter help predict firm-",course schedule,,
+D15_0164,level earnings and stock returns? The Accounting Review 93(3): 25-57.,course schedule,,
+D15_0165,Feb 13 Session 12: Earnings management and earnings quality,course schedule,,
+D15_0166,"• *Lo, K., Ramos, F., & Rogo, R., 2017. Earnings management and annual report readability.",reading,,
+D15_0167,"Journal of Accounting and Economics, 63(1), 1-25.",reading,,
+D15_0168,Feb 20 Session 13 (80 minutes) Group project presentations: Financial ratio analytics,course schedule,,
+D15_0169,"• *Kim, A., M. Muhn and V. Nikolaev, 2024, Financial Statement Analysis with Large",reading,,
+D15_0170,"Language Models, Chicago Booth Research Paper.",reading,,
+D15_0171,• Alternative group project: Can social media predict future earnings and stock returns?,assignment,,
+D15_0172,Feb 27 Group project report due,assignment,,
+D15_0173,• With an explicit statement and details on the use of Generative AI if applicable.,assignment,,
+D15_0175,Evaluating Group #: | Presenting Group # 1 | Presenting Group #2,other,,
+D15_0176,"Identification and
+Analysis (30%)
+Were the important issues
+identified and addressed?
+Were there issues analyzed
+well?
+Is the conclusion
+convincing? | • Excellent summary of payout policies in
+table format
+• Good overview of relevant issues at the
+beginning of the presentation
+• Logical arguments for each payout policy
+• Issue slide detailing the 4 problems: key
+issues identified upfront
+• Good elaboration, explained possible
+solutions and clear outline of solutions
+• Good summarization of the different
+payout policies by taking into account key
+categories
+• Did not conduct sensitivity analysis | • No clear outline of topics to be discussed at
+start of presentation
+• Clearly identified why this company was a
+growth company at the beginning
+• Good use of additional research report to
+support recommendation
+• Excellent focus on the improvement of
+investor base
+• Could have spent more time on the
+conclusion of payout policy to reinforce the
+arguments
+• Consideration of tax implications and
+sensitivity analysis included in the actual
+presentation",presentation,,
+D15_0177,"Presentation (50%)
+Did slides use effective
+background/colours, font
+sizes, and builds?
+Organization – Was time
+allocated sensibly?
+Was information
+communicated effectively?
+Create a confident/engaging
+presence when presenting?
+Did they work as a team:
+e.g. smooth transition? | • Too much text on certain slides
+• Time allocated well between members
+• Good confidence and eye contact with
+audience
+• Good voice volume
+• Some presenters spoke a little too fast and
+read off script
+• Good consistency between slides: easy
+comparison between various options
+• Smooth transition/handoffs
+• Professional language usage
+• Certain key assumptions (numerical ones)
+should be included on the slides
+• Was able to follow the key arguments
+• Speakers maintained their roles | • Too much text on many slides: too
+overwhelming to read
+• Inconsistent slides layout for the different
+payout options: difficult to compare
+throughout the presentation and afterwards
+• Great transition between members:
+mentioned next presenter’s name and topic
+• Good confidence and pace
+• Some presenters are encouraged to speak a
+little louder
+• Slides lack coordination
+• Great reiteration of important points
+• Technical difficulties throughout the
+presentation (minor)
+• Difficult to follow the presentation flow
+• Speakers maintained their roles",presentation,,
+D15_0178,"Clarity (20%)
+Table/graph professionally
+edited and easy to
+understand?
+Model/theory clear to
+understand?
+Coding tidy and clear
+Clear conclusion/takeaway",presentation,,
+D15_0179,"General Comments
+Things done especially
+well:
+Areas for greatest
+improvement: | • Great flow to the presentation
+• They know the topic well.
+• Great allocation of material so everyone
+spoke almost evenly
+• There was no smoothness amongst the
+team members
+• Occasionally lacking eye contact | • Analysis was done well overall, good
+reasoning with exhibits to support points
+• The flow was not as smooth due to lack of
+practice.
+• Sometimes, the presenters spoke too fast and
+it was hard to follow the presentation.
+• Time was not allocated evenly.",presentation,,
+D15_0180,Grade out of 100,presentation,,
+D15_0181,Appendix A: Sample Evaluation Rubric,other,,
+D15_0182,d,other,,
+D15_0184,Appendix B: Rubric for class participation,participation,,
+D15_0185,Outstanding Contributor (A):,participation,,
+D15_0186,• Well prepared and knowledgeable about the assigned reading,participation,,
+D15_0187,• Insightful comments and constructive criticism for the discussed issue; sometimes,participation,,
+D15_0188,provided a new direction for discussion,participation,,
+D15_0189,"• Shows leadership, but was not pushy, domineering, or overly talkative",participation,,
+D15_0190,• the quality of work would have been diminished significantly in her absence,participation,,
+D15_0191,Good Contributor (A-):,participation,,
+D15_0192,• Good knowledge and preparation regarding several issues,participation,,
+D15_0193,"• Ideas offered were usually substantive, generally provided useful insights, and",participation,,
+D15_0194,occasionally offered a new direction to consider,participation,,
+D15_0195,"• A constructive leader, but was not pushy, domineering, or overly talkative.",participation,,
+D15_0196,"• If this person had not been present, the quality of work would have been diminished",participation,,
+D15_0197,Marginal Contributor (B):,participation,,
+D15_0198,• Some knowledge and preparation regarding several issues,participation,,
+D15_0199,"• Ideas offered were occasionally substantive, but seldom provided clear insights or",participation,,
+D15_0200,offered new directions,participation,,
+D15_0201,only slightly,participation,,
+D15_0202,• Participate only in small-group activities with no large-group contributions,participation,,
+D15_0203,Inadequate Contributor (C):,participation,,
+D15_0204,• Almost no knowledge of the relevant issues,participation,,
+D15_0205,• Contributions to discussions reflect inadequate preparation,participation,,
+D15_0206,"• Ideas offered are rarely substantive, provide few, if any, insights, and never offer a",participation,,
+D15_0207,constructive direction. Integrative comments and effective arguments are absent.,participation,,
+D15_0208,"• Contributions are obscure, confused, and indicate a lack of familiarity with the fact of",participation,,
+D15_0209,the issues under discussion.,participation,,
+D15_0210,"• If this person were not present, the quality of the discussions would be unchanged.",participation,,
+D15_0212,Appendix C: Choose one of the following ways to access the SAS software,other,,
+D15_0213,Remotely Access a lab Computer to use SAS (if you can’t install your own SAS,other,,
+D15_0214,program for Windows),other,,
+D15_0215,1. Activate your McGill Two-Factor Authentication (2FA). This step is a MUST. You may,other,,
+D15_0216,choose to use your cell phone to receive passcode.,other,,
+D15_0217,"2. Connect to VPN. If needed, see How to Connect to VPN instructions.",other,,
+D15_0218,3. Click the MANAGEMENT tab at the top from AnyDesk.,other,,
+D15_0219,"4. Choose a computer whose status is available by clicking on the Connect icon, a pop up tab will",other,,
+D15_0220,appear at the bottom of your screen (or new Remote Desktop Connection screen).,other,,
+D15_0221,5. Find the downloaded app file in Step 4 and Click to connect. Enter your McGill email account,other,,
+D15_0222,and password.,other,,
+D15_0223,"6. For those using MacBook, you will be prompted to download an additional",other,,
+D15_0224,application. Click on the app store download on the far right and download Microsoft,other,,
+D15_0225,Remote Desktop.,other,,
+D15_0227,SAS OnDemand for Academics on cloud for free.,other,,
+D15_0228,"Good news for MacOS users, no need to install. Limit to 5G of data.",other,,
+D15_0229,Free SAS 9.4 download using your McGill email account for Windows,other,,
+D15_0230,OS computer (Not available for MacBook),other,,
+D15_0231,1. Log in McGill VPN,other,,
+D15_0232,2. Choose Windows version: 32bit or 64bit. Workstation version (Not server version),other,,
+D15_0233,3. Add to you cart,other,,
+D15_0234,4. Download both File: License File and SAS 9.4 TS1M5 Workstation for Windows 64-bit (or,other,,
+D15_0235,32-bit) (21G in size),other,,
+D15_0236,"5. From the downloaded SAS folder, launch the installation, find the path to load your License",other,,
+D15_0237,"File in Step 3, then follow the steps on screen to install.",other,,
+D15_0238,"Install Windows on MacBook, then Install SAS",other,,
+D15_0239,Note: There is not a version of SAS for the Mac OS X operating system. However you can,other,,
+D15_0240,install a Parallel Windows OS in you MacBook following the video below (Which I have tested on,other,,
+D15_0241,my own MacBook and recommended).,other,,
+D15_0242,1. Install Parallels Mac (additional Windows system) following the link below:,other,,
+D15_0243,"To install Windows on MacBook, you can refer to the following link:",other,,
+D15_0244,https://www.youtube.com/watch?v=qUfWTYkj4Q0,other,,
+D15_0245,Please backup your important documents/files in Mac just in case.,other,,
+D15_0246,2. Download SAS from McGill official website,other,,
+D15_0247,3. Google on “Open Parallels and install SAS”,other,,
+D15_0248,"You can choose Bootcamp installer to install your Windows system. You can choose ""I don't",other,,
+D15_0249,"have a Windows key"", and ""Continue to install offline"" when you don't have any other options",other,,
+D15_0250,in the pop-up windows in some later steps.,other,,
+D15_0252,1. Download the | Virtual Box | (link on the website) and create,other,,
+D15_0253,the SASUniversityEdition folder on your mac and then a subfolder myfolders under it.,other,,
+D15_0254,"If it says that the installation is failed, keep the VirtualBox.pkg open and open the",other,,
+D15_0255,"System & Preferences, Security & Privacy on the mac. Click ""Allow"" to allow the",other,,
+D15_0256,kernel extension.,other,,
+D15_0257,2. Download | SAS University Edition | . It might take a while and a few tries.,other,,
+D15_0258,3. | Impor | t the SAS | University Edition into VirtualBox. Then | share | the myfolders folde,other,,
+D15_0259,with VirtualBox.,other,,
+D15_0260,4. | Start | with a normal start. Open a web browser and go to http://localhost:10080 to start,other,,
+D15_0261,the studio.,other,,
+D15_0262,Install SAS Studio on MacBook (If you can’t install SAS program to you,other,,
+D15_0263,MacBook),other,,
+D15_0264,"Alternatively, you can install VirtualBox on your mac. VirtualBox will allow the user to run SAS",other,,
+D15_0265,inside a virtual machine and access SAS from Mac OS with the data and SAS programs in a folder,other,,
+D15_0266,on Mac. The link of the SAS website:,other,,
+D15_0267,Academic version: https://www.sas.com/en_us/software/on-demand-for-academics.html.,other,,
+D15_0268,r,other,,
+D15_0269,"• The default option here might be Linux, change it to mac.",other,,
+D15_0270,"Install Windows on Mac system with M1 chip, and then Install SAS",other,,
+D15_0271,https://www.thurrott.com/mobile/mac-and-macos/245959/apple-mac-mini-m1-the-parallels-,other,,
+D15_0272,desktop-experience,other,,
+D15_0273,The key is to download the filed called “Windows10_InsiderPreview_Client_ARM64_en-,other,,
+D15_0274,us_21286.VHDX” from:,other,,
+D15_0275,https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewARM64,other,,
+D15_0276,p.s:,other,,
+D15_0277,1. It does take a long time to download - both the Windows file and SAS.,other,,
+D15_0278,2. You cannot install a SAS Studio on your M1 Mac as VirtualBox does not support M1 yet,other,,
+D15_0279,in February 2021.,other,,
+D15_0280,"3. After installing Parallels, you should download SAS from McGill IT website - note that",other,,
+D15_0281,you should download two files: SAS and its license.,other,,
+D15_0282,4. Open Parallels and install SAS.,other,,
+D15_0283,"Note: There is not a version of SAS for the Mac OS X operating system. Alternatively, you",other,,
+D15_0284,"can install VirtualBox on mac, which will allow you to run SAS inside a virtual machine and",other,,
+D15_0285,access SAS from Mac OS with the data and SAS programs in a folder on Mac.,other,,
+D15_0286,Wharton Research Data Services (WRDS) platform,other,,
+D15_0287,• Course Code: ebacc93a,other,,
+D15_0288,• Course URL: https://wrds-www.wharton.upenn.edu/register/?user_type=class-student,other,,
+D15_0289,• You need the above Class Code when either registering for a new WRDS Class Student,other,,
+D15_0290,account or enrolling in this class with their existing WRDS account. The above URL pre-,other,,
+D15_0291,"populates the ""Class student with code"" user type.",other,,
