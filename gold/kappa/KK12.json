@@ -1,0 +1,21 @@
+{
+  "syllabus_id": "",
+  "course": {"code": "NMC265H1F", "title": "Archaeology In War Zones: Syria, Iraq, Afghanistan", "credits": null, "university": "University of Toronto"},
+  "term": {"name": null, "year": 2024, "year_inferred": true, "start_date": "2024-01-09", "end_date": null, "date_format": "mdy"},
+  "meetings": [
+    {"type": null, "days": ["Tue"], "start_time": "15:00", "end_time": "17:00", "location": "BF 215"}
+  ],
+  "people": [
+    {"role": "instructor", "name": "Lynn Welton", "email": "lynn.welton@utoronto.ca", "office": "Room 420, Bancroft Hall (4 Bancroft Avenue)", "office_hours": "Tuesday 12-2 pm, or by appointment"},
+    {"role": "TA", "name": null, "email": null, "office": null, "office_hours": null}
+  ],
+  "deliverables": [
+    {"name": "Responses to Readings", "type": "assignment", "date_start": null, "date_end": null, "time": null, "weight": 40, "flag": "no_date", "note": "Weekly, emailed to the instructor by 11:59pm on the Monday night before class. Each covers three discussion points plus your own thoughts. Top 8 of 11 weeks count, 5% each. Late submissions are not accepted."},
+    {"name": "Participation", "type": "participation", "date_start": null, "date_end": null, "time": null, "weight": 10, "flag": "no_date", "note": "Half for attendance (5%), half for active participation in class discussions (5%)."},
+    {"name": "Quiz", "type": "quiz", "date_start": "2024-01-23", "date_end": null, "time": null, "weight": 5, "flag": null, "note": "Basic timelines and geography of the conflicts in Syria, Iraq and Afghanistan. Week 3."},
+    {"name": "Bibliography", "type": "assignment", "date_start": "2024-03-05", "date_end": null, "time": null, "weight": 10, "flag": null, "note": "Annotated preliminary bibliography for the final paper (week 9)."},
+    {"name": "Written Assignment", "type": "assignment", "date_start": "2024-03-26", "date_end": null, "time": null, "weight": 15, "flag": null, "note": "Paper on a site in Syria, Iraq or Afghanistan that has been threatened or damaged by conflict (other Middle Eastern sites possible with prior approval). Three to four sections: archaeological significance; previous archaeological work; threats and damage during the conflict; any conservation or restoration since, if applicable. Week 12."},
+    {"name": "Online Final Test", "type": "exam", "date_start": "2024-04-01", "date_end": "2024-04-05", "time": null, "weight": 20, "flag": null, "note": "Open-book, long-answer questions, written online; aids permitted. Complete at any time during the final week. Submission window April 1-5 (about week 13)."}
+  ],
+  "notes": "No textbook; required readings are listed each week and should be read before that week's lecture. Readings are in PDF through the U of T library or on Quercus. Late assignments: 5% penalty per day unless arranged with the instructor before the deadline. Reading week is Feb 20 (week 7). The weekly schedule in the syllabus gives two sets of dates: Feb 6, Feb 13, Mar 5 and Mar 12 (weeks 5, 6, 9 and 10), and Feb 8, Feb 15, Mar 8 and Mar 15 for the same weeks. The graded dates use the Tuesday dates, which match the Tuesday class pattern. Term name is not stated; year 2024 is inferred from the Tuesday weekdays of the listed dates. Weights total 100."
+}
