@@ -1,0 +1,67 @@
+{
+  "syllabus_id": "KK25",
+  "course": {"code": "COMM 394", "title": "Environment, Society and Government", "credits": null, "university": "UBC"},
+  "term": {"name": "2024W1", "year": 2024, "year_inferred": false, "start_date": "2024-09-03", "end_date": "2024-12-06", "date_format": "mdy"},
+  "meetings": [
+    {"type": "lecture", "days": ["Tue", "Thu"], "start_time": "08:30", "end_time": "09:30", "location": "HA 345"},
+    {"type": "lecture", "days": ["Tue", "Thu"], "start_time": "09:30", "end_time": "11:00", "location": "HA 345"},
+    {"type": "lecture", "days": ["Tue", "Thu"], "start_time": "15:30", "end_time": "17:00", "location": "HA 345"}
+
+],
+  "people": [
+    {"role": "instructor", "name": "Steven Minns", "email": "steven.minns@sauder.ubc.ca", "office": "HA270", "office_hours": "Tuesdays 14.00-15.00"}
+  ],
+  "deliverables": [
+    {
+      "name": "Current affairs presentation",
+      "type": "presentation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Debate",
+      "type": "presentation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Midterm Exam",
+      "type": "exam",
+      "date_start": "2024-10-22",
+      "date_end": "2024-10-22",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Class participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": "Class times depend on class section: 105, 106, 109"
+}
