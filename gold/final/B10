@@ -1,0 +1,26 @@
+{
+  "syllabus_id": "B10",
+  "course": {"code": "NUTR217", "title": "Application of Food Fundamentals", "credits": 4.0, "university": "McGill"},
+  "term": {"name": "Winter 2018", "year": 2018, "year_inferred": false, "start_date": null, "end_date": null, "date_format": "mdy"},
+  "meetings": [
+    {"type": "lecture", "days": ["Mon"], "start_time": "11:35", "end_time": "14:25", "location": "CC1-163"},
+    {"type": "lab", "days": ["Tue", "Thu"], "start_time": "10:05", "end_time": "13:55", "location": "CC-215"}
+  ],
+  "people": [
+    {"role": "instructor", "name": "Dina Spigelski", "email": "Dina.spigelski@mcgill.ca", "office": "MS 3-039", "office_hours": "by appointment"},
+    {"role": "coordinator", "name": "Paul-Guy Duhamel", "email": "Paul-guy.duhamel@mcgill.ca", "office": null, "office_hours": null},
+    {"role": "TA", "name": "Abraham Anjarkouchian", "email": "Abraham.anjarkouchian@mail.mcgill.ca", "office": null, "office_hours": null},
+    {"role": "TA", "name": "Lucas Roldos Saibene", "email": "Lucas.roldos@mail.mcgill.ca", "office": null, "office_hours": null}
+  ],
+  "deliverables": [
+    {"name": "Laboratory performance", "type": "other", "date_start": "2018-01-29", "date_end": "2018-04-13", "time": null, "weight": 5, "flag": "recurring", "note": "Part of the 20% workshop mark. Labs 1-8, weeks of Jan 29 to Apr 9."},
+    {"name": "Lab submissions", "type": "assignment", "date_start": null, "date_end": null, "time": null, "weight": 5, "flag": null, "note": "Part of the 20% workshop mark."},
+    {"name": "Culinary Workshop Quiz", "type": "exam", "date_start": "2018-04-16", "date_end": "2018-04-16", "time": null, "weight": 10, "flag": null, "note": "Part of the 20% workshop mark."},
+    {"name": "In class activities/MyCourses forum", "type": "participation", "date_start": null, "date_end": null, "time": null, "weight": 5, "flag": null, "note": "1 mark per forum post, 1 per comment."},
+    {"name": "Recipe Proposal", "type": "assignment", "date_start": "2018-01-29", "date_end": "2018-01-29", "time": null, "weight": 5, "flag": null, "note": null},
+    {"name": "World Foods Project Purchase Order form", "type": "assignment", "date_start": "2018-02-16", "date_end": "2018-02-16", "time": null, "weight": null, "flag": null, "note": null},
+    {"name": "Midterm World Foods Project", "type": "project", "date_start": "2018-02-26", "date_end": "2018-03-16", "time": null, "weight": 20, "flag": null, "note": "Class presentations Feb 26-Mar 2 and Mar 12-16, demonstrations Mar 12-16. Each team's date is assigned the week of Jan 15."},
+    {"name": "Final Examination", "type": "exam", "date_start": null, "date_end": null, "time": null, "weight": 50, "flag": null, "note": "55% needed to pass the course."}
+  ],
+  "notes": "Final exam has no date. A missed workshop gets zero. Cumulative grade of 55% needed to pass the course."
+}

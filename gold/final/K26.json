@@ -1,0 +1,18 @@
+{
+  "syllabus_id": "K26",
+  "course": {"code": "LAW 143", "title": "Public Law", "credits": null, "university": "Queens"},
+  "term": {"name": "Fall 2026", "year": 2026, "year_inferred": false, "start_date": null, "end_date": null, "date_format": "mdy"},
+  "meetings": [
+    {"type": "lecture", "days": ["Tue"], "start_time": "10:00", "end_time": null, "location": "Rich Lab 104"},
+    {"type": "lecture", "days": ["Thu"], "start_time": "14:30", "end_time": null, "location": "Rich Lab 104"}
+  ],
+  "people": [
+    {"role": "instructor", "name": "Jacob Weinrib", "email": "jacob.weinrib@queensu.ca", "office": "544 Sutherland Hall", "office_hours": "Friday afternoon or by appointment. I will announce the time and location of weekly office hours in class."}
+  ],
+  "deliverables": [
+    {"name": "Show What You Know I", "type": "exam", "date_start": "2026-10-29", "date_end": "2026-10-29", "time": null, "weight": 25, "flag": null, "note": "In class, closed book. Fail-safe: counts only if it improves the final grade."},
+    {"name": "Show What You Know II", "type": "exam", "date_start": null, "date_end": null, "time": null, "weight": null, "flag": null, "note": "Held in the exam period, 3 hours, closed book. 75% if Show What You Know I counts, otherwise 100%."},
+    {"name": "Participation Bump", "type": "participation", "date_start": null, "date_end": null, "time": null, "weight": null, "flag": null, "note": "No formal grade. Can raise a grade on the cusp of a higher one."}
+  ],
+  "notes": "Final exam date not given (exam period)."
+}

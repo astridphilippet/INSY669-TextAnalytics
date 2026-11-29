@@ -1,0 +1,23 @@
+{
+  "syllabus_id": "P29",
+
+  "course": {"code": "EUS1011", "title": "Ruling Europe: The Making and Unmaking of Political Orders since the French Revolution", "credits": null, "university": "Maastricht"},
+
+  "term": {"name": "Period 2", "year": 2022, "year_inferred": false, "start_date": null, "end_date": null, "date_format": "dmy"},
+
+  "meetings": [
+    {"type": null, "days": ["Tue"], "start_time": "08:30", "end_time": "10:30", "location": "Franz Palm Lecture Hall, School of Business and Economics (SBE), TS53 A-1.01"}
+  ],
+
+  "people": [
+    {"role": "instructor", "name": "Dr Camilo Erlichman", "email": "c.erlichman@maastrichtuniversity.nl", "office": "GG 80-82, 0002A", "office_hours": "Appointments via e-mail only"},
+    {"role": "instructor", "name": "Dr Simone Gavazzi", "email": "s.gavazzi@maastrichtuniversity.nl", "office": "GG 76 1.13", "office_hours": "Appointments via e-mail or during Open Office Hours every Friday from 9 to 11"}
+  ],
+
+  "deliverables": [
+    {"name": "Final exam", "type": "exam", "date_start": "2022-12-22", "date_end": "2022-12-22", "time": "09:00", "weight": 100, "flag": null, "note": "Exam at the MECC on 22 December, 9.00-12.00. Source analysis 25% + essay 75% of the exam grade."},
+    {"name": "Participation", "type": "participation", "date_start": null, "date_end": null, "time": null, "weight": null, "flag": null, "note": "Not a weighted item: tutor may add +0.5 (outstanding) or -0.5 (poor) to the final course grade."}
+  ],
+
+  "notes": "Academic Year 2022/2023, Period 2. Lectures Tuesdays 8.30-10.30 a.m. The final exam is the only weighted assessment (100%)."
+}

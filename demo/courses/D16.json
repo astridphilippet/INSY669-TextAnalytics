@@ -1,0 +1,24 @@
+{
+  "syllabus_id": "D16",
+
+  "course": {"code": "INSY669", "title": "Text Analytics", "credits": null, "university": "McGill"},
+
+  "term": {"name": null, "year": 2026, "year_inferred": true, "start_date": "2026-08-31", "end_date": "2026-12-03", "date_format": "mdy"},
+
+  "meetings": [],
+
+  "people": [
+    {"role": "instructor", "name": "Taha Havakhor", "email": "taha.havakhor@mcgill.ca", "office": null, "office_hours": "By appointment"},
+    {"role": "TA", "name": "Raghav Patel", "email": "raghav.patel@mcgill.ca", "office": null, "office_hours": "By appointment"}
+  ],
+
+  "deliverables": [
+    {"name": "Attendance/Participation", "type": "participation", "date_start": null, "date_end": null, "time": null, "weight": 10, "flag": null, "note": "Up to 2 weeks of absence allowed; 0 credit for more than 2 weeks of absence."},
+    {"name": "Module Cases", "type": "assignment", "date_start": null, "date_end": null, "time": null, "weight": 10, "flag": "recurring", "note": "Done in teams. One case per module, due at the end of each module."},
+    {"name": "Quiz 1 (MCQs and fill-in-the-blank)", "type": "quiz", "date_start": "2026-10-19", "date_end": "2026-10-19", "time": null, "weight": 25, "flag": null, "note": "Oct 19"},
+    {"name": "Quiz 2 (MCQs and fill-in-the-blank)", "type": "quiz", "date_start": "2026-11-23", "date_end": "2026-11-23", "time": null, "weight": 25, "flag": null, "note": "Nov 23"},
+    {"name": "Group Project", "type": "project", "date_start": "2026-12-03", "date_end": "2026-12-03", "time": null, "weight": 30, "flag": null, "note": "Last class day. Schedule: Week 13 - Dec 3, Group Presentation In Class."}
+  ],
+
+  "notes": "DRAFT from PDF text, check against the PDF. No term name or year stated: 2026 inferred because the module dates (Aug 31, Sept 14, Oct 19, Nov 23) all fall on Mondays in 2026. Dec 3, 2026 is a Thursday. Term start/end taken from Week 1 (Aug 31) and Week 13 (Dec 3). No class times in the text."
+}

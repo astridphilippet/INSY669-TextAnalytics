@@ -1,0 +1,26 @@
+{
+  "syllabus_id": "K12",
+
+  "course": {"code": "NMC265", "title": "Archaeology in War Zones: Syria, Iraq, Afghanistan", "credits": null, "university": "Queens"},
+
+  "term": {"name": "Winter", "year": 2024, "year_inferred": true, "start_date": "2024-01-09", "end_date": "2024-04-02", "date_format": "mdy"},
+
+  "meetings": [
+    {"type": null, "days": ["Tue"], "start_time": "15:00", "end_time": "17:00", "location": "BF 215"}
+  ],
+
+  "people": [
+    {"role": "instructor", "name": "Lynn Welton", "email": "lynn.welton@utoronto.ca", "office": "Room 420, Bancroft Hall", "office_hours": "Tuesday 12-2 pm, or by appointment"}
+  ],
+
+  "deliverables": [
+    {"name": "Responses to Readings", "type": "assignment", "date_start": null, "date_end": null, "time": null, "weight": 40, "flag": "recurring", "note": "Top 8 marks of 11 weeks count, 5% each"},
+    {"name": "Participation", "type": "participation", "date_start": null, "date_end": null, "time": null, "weight": 10, "flag": null, "note": null},
+    {"name": "Quiz", "type": "quiz", "date_start": "2024-01-23", "date_end": "2024-01-23", "time": null, "weight": 5, "flag": null, "note": "WEEK 3—January 23"},
+    {"name": "Bibliography", "type": "assignment", "date_start": "2024-03-05", "date_end": "2024-03-05", "time": null, "weight": 10, "flag": null, "note": "WEEK 9—March 5"},
+    {"name": "Written assignment", "type": "assignment", "date_start": "2024-03-26", "date_end": "2024-03-26", "time": null, "weight": 15, "flag": null, "note": "WEEK 12—March 26"},
+    {"name": "Online Final Test", "type": "exam", "date_start": "2024-04-01", "date_end": "2024-04-07", "time": null, "weight": 20, "flag": "tentative", "note": "~WEEK 13"}
+  ],
+
+  "notes": "Reading week Feb 20, no class"
+}
