@@ -1,0 +1,80 @@
+{
+  "syllabus_id": "B17",
+  "course": {
+    "code": "FDSC251",
+    "title": "Food Chemistry 1",
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Winter",
+    "year": 2023,
+    "year_inferred": true,
+    "start_date": "2023-01-17",
+    "end_date": "2023-04-04",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "start_time": "11:30",
+      "end_time": "12:55",
+      "location": "CC163"
+    },
+    {
+      "type": "lab",
+      "days": [
+        "Tue"
+      ],
+      "start_time": "14:30",
+      "end_time": "17:30",
+      "location": "MSB-031"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Ashraf A. Ismail",
+      "email": "Ashraf.Ismail@mcgill.ca;",
+      "office": "MS3-068",
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm Exam",
+      "type": "exam",
+      "date_start": "2023-02-21",
+      "date_end": "2023-02-21",
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Laboratory Reports",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": "recurring",
+      "note": null
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 55,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": "Date put as 2023. We know it is 2017 since it is our syllabus but 2023 and 2017 have similar calendars. We chose those most recent year because we assume that someone using this model would have a more recent syllabus."
+}

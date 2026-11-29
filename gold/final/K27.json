@@ -1,0 +1,98 @@
+{
+  "syllabus_id": "K27",
+  "course": {
+    "code": "LAW193",
+    "title": "Torts",
+    "credits": null,
+    "university": "Queens"
+  },
+  "term": {
+    "name": "Fall-Winter",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": "2026-09-11",
+    "end_date": "2027-04-05",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Wed"
+      ],
+      "start_time": "10:00",
+      "end_time": "11:30",
+      "location": "Law Building 400"
+    },
+    {
+      "type": "lecture",
+      "days": [
+        "Wed"
+      ],
+      "start_time": "08:30",
+      "end_time": "10:00",
+      "location": "Law Building 400"
+    },
+    {
+      "type": "lecture",
+      "days": [
+        "Fri"
+      ],
+      "start_time": "10:00",
+      "end_time": "11:30",
+      "location": "Law Building 400"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Hugo Choquette,",
+      "email": "hugo.choquette@queensu.ca",
+      "office": "https://queensu.zoom.us/j/94742956530?pwd=8c6QfFRyaPkShNZUQ3FWJ7sBS6Mwla.1&from=addon#success",
+      "office_hours": "Mondays 10:00–11:00 a.m. (virtual only—Zoom link here); Wednesdays 1:00–2:00 p.m. (in office); or by appointment"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm Examination",
+      "type": "exam",
+      "date_start": "2026-12-01",
+      "date_end": "2026-12-01",
+      "time": "13:00",
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Examination",
+      "type": "exam",
+      "date_start": "2027-04-14",
+      "date_end": "2027-04-14",
+      "time": "13:00",
+      "weight": 55,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Judicial Opinion Assignement",
+      "type": "assignment",
+      "date_start": "2027-02-08",
+      "date_end": "2027-02-08",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": "Midterm weight increased to 25% if grade on midterm is higher than grade on final examination, final reduced to 40%"
+}

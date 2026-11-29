@@ -1,0 +1,167 @@
+{
+  "syllabus_id": "K5",
+  "course": {
+    "code": "RSM 415 H1 S",
+    "title": "Strategic Decisions in Operations",
+    "credits": null,
+    "university": "UofT"
+  },
+  "term": {
+    "name": "Winter",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": "2026-01-06",
+    "end_date": "2026-03-31",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Tue"
+      ],
+      "start_time": "13:00",
+      "end_time": "15:00",
+      "location": "L101"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Vahid Roshanaei",
+      "email": "v.roshanaei@utoronto.ca",
+      "office": "Room 419",
+      "office_hours": "Tuesdays 10:30 am to 12:30 pm and by appointment"
+    },
+    {
+      "role": "TA",
+      "name": "Fiorella Torres Nino",
+      "email": "fiorella.torres@rotman.utoronto.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Class Participation/Attendance",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Quiz 1",
+      "type": "exam",
+      "date_start": "2026-01-06",
+      "date_end": "2026-01-06",
+      "time": null,
+      "weight": 2.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Quiz 2",
+      "type": "exam",
+      "date_start": "2026-01-20",
+      "date_end": "2026-01-20",
+      "time": null,
+      "weight": 2.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Quiz 3",
+      "type": "exam",
+      "date_start": "2026-02-03",
+      "date_end": "2026-02-03",
+      "time": null,
+      "weight": 2.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Quiz 4",
+      "type": "exam",
+      "date_start": "2026-02-24",
+      "date_end": "2026-02-24",
+      "time": null,
+      "weight": 2.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Quiz 5",
+      "type": "exam",
+      "date_start": "2026-03-17",
+      "date_end": "2026-03-17",
+      "time": null,
+      "weight": 2.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Quiz 6",
+      "type": "exam",
+      "date_start": "2026-03-31",
+      "date_end": "2026-03-31",
+      "time": null,
+      "weight": 2.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Case Write up",
+      "type": "assignment",
+      "date_start": "2026-01-18",
+      "date_end": "2026-01-18",
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Case Write up",
+      "type": "assignment",
+      "date_start": "2026-02-01",
+      "date_end": "2026-02-01",
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Case Write up",
+      "type": "assignment",
+      "date_start": "2026-02-24",
+      "date_end": "2026-02-24",
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Case Write up",
+      "type": "assignment",
+      "date_start": "2026-03-15",
+      "date_end": "2026-03-15",
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}
