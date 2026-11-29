@@ -438,3 +438,51 @@ def to_ics(courses, include_classes=True):
             out.append("END:VEVENT")
     out.append("END:VCALENDAR")
     return "\r\n".join(out) + "\r\n"
+
+
+# ---------- pipeline check: compare an extraction with its answer key ----------
+
+def _name_key(s):
+    import re as _re
+    return " ".join(_re.findall(r"[a-z0-9]+", str(s or "").lower()))
+
+
+def _similar(a, b):
+    from difflib import SequenceMatcher
+    a, b = _name_key(a), _name_key(b)
+    if not a or not b:
+        return 0.0
+    if a in b or b in a:
+        return 1.0
+    return SequenceMatcher(None, a, b).ratio()
+
+
+def compare_to_gold(pred, gold, threshold=0.6):
+    """Match each answer-key deliverable to the closest extracted one (by name), then check its date
+    and weight. A quick demo check, not the official evaluator (evaluate.ipynb).
+    Returns (rows, extra): one row per answer-key item, and the extracted items that matched nothing."""
+    preds = list(pred.get("deliverables") or [])
+    used, rows = set(), []
+    for g in gold.get("deliverables") or []:
+        best, score = None, 0.0
+        for i, p in enumerate(preds):
+            if i in used:
+                continue
+            s = _similar(g.get("name"), p.get("name"))
+            if s > score:
+                best, score = i, s
+        p = preds[best] if best is not None and score >= threshold else None
+        if p is not None:
+            used.add(best)
+        w = lambda d: float(d["weight"]) if _num(d.get("weight")) else None
+        rows.append({
+            "Answer key": g.get("name"),
+            "Key date": when_label(g),
+            "Extracted as": p.get("name") if p else None,
+            "Extracted date": when_label(p) if p else None,
+            "Found": p is not None,
+            "Date right": p is not None and dates_of(g) == dates_of(p),
+            "Weight right": p is not None and w(g) == w(p),
+        })
+    extra = [p for i, p in enumerate(preds) if i not in used]
+    return rows, extra

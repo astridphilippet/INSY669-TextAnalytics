@@ -15,7 +15,7 @@ import streamlit as st
 
 import sam_core as core
 
-HERE = Path(__file__).parent
+HERE = Path(__file__).resolve().parent
 st.set_page_config(page_title="SAM - Student Agenda Maker", page_icon="📅", layout="wide")
 
 # Validated categorical palette (dataviz reference palette, light mode), assigned in fixed order.
@@ -87,26 +87,132 @@ e = html.escape
 
 
 # ---------------- data ----------------
+REPO = HERE.parent
+PRED_DIR = REPO / "outputs" / "predictions"     # Alek's saved runs (one folder per approach)
+GOLD_DIR = REPO / "gold" / "final"              # answer keys for the test syllabi
+EXTRACT_DIR = HERE / "extracted"                # PDFs run through SAM from this page
+APPROACHES = {"A3": "✨ SAM (full pipeline, needs the API key)",
+              "A1": "📏 Rules only (no AI, works offline)",
+              "A2": "💬 Generic chatbot prompt (baseline)"}
+
+
+@st.cache_resource(show_spinner=False)
+def pipeline():
+    """Alek's extractor (src/extract.py), imported once."""
+    import sys
+    if str(REPO) not in sys.path:
+        sys.path.insert(0, str(REPO))
+    from src import extract as X
+    return X
+
+
+def pdf_id(name, data):
+    """Keep a team ID (K29-Queens-LAW171.pdf -> K29); otherwise a short ID from the file's content."""
+    import hashlib
+    import re
+    m = re.match(r"^([A-Z]{1,2}\d+)(?:\s*-|$)", Path(name).stem)
+    return m.group(1) if m else "U" + hashlib.sha1(data).hexdigest()[:6]
+
+
+def run_pipeline(files, approach):
+    """PDF -> gold-format JSON with src/extract.py; saves the PDF (for the viewer) and the result."""
+    import time
+    X = pipeline()
+    (HERE / "pdfs").mkdir(exist_ok=True)
+    EXTRACT_DIR.mkdir(exist_ok=True)
+    log = []
+    for f in files:
+        data = f.getvalue()
+        sid = pdf_id(f.name, data)
+        pdf = HERE / "pdfs" / f"{sid}.pdf"
+        pdf.write_bytes(data)
+        (X.CACHE_DIR / "blocks" / f"{sid}.json").unlink(missing_ok=True)   # always re-read this PDF
+        t0 = time.time()
+        rec, meta = X.extract_with_meta(str(pdf), approach)
+        secs = time.time() - t0
+        if meta.get("error"):
+            log.append(("error", f"{f.name}: {meta['error']}"))
+            continue
+        rec["syllabus_id"] = sid
+        core.save_course(rec, EXTRACT_DIR / f"{sid}.json")
+        fixed = " · fixed itself after the checks" if meta.get("repaired") else ""
+        log.append(("ok", f"{f.name} → {sid}: {len(rec['deliverables'])} graded items, "
+                          f"{len(rec['meetings'])} class slots in {secs:.0f}s ({approach}){fixed}"))
+    st.session_state["run_log"] = log
+
+
 with st.sidebar:
     st.markdown("### 📥 Your syllabi")
-    uploads = st.file_uploader("Drop course JSON files here", type="json", accept_multiple_files=True,
-                               help="One file per course, in the SAM format (see gold/_template.json).")
+    source = st.radio("Courses from", ["Demo courses", "Run SAM on PDFs", "Pipeline test results", "Upload JSON"],
+                      key="source", label_visibility="collapsed")
+    uploads, pred_pick = None, None
+    if source == "Run SAM on PDFs":
+        files = st.file_uploader("Drop syllabus PDFs", type="pdf", accept_multiple_files=True,
+                                 help="Saved in demo/pdfs/ on this computer only (PDFs are never pushed to GitHub).")
+        approach = st.selectbox("Extractor", list(APPROACHES), format_func=APPROACHES.get)
+        try:
+            has_key = bool(pipeline().load_api_key())
+        except Exception as exc:  # pipeline can't be imported (missing package, etc.)
+            has_key = False
+            st.error(f"Can't load the pipeline: {type(exc).__name__}: {exc}")
+        if approach != "A1" and not has_key:
+            st.warning("No LLM_API_KEY in the .env file at the repo root, so this extractor can't run. "
+                       "Rules only (A1) works without it.")
+        if st.button("Extract", type="primary", disabled=not files):
+            with st.spinner("Reading the syllabi… (about 20–60 s per PDF with the LLM)"):
+                run_pipeline(files, approach)
+        for kind, msg in st.session_state.get("run_log", []):
+            (st.success if kind == "ok" else st.error)(msg)
+        done = sorted(p.stem for p in EXTRACT_DIR.glob("*.json")) if EXTRACT_DIR.exists() else []
+        if done and st.button(f"🗑️ Clear {len(done)} extracted course(s)"):
+            for p in EXTRACT_DIR.glob("*.json"):
+                p.unlink()
+            st.session_state.pop("run_log", None)
+            st.rerun()
+    elif source == "Pipeline test results":
+        folders = sorted(p.name for p in PRED_DIR.iterdir() if p.is_dir()) if PRED_DIR.exists() else []
+        if folders:
+            run = st.selectbox("Approach", folders, index=folders.index("A3_full") if "A3_full" in folders else 0,
+                               help="Saved predictions in outputs/predictions/ (read-only here).")
+            ids = sorted((p.stem for p in (PRED_DIR / run).glob("*.json")),
+                         key=lambda x: (x[0], int(x[1:]) if x[1:].isdigit() else 0))
+            keyed = [i for i in ids if (GOLD_DIR / f"{i}.json").exists()]
+            pred_pick = (run, st.multiselect("Syllabi", ids, default=keyed[:4],
+                                             help=f"{len(keyed)} of these have an answer key in gold/final."))
+    elif source == "Upload JSON":
+        uploads = st.file_uploader("Drop course JSON files here", type="json", accept_multiple_files=True,
+                                   help="One file per course, in the SAM format (see gold/_template.json).")
 
-if uploads:
+if source == "Run SAM on PDFs":
+    courses = core.load_folder(EXTRACT_DIR) if EXTRACT_DIR.exists() else []
+elif pred_pick:
+    run, picked = pred_pick
+    courses = [core.load_course((PRED_DIR / run / f"{i}.json").read_text(encoding="utf-8"), fallback_code=i)
+               for i in picked]   # loaded as text: edits are downloaded, never written over the predictions
+elif uploads:
     courses = [core.load_course(f.getvalue().decode("utf-8"), fallback_code=Path(f.name).stem) for f in uploads]
-else:
+elif source == "Demo courses":
     courses = core.load_folder(HERE / "courses") or core.load_folder(HERE / "sample_data")
+else:
+    courses = []
+
+seen_codes = {}
+for c in courses:   # two syllabi can share a course code: keep them apart
+    k = core.code(c)
+    seen_codes[k] = seen_codes.get(k, 0) + 1
+    if seen_codes[k] > 1:
+        c["course"]["code"] = f"{k} ({c.get('syllabus_id')})"
 
 courses = sorted(courses, key=core.code)
 COLOR = {core.code(c): (PALETTE[i] if i < len(PALETTE) else OVERFLOW) for i, c in enumerate(courses)}
 
 with st.sidebar:
-    if uploads:
+    if courses and source != "Demo courses":
         n_dl = sum(len(c["deliverables"]) for c in courses)
         n_cls = sum(len(m.get("days") or []) for c in courses for m in c["meetings"])
-        st.success(f"Read {len(courses)} syllabi: {n_dl} graded items, {n_cls} weekly class slots.")
-    else:
-        st.caption(f"Showing {len(courses)} demo course(s). Upload files to use your own.")
+        st.caption(f"{len(courses)} syllabi: {n_dl} graded items, {n_cls} weekly class slots.")
+    elif source == "Demo courses":
+        st.caption(f"Showing {len(courses)} demo course(s).")
     shown = st.multiselect("Courses", [core.code(c) for c in courses], default=[core.code(c) for c in courses])
     try:  # optional ?today=YYYY-MM-DD in the URL, handy for presenting
         start_day = date.fromisoformat(st.query_params.get("today"))
@@ -204,28 +310,49 @@ def _iso(v):
 
 
 ROLES = ["instructor", "TA", "coordinator"]
+TIMES = [f"{h:02d}:{m:02d}" for h in range(7, 23) for m in range(0, 60, 5)] + ["23:00", "23:30", "23:59"]
+DAY_COMBOS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun", "Mon, Wed", "Tue, Thu", "Mon, Wed, Fri",
+              "Mon, Thu", "Tue, Fri", "Wed, Fri", "Mon, Tue, Wed, Thu", "Mon, Tue, Wed, Thu, Fri"]
+HAS_MULTI = hasattr(st.column_config, "MultiselectColumn")   # newer Streamlit: pick several days in one cell
+
+
+def time_options(*values):
+    """The 5-minute list, plus any time already in the data (so nothing disappears)."""
+    extra = {core.parse_time(v) or str(v) for v in values if not _blank(v)}
+    return sorted(set(TIMES) | extra)
+
+
+def time_column(values, help_):
+    return st.column_config.SelectboxColumn(options=time_options(*values), help=help_)
 
 
 @st.cache_data(show_spinner=False)
 def _pdf_page(path, mtime, page):
-    return core.render_pdf_page(path, page)
+    """One page as PNG bytes, rendered sharp enough to zoom in."""
+    import io
+    buf = io.BytesIO()
+    core.render_pdf_page(path, page, scale=2.5).save(buf, format="PNG")
+    return buf.getvalue()
 
 
 def show_pdf(c, key):
     """Show the syllabus PDF next to the data, or let the student attach it."""
+    import base64
     sid = c.get("syllabus_id") or core.code(c)
     path = core.find_pdf({"syllabus_id": sid}, PDF_DIRS)
     if path:
         n = core.pdf_page_count(path)
-        a, b = st.columns([3, 1])
-        page = b.number_input("Page", 1, n, 1, key=key + "-page")
-        b.caption(f"{n} page(s) · {path.name}")
-        b.download_button("⬇️ Open PDF", path.read_bytes(), file_name=path.name, mime="application/pdf", key=key + "-dl")
-        img = _pdf_page(str(path), path.stat().st_mtime, int(page))
-        try:  # newer Streamlit
-            a.image(img, width="stretch")
-        except Exception:  # older Streamlit
-            a.image(img, use_container_width=True)
+        a, b, d = st.columns([1, 1, 1])
+        page = a.number_input("Page", 1, n, 1, key=key + "-page")
+        zoom = b.selectbox("Zoom", [100, 150, 200, 250], index=1, key=key + "-zoom", format_func=lambda z: f"{z}%")
+        d.download_button("⬇️ Open PDF", path.read_bytes(), file_name=path.name, mime="application/pdf",
+                          key=key + "-dl")
+        d.caption(f"{n} page(s)")
+        png = base64.b64encode(_pdf_page(str(path), path.stat().st_mtime, int(page))).decode()
+        # Scrollable frame: zoom past the width and scroll around the page.
+        st.markdown(f'''<div style="height:720px; overflow:auto; border:1px solid #e7e7e7; border-radius:8px;
+                    background:#f9f9f9"><img src="data:image/png;base64,{png}" style="width:{zoom}%; max-width:none;
+                    display:block"></div>''', unsafe_allow_html=True)
     else:
         up = st.file_uploader("Attach the syllabus PDF to view it here", type="pdf", key=key + "-up",
                               help="Saved in demo/pdfs/ on this computer only (PDFs are never pushed to GitHub).")
@@ -241,7 +368,7 @@ def edit_course(c):
     k = f"edit-{c.get('_path') or core.code(c)}"
     info, term = c["course"], c["term"]
     st.caption("Fix anything the extraction got wrong, or update it (e.g. a new TA). Add rows at the bottom of a "
-               "table; delete a row by selecting it (left edge) and pressing Delete or the bin icon.")
+               "table. To delete rows, tick them on the left edge (Shift-click for several) and press Delete or the bin icon.")
     with st.expander("📄 Compare with the syllabus PDF"):
         show_pdf(c, k + "-pdf")
 
@@ -267,18 +394,26 @@ def edit_course(c):
             "Office hours": st.column_config.TextColumn(width="medium")})
 
     st.markdown("**Classes**")
+    ms = c["meetings"]
+    if HAS_MULTI:
+        days_col = st.column_config.MultiselectColumn(options=core.DAYS, help="Pick one or more days")
+        days_val = lambda m: list(m.get("days") or [])
+    else:
+        combos = DAY_COMBOS + sorted({", ".join(m.get("days") or []) for m in ms} - set(DAY_COMBOS) - {""})
+        days_col = st.column_config.SelectboxColumn(options=combos, help="Pick the class days")
+        days_val = lambda m: ", ".join(m.get("days") or [])
     meet_df = st.data_editor(pd.DataFrame([{
         "Type": m.get("type") or "",
-        "Days": ", ".join(m.get("days") or []),
-        "Start": m.get("start_time") or "",
-        "End": m.get("end_time") or "",
+        "Days": days_val(m),
+        "Start": core.parse_time(m.get("start_time")) or m.get("start_time") or "",
+        "End": core.parse_time(m.get("end_time")) or m.get("end_time") or "",
         "Location": m.get("location") or "",
-    } for m in c["meetings"]], columns=["Type", "Days", "Start", "End", "Location"]),
+    } for m in ms], columns=["Type", "Days", "Start", "End", "Location"]),
         hide_index=True, num_rows="dynamic", key=k + "-meet", column_config={
             "Type": st.column_config.SelectboxColumn(options=MEETING_TYPES),
-            "Days": st.column_config.TextColumn(help="Any format: Fri, friday, Mon/Wed, Monday and Wednesday"),
-            "Start": st.column_config.TextColumn(help="Any format: 14:35, 2:35pm, 2:35 PM"),
-            "End": st.column_config.TextColumn(help="Any format: 15:55, 3:55pm")})
+            "Days": days_col,
+            "Start": time_column([m.get("start_time") for m in ms], "Pick a time (type to jump, e.g. 14:3)"),
+            "End": time_column([m.get("end_time") for m in ms], "Pick a time (type to jump, e.g. 15:5)")})
 
     st.markdown("**Graded items**")
     del_df = st.data_editor(pd.DataFrame([{
@@ -286,7 +421,7 @@ def edit_course(c):
         "Type": d.get("type") or "",
         "Date": core._date(d.get("date_start")),
         "Until": core._date(d.get("date_end")),
-        "Time": d.get("time") or "",
+        "Time": core.parse_time(d.get("time")) or d.get("time") or "",
         "Weight %": float(d["weight"]) if core._num(d.get("weight")) else None,
         "Flag": d.get("flag") or "",
         "Note": d.get("note") or "",
@@ -295,7 +430,7 @@ def edit_course(c):
             "Type": st.column_config.SelectboxColumn(options=sorted(core.DELIVERABLE_TYPES)),
             "Date": st.column_config.DateColumn(format="YYYY-MM-DD"),
             "Until": st.column_config.DateColumn(format="YYYY-MM-DD", help="Last day, for ranges like 'Week 7'. Leave empty for a single date."),
-            "Time": st.column_config.TextColumn(help="Any format: 23:59, 11:59pm"),
+            "Time": time_column([d.get("time") for d in c["deliverables"]], "Pick a time (23:59 is at the end)"),
             "Weight %": st.column_config.NumberColumn(min_value=0, max_value=100, format="%g"),
             "Flag": st.column_config.SelectboxColumn(options=FLAG_OPTIONS)})
     total = pd.to_numeric(del_df["Weight %"], errors="coerce").fillna(0).sum()
@@ -366,7 +501,8 @@ st.markdown('<div class="sam-sub">Student Agenda Maker: every deadline, class an
             unsafe_allow_html=True)
 
 if not active:
-    st.info("Pick at least one course in the sidebar.")
+    st.info("Drop syllabus PDFs in the sidebar and press Extract." if source == "Run SAM on PDFs" and not courses
+            else "Pick at least one course in the sidebar.")
     st.stop()
 
 upcoming = dated[dated["d1"] >= today].sort_values("d0")
@@ -385,8 +521,8 @@ st.markdown(f"""<div class="sam-tiles">
     <div class="sm">weeks with 3+ deadlines or 40%+ at stake</div></div>
 </div>""", unsafe_allow_html=True)
 
-t_agenda, t_cal, t_crunch, t_grade, t_courses = st.tabs(
-    ["🗒️ Agenda", "🗓️ Calendar", "🔥 Crunch weeks", "🎯 Grades", "📚 Courses"])
+t_agenda, t_cal, t_courses, t_grade, t_crunch = st.tabs(
+    ["🗒️ Agenda", "🗓️ Calendar", "📚 Courses", "🎯 Grades", "🔥 Crunch weeks"])
 
 # ---------------- agenda ----------------
 with t_agenda:
@@ -654,6 +790,22 @@ with t_grade:
                     "Score": st.column_config.TextColumn(width="small", help="25/25 · 18.5/20 · 92% · 25"),
                     "Skip": st.column_config.CheckboxColumn(width="small", help="Only for optional items you won't do"),
                 })
+            with_score = [names[i] for i, r in edited.iterrows() if not _blank(r["Score"])]
+            if with_score:
+                c1, c2, c3 = st.columns([5, 2, 2])
+                to_clear = c1.multiselect("Clear scores", with_score, key=f"clear-{pick}",
+                                          placeholder="Pick items to clear")
+                clear_all = c3.button("Clear all", key=f"clear-all-{pick}")
+                if c2.button("Clear", key=f"clear-sel-{pick}", disabled=not to_clear) or clear_all:
+                    gone = set(with_score) if clear_all else set(to_clear)
+                    base = edited.copy()
+                    for i in range(len(base)):
+                        if names[i] in gone:
+                            base.at[i, "Score"] = ""
+                    st.session_state[base_key] = base          # new starting table…
+                    st.session_state.pop(f"grades-{pick}", None)  # …and forget the old edits on top of it
+                    st.session_state.pop(f"clear-{pick}", None)
+                    st.rerun()
             readings_box = st.empty()
 
         scores, skip, now, problems, readings = {}, set(), {}, [], []
