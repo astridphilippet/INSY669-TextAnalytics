@@ -72,6 +72,88 @@ def code(course):
     return course["course"]["code"]
 
 
+# ---------- lenient input parsing (for the editor) ----------
+
+_DAY_NAMES = {"mo": "Mon", "tu": "Tue", "we": "Wed", "th": "Thu", "fr": "Fri", "sa": "Sat", "su": "Sun"}
+
+
+def parse_days(text):
+    """'Fri', 'friday', 'FRI', 'Mon/Wed', 'Mon & Wed', 'Monday and Wednesday', 'Tues, Thurs'
+    -> (['Mon', 'Wed'], [words it could not read]). Single letters are not guessed (T could be Tue or Thu)."""
+    if text is None:
+        return [], []
+    if isinstance(text, (list, tuple)):
+        text = ", ".join(str(t) for t in text)
+    words = [w for w in __import__("re").split(r"[\s,;/&+]+|\band\b", str(text), flags=2) if w and w.strip()]
+    days, unknown = [], []
+    for w in words:
+        key = w.strip().lower()[:2]
+        day = _DAY_NAMES.get(key) if len(w.strip()) >= 2 else None
+        if day:
+            if day not in days:
+                days.append(day)
+        else:
+            unknown.append(w.strip())
+    return days, unknown
+
+
+def parse_time(text):
+    """'14:35', '2:35pm', '2:35 PM', '2.35 p.m.', '2pm', '08:05', '8h05' -> 'HH:MM' (24h), else None."""
+    if text is None:
+        return None
+    t = str(text).strip().lower().replace(".", ":").replace("h", ":").replace(" ", "")
+    t = t.replace("a:m:", "am").replace("p:m:", "pm").replace("a:m", "am").replace("p:m", "pm")
+    m = __import__("re").fullmatch(r"(\d{1,2})(?::(\d{2}))?(am|pm)?", t)
+    if not m:
+        return None
+    h, mins, ampm = int(m.group(1)), int(m.group(2) or 0), m.group(3)
+    if ampm == "pm" and h < 12:
+        h += 12
+    if ampm == "am" and h == 12:
+        h = 0
+    if not m.group(2) and not ampm:
+        return None  # a bare number like "2" is too ambiguous
+    if h > 23 or mins > 59:
+        return None
+    return f"{h:02d}:{mins:02d}"
+
+
+# ---------- syllabus PDFs ----------
+
+def find_pdf(course, folders):
+    """The syllabus PDF for a course: <id>.pdf, or a Drive-style name '<id>-University-COURSE.pdf'."""
+    import re as _re
+    sid = course.get("syllabus_id") or ""
+    for folder in folders:
+        folder = Path(folder)
+        if not folder.is_dir() or not sid:
+            continue
+        for p in sorted(folder.glob("*.pdf")):
+            if p.stem == sid or _re.match(rf"^{_re.escape(sid)}\s*-", p.name):
+                return p
+    return None
+
+
+def pdf_page_count(path):
+    import pypdfium2 as pdfium
+    pdf = pdfium.PdfDocument(str(path))
+    try:
+        return len(pdf)
+    finally:
+        pdf.close()
+
+
+def render_pdf_page(path, page_number, scale=1.6):
+    """One page (1-based) as a PIL image."""
+    import pypdfium2 as pdfium
+    pdf = pdfium.PdfDocument(str(path))
+    try:
+        page = pdf[page_number - 1]
+        return page.render(scale=scale).to_pil()
+    finally:
+        pdf.close()
+
+
 def _date(s):
     try:
         return date.fromisoformat(s) if s else None

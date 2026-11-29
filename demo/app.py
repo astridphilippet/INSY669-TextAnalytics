@@ -63,6 +63,19 @@ st.markdown("""
            font-size:0.72rem; line-height:1.25; color:#191919; background:#f3f3f3; border-radius:4px;
            border-left:4px solid; padding:2px 5px; margin-top:4px;}
 .sam-pill.cls {background:transparent; color:#666666;}
+.ev {position:relative; display:block; outline:none; cursor:pointer;}
+.ev:hover .sam-pill {background:#e9f2fc;}
+.ev:focus .sam-pill {outline:2px solid #257de0; outline-offset:1px;}
+.ev .pop {display:none; position:absolute; z-index:1000; top:calc(100% + 6px); left:0; width:270px;
+          background:#fff; border:1px solid rgba(11,11,11,0.15); border-radius:10px;
+          box-shadow:0 10px 28px rgba(0,0,0,0.14); padding:10px 12px; font-size:0.8rem; line-height:1.45;
+          color:#191919; white-space:normal; cursor:default;}
+.ev.right .pop {left:auto; right:0;}
+.ev:focus .pop, .ev:focus-within .pop {display:block;}
+.pop .pt {font-weight:700; font-size:0.85rem; margin-bottom:2px;}
+.pop .ps {color:#666666; margin-bottom:6px;}
+.pop .row {display:flex; gap:8px;} .pop .k {color:#666666; min-width:64px;}
+.sam-hint {color:#666666; font-size:0.8rem; margin:-4px 0 8px;}
 .sam-course {background:#fff; border:1px solid rgba(11,11,11,0.10); border-radius:12px; padding:14px 16px; margin-bottom:12px;}
 .sam-course h4 {margin:0 0 2px 0; font-size:1.1rem; padding:0;}
 .sam-status {display:inline-block; border-radius:8px; padding:6px 10px; font-weight:600; color:#191919;
@@ -105,6 +118,8 @@ with st.sidebar:
     show_classes = st.toggle("Show classes on the calendar", value=True)
 
 active = [c for c in courses if core.code(c) in shown]
+BY_CODE = {core.code(c): c for c in courses}
+PDF_DIRS = [HERE / "pdfs", HERE.parent / "data" / "raw"]
 df = core.merge(active)
 dated = df.dropna(subset=["date_start"]).copy()
 dated["d0"] = dated["date_start"].dt.date
@@ -188,20 +203,68 @@ def _iso(v):
     return str(v)[:10]
 
 
+ROLES = ["instructor", "TA", "coordinator"]
+
+
+@st.cache_data(show_spinner=False)
+def _pdf_page(path, mtime, page):
+    return core.render_pdf_page(path, page)
+
+
+def show_pdf(c, key):
+    """Show the syllabus PDF next to the data, or let the student attach it."""
+    sid = c.get("syllabus_id") or core.code(c)
+    path = core.find_pdf({"syllabus_id": sid}, PDF_DIRS)
+    if path:
+        n = core.pdf_page_count(path)
+        a, b = st.columns([3, 1])
+        page = b.number_input("Page", 1, n, 1, key=key + "-page")
+        b.caption(f"{n} page(s) · {path.name}")
+        b.download_button("⬇️ Open PDF", path.read_bytes(), file_name=path.name, mime="application/pdf", key=key + "-dl")
+        img = _pdf_page(str(path), path.stat().st_mtime, int(page))
+        try:  # newer Streamlit
+            a.image(img, width="stretch")
+        except Exception:  # older Streamlit
+            a.image(img, use_container_width=True)
+    else:
+        up = st.file_uploader("Attach the syllabus PDF to view it here", type="pdf", key=key + "-up",
+                              help="Saved in demo/pdfs/ on this computer only (PDFs are never pushed to GitHub).")
+        if up is not None:
+            folder = HERE / "pdfs"
+            folder.mkdir(exist_ok=True)
+            (folder / f"{sid}.pdf").write_bytes(up.getvalue())
+            st.rerun()
+
+
 def edit_course(c):
-    """Edit term dates, class times and graded items, then save back to the course file."""
-    k = f"edit-{core.code(c)}-{c.get('_path')}"
-    term = c["term"]
-    st.caption("Fix anything the extraction got wrong. Add rows at the bottom of a table; delete a row by "
-               "selecting it (left edge) and pressing Delete or the bin icon.")
-    st.markdown("**Term**")
-    term_df = st.data_editor(pd.DataFrame([{
-        "Term": term.get("name") or "",
-        "Starts": core._date(term.get("start_date")),
-        "Ends": core._date(term.get("end_date")),
-    }]), hide_index=True, key=k + "-term", column_config={
+    """Edit everything about a course (info, term, people, classes, graded items) and save it."""
+    k = f"edit-{c.get('_path') or core.code(c)}"
+    info, term = c["course"], c["term"]
+    st.caption("Fix anything the extraction got wrong, or update it (e.g. a new TA). Add rows at the bottom of a "
+               "table; delete a row by selecting it (left edge) and pressing Delete or the bin icon.")
+    with st.expander("📄 Compare with the syllabus PDF"):
+        show_pdf(c, k + "-pdf")
+
+    st.markdown("**Course & term**")
+    ct = st.data_editor(pd.DataFrame([{
+        "Code": info.get("code") or "", "Title": info.get("title") or "",
+        "Credits": float(info["credits"]) if core._num(info.get("credits")) else None,
+        "University": info.get("university") or "", "Term": term.get("name") or "",
+        "Starts": core._date(term.get("start_date")), "Ends": core._date(term.get("end_date")),
+    }]), hide_index=True, key=k + "-course", column_config={
+        "Title": st.column_config.TextColumn(width="large"),
+        "Credits": st.column_config.NumberColumn(min_value=0, max_value=20, format="%g"),
         "Starts": st.column_config.DateColumn(format="YYYY-MM-DD"),
         "Ends": st.column_config.DateColumn(format="YYYY-MM-DD")})
+
+    st.markdown("**People**")
+    pe = st.data_editor(pd.DataFrame([{
+        "Role": p.get("role") or "", "Name": p.get("name") or "", "Email": p.get("email") or "",
+        "Office": p.get("office") or "", "Office hours": p.get("office_hours") or "",
+    } for p in c["people"]], columns=["Role", "Name", "Email", "Office", "Office hours"]),
+        hide_index=True, num_rows="dynamic", key=k + "-people", column_config={
+            "Role": st.column_config.SelectboxColumn(options=ROLES),
+            "Office hours": st.column_config.TextColumn(width="medium")})
 
     st.markdown("**Classes**")
     meet_df = st.data_editor(pd.DataFrame([{
@@ -213,9 +276,9 @@ def edit_course(c):
     } for m in c["meetings"]], columns=["Type", "Days", "Start", "End", "Location"]),
         hide_index=True, num_rows="dynamic", key=k + "-meet", column_config={
             "Type": st.column_config.SelectboxColumn(options=MEETING_TYPES),
-            "Days": st.column_config.TextColumn(help="e.g. Mon, Wed"),
-            "Start": st.column_config.TextColumn(help="24h HH:MM, e.g. 14:35"),
-            "End": st.column_config.TextColumn(help="24h HH:MM, e.g. 15:55")})
+            "Days": st.column_config.TextColumn(help="Any format: Fri, friday, Mon/Wed, Monday and Wednesday"),
+            "Start": st.column_config.TextColumn(help="Any format: 14:35, 2:35pm, 2:35 PM"),
+            "End": st.column_config.TextColumn(help="Any format: 15:55, 3:55pm")})
 
     st.markdown("**Graded items**")
     del_df = st.data_editor(pd.DataFrame([{
@@ -232,20 +295,45 @@ def edit_course(c):
             "Type": st.column_config.SelectboxColumn(options=sorted(core.DELIVERABLE_TYPES)),
             "Date": st.column_config.DateColumn(format="YYYY-MM-DD"),
             "Until": st.column_config.DateColumn(format="YYYY-MM-DD", help="Last day, for ranges like 'Week 7'. Leave empty for a single date."),
-            "Time": st.column_config.TextColumn(help="24h HH:MM"),
+            "Time": st.column_config.TextColumn(help="Any format: 23:59, 11:59pm"),
             "Weight %": st.column_config.NumberColumn(min_value=0, max_value=100, format="%g"),
             "Flag": st.column_config.SelectboxColumn(options=FLAG_OPTIONS)})
     total = pd.to_numeric(del_df["Weight %"], errors="coerce").fillna(0).sum()
     st.caption(f"Weights add up to {total:g}%" + (" ✅" if abs(total - 100) < 0.5 else " ⚠️ (not 100%)"))
 
+    problems = []
+
+    def time_or_raw(v, where):
+        if _blank(v):
+            return None
+        t = core.parse_time(v)
+        if t is None:
+            problems.append(f"{where}: couldn't read the time '{v}' (try 14:35 or 2:35pm)")
+            return str(v).strip()
+        return t
+
     new = dict(c)
-    t = term_df.iloc[0]
-    new["term"] = {**term, "name": _clean(t["Term"]), "start_date": _iso(t["Starts"]), "end_date": _iso(t["Ends"])}
-    new["meetings"] = [{
-        "type": _clean(r["Type"]),
-        "days": [x.strip()[:3].title() for x in str(r["Days"] or "").replace(";", ",").split(",") if x.strip()],
-        "start_time": _clean(r["Start"]), "end_time": _clean(r["End"]), "location": _clean(r["Location"]),
-    } for _, r in meet_df.iterrows() if not all(_blank(r[x]) for x in meet_df.columns)]
+    r0 = ct.iloc[0]
+    new["course"] = {**info, "code": _clean(r0["Code"]) or info.get("code"), "title": _clean(r0["Title"]),
+                     "credits": None if _blank(r0["Credits"]) else (int(r0["Credits"]) if float(r0["Credits"]).is_integer() else float(r0["Credits"])),
+                     "university": _clean(r0["University"])}
+    new["term"] = {**term, "name": _clean(r0["Term"]), "start_date": _iso(r0["Starts"]), "end_date": _iso(r0["Ends"])}
+    new["people"] = [{"role": _clean(r["Role"]), "name": _clean(r["Name"]), "email": _clean(r["Email"]),
+                      "office": _clean(r["Office"]), "office_hours": _clean(r["Office hours"])}
+                     for _, r in pe.iterrows() if not all(_blank(r[x]) for x in pe.columns)]
+    meetings = []
+    for i, r in meet_df.iterrows():
+        if all(_blank(r[x]) for x in meet_df.columns):
+            continue
+        days, unknown = core.parse_days(r["Days"])
+        if unknown:
+            problems.append(f"Class {i + 1}: couldn't read the day(s) {', '.join(repr(u) for u in unknown)} "
+                            f"(try Mon, Wed or Monday and Wednesday)")
+        meetings.append({"type": _clean(r["Type"]), "days": days,
+                         "start_time": time_or_raw(r["Start"], f"Class {i + 1} start"),
+                         "end_time": time_or_raw(r["End"], f"Class {i + 1} end"),
+                         "location": _clean(r["Location"])})
+    new["meetings"] = meetings
     deliverables = []
     for _, r in del_df.iterrows():
         if all(_blank(r[x]) for x in del_df.columns):
@@ -254,11 +342,13 @@ def edit_course(c):
         deliverables.append({
             "name": _clean(r["Name"]), "type": _clean(r["Type"]),
             "date_start": start, "date_end": _iso(r["Until"]) or start,
-            "time": _clean(r["Time"]),
+            "time": time_or_raw(r["Time"], f"'{_clean(r['Name']) or 'item'}'"),
             "weight": None if _blank(r["Weight %"]) else (int(r["Weight %"]) if float(r["Weight %"]).is_integer() else float(r["Weight %"])),
             "flag": _clean(r["Flag"]), "note": _clean(r["Note"]),
         })
     new["deliverables"] = deliverables
+    for msg in problems:
+        st.warning(msg)
 
     if c.get("_path"):
         if st.button("💾 Save changes", key=k + "-save", type="primary"):
@@ -383,7 +473,38 @@ with t_cal:
                        if (t0 is None or d >= t0) and (t1 is None or d <= t1)],
                       key=lambda x: x[1].get("start_time") or "")
 
-    def deadline_pill(r, detailed=False):
+    def _rows(pairs):
+        return "".join(f'<div class="row"><span class="k">{e(k)}</span><span>{v}</span></div>' for k, v in pairs if v)
+
+    def _people(code_, role):
+        names = [p.get("name") for p in BY_CODE.get(code_, {}).get("people", []) if p.get("role") == role and p.get("name")]
+        return e(", ".join(names)) if names else ""
+
+    def deadline_details(r):
+        c = BY_CODE.get(r["course"], {})
+        title = (c.get("course") or {}).get("title") or ""
+        when = e(r["when"]) if isinstance(r["when"], str) else ""
+        return (f'<div class="pop"><div class="pt">{TYPE_ICON.get(r["type"], "📌")} {e(r["deliverable"])}</div>'
+                f'<div class="ps">{e(r["course"])}{" · " + e(title) if title else ""}</div>'
+                + _rows([("When", when),
+                         ("Type", e(r["type"] or "")),
+                         ("Weight", f'{r["weight"]:g}%' if pd.notna(r["weight"]) else "not stated"),
+                         ("Status", e(r["flag"]) if isinstance(r["flag"], str) else ""),
+                         ("Syllabus", e(r["note"]) if isinstance(r["note"], str) else ""),
+                         ("Instructor", _people(r["course"], "instructor"))]) + "</div>")
+
+    def class_details(code_, m, d):
+        c = BY_CODE.get(code_, {})
+        title = (c.get("course") or {}).get("title") or ""
+        time_ = f'{e(m.get("start_time") or "?")}–{e(m.get("end_time") or "?")}'
+        return (f'<div class="pop"><div class="pt">🕒 {e(code_)} {e(m.get("type") or "class")}</div>'
+                f'<div class="ps">{e(title)}</div>'
+                + _rows([("When", f'{d:%a %b %d}, {time_}'),
+                         ("Room", e(m.get("location") or "not stated")),
+                         ("Instructor", _people(code_, "instructor")),
+                         ("TA", _people(code_, "TA"))]) + "</div>")
+
+    def deadline_pill(r, detailed=False, right=False, d=None):
         icon = TYPE_ICON.get(r["type"], "📌")
         extra = ""
         if detailed:
@@ -392,18 +513,19 @@ with t_cal:
                     r["flag"] if isinstance(r["flag"], str) else None]
             bits = [b for b in bits if b]
             extra = f'<br><span style="color:#666666">{e(" · ".join(bits))}</span>' if bits else ""
-        return (f'<span class="sam-pill" style="border-color:{COLOR.get(r["course"], OVERFLOW)}" '
-                f'title="{e(r["course"])}: {e(r["deliverable"])}"><b>{e(r["course"])}</b> {icon} '
-                f'{e(r["deliverable"])}{extra}</span>')
+        return (f'<div class="ev{" right" if right else ""}" tabindex="0">'
+                f'<span class="sam-pill" style="border-color:{COLOR.get(r["course"], OVERFLOW)}">'
+                f'<b>{e(r["course"])}</b> {icon} {e(r["deliverable"])}{extra}</span>{deadline_details(r)}</div>')
 
-    def class_pill(code_, m, detailed=False):
+    def class_pill(code_, m, detailed=False, right=False, d=None):
         when = e(m.get("start_time") or "")
         if detailed and m.get("end_time"):
             when += f'–{e(m["end_time"])}'
         where = f'<br>{e(m["location"])}' if detailed and m.get("location") else ""
         kind = f' {e(m["type"])}' if detailed and m.get("type") else ""
-        return (f'<span class="sam-pill cls" style="border-color:{COLOR.get(code_, OVERFLOW)}">'
-                f'{when} <b>{e(code_)}</b>{kind}{where}</span>')
+        return (f'<div class="ev{" right" if right else ""}" tabindex="0">'
+                f'<span class="sam-pill cls" style="border-color:{COLOR.get(code_, OVERFLOW)}">'
+                f'{when} <b>{e(code_)}</b>{kind}{where}</span>{class_details(code_, m, d)}</div>')
 
     if view == "Month":
         out = ['<div class="sam-cal">' + "".join(f'<div class="hd">{d}</div>' for d in core.DAYS)]
@@ -413,8 +535,9 @@ with t_cal:
                     out.append('<div class="cell out"></div>')
                     continue
                 cls = "cell today" if d == today else "cell"
-                cells = [deadline_pill(r) for r in by_day.get(d, [])]
-                cells += [class_pill(code_, m) for code_, m in classes_on(d)]
+                rt = d.weekday() >= 4
+                cells = [deadline_pill(r, right=rt, d=d) for r in by_day.get(d, [])]
+                cells += [class_pill(code_, m, right=rt, d=d) for code_, m in classes_on(d)]
                 out.append(f'<div class="{cls}"><div class="d">{d.day}</div>{"".join(cells)}</div>')
         out.append("</div>")
     else:
@@ -424,12 +547,14 @@ with t_cal:
             d = monday + timedelta(days=i)
             cls = "cell wk today" if d == today else "cell wk"
             deadlines = sorted(by_day.get(d, []), key=lambda r: r["time"] if isinstance(r["time"], str) else "")
-            cells = [deadline_pill(r, detailed=True) for r in deadlines]
-            cells += [class_pill(code_, m, detailed=True) for code_, m in classes_on(d)]
+            rt = i >= 4
+            cells = [deadline_pill(r, detailed=True, right=rt, d=d) for r in deadlines]
+            cells += [class_pill(code_, m, detailed=True, right=rt, d=d) for code_, m in classes_on(d)]
             if not cells:
                 cells = ['<span class="sam-meta">Nothing scheduled</span>']
             out.append(f'<div class="{cls}"><div class="d"><b>{core.DAYS[i]}</b> {d:%b %d}</div>{"".join(cells)}</div>')
         out.append("</div>")
+    st.markdown('<div class="sam-hint">Click any deadline or class for details.</div>', unsafe_allow_html=True)
     st.markdown("".join(out), unsafe_allow_html=True)
 
     if show_classes and not classes:
@@ -634,9 +759,11 @@ with t_courses:
                 with st.expander(f"⚠️ {len(warnings)} thing(s) to double-check"):
                     for w in warnings:
                         st.write("• " + w)
+            with st.expander("📄 Syllabus PDF"):
+                show_pdf(c, f"card-{core.code(c)}")
 
     st.markdown("---")
-    st.subheader("✏️ Review & fix")
+    st.subheader("✏️ Review, fix & update")
     st.caption("Extraction isn't perfect. Check a course against its syllabus and correct it here: "
                "the calendar, crunch weeks and grade calculator update as soon as you save.")
     fix = st.selectbox("Course to review", [core.code(c) for c in active], key="fix-course")
