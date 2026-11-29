@@ -1,0 +1,4 @@
+model,macro_f1,std
+Logistic regression,0.641,0.027
+Linear SVM,0.64,0.024
+Naive Bayes,0.614,0.021

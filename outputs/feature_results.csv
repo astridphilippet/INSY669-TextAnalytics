@@ -1,0 +1,6 @@
+features,macro_f1,std
+1 words only (baseline),0.569,0.017
+2 + character n-grams,0.584,0.02
+3 + layout flags & position,0.574,0.02
+4 + previous block,0.625,0.02
+5 all of them,0.641,0.027
