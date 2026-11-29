@@ -1,0 +1,60 @@
+{
+  "syllabus_id": "B17",
+  "course": {
+    "code": "FDSC251",
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": null,
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "Ashraf.Ismail@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": "| Midterm exam | 30% | Tuesday, February 21 (Centennial Center, ballroom) |"
+    },
+    {
+      "name": "Laboratory reports",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final exam (includes lab questions)",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 55,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

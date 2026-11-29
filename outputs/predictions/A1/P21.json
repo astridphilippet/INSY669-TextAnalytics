@@ -1,0 +1,21 @@
+{
+  "syllabus_id": "P21",
+  "course": {
+    "code": null,
+    "title": null,
+    "credits": null,
+    "university": "Maastricht"
+  },
+  "term": {
+    "name": null,
+    "year": 2023,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [],
+  "deliverables": [],
+  "notes": null
+}

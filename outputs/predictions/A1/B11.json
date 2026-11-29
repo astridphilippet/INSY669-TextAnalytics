@@ -1,0 +1,60 @@
+{
+  "syllabus_id": "B11",
+  "course": {
+    "code": "NUTR337",
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Winter Semester 2018",
+    "year": 2018,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "michele.iskandar@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm exam I",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Midterm exam II",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

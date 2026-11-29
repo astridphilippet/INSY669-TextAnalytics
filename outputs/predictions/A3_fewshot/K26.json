@@ -1,0 +1,79 @@
+{
+  "syllabus_id": "K26",
+  "course": {
+    "code": "Public Law 143",
+    "title": "Public Law",
+    "credits": null,
+    "university": "Queens"
+  },
+  "term": {
+    "name": "Fall 2026",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Tue"
+      ],
+      "start_time": "10:00",
+      "end_time": null,
+      "location": "Rich Lab 104"
+    },
+    {
+      "type": "lecture",
+      "days": [
+        "Thu"
+      ],
+      "start_time": "14:30",
+      "end_time": null,
+      "location": "Rich Lab 104"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Jacob Weinrib",
+      "email": "jacob.weinrib@queensu.ca",
+      "office": "544 Sutherland Hall",
+      "office_hours": "Friday afternoon or by appointment; time and location announced weekly in class"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Show What You Know I",
+      "type": "exam",
+      "date_start": "2026-10-29",
+      "date_end": "2026-10-29",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": "Closed-book, in class. Fail-safe: counts toward the final grade only if it improves the student's overall standing; if the final exam is stronger, the final grade is based on the final exam alone."
+    },
+    {
+      "name": "Show What You Know II",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 75,
+      "flag": null,
+      "note": "Three hours, closed-book, with a maximum word/character count. Multiple passages to choose from."
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Not given a formal grade. Regular, thoughtful, and informed participation can raise the final grade if the student is on the cusp of a higher grade."
+    }
+  ],
+  "notes": "No slides are provided in advance (exceptions may be made for accessibility issues). The syllabus asks students not to use internet-connected devices in class. The instructor will not answer substantive emails or hold office hours within 48 hours of the exam."
+}

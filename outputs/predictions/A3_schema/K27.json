@@ -1,0 +1,98 @@
+{
+  "syllabus_id": "K27",
+  "course": {
+    "code": "LAW 193",
+    "title": "Torts",
+    "credits": null,
+    "university": "Queens"
+  },
+  "term": {
+    "name": "2026–2027",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": "2026-09-11",
+    "end_date": "2027-04-05",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Wed"
+      ],
+      "start_time": "10:00",
+      "end_time": "11:30",
+      "location": "Law Building 400"
+    },
+    {
+      "type": null,
+      "days": [
+        "Wed"
+      ],
+      "start_time": "08:30",
+      "end_time": "10:00",
+      "location": "Law Building 400"
+    },
+    {
+      "type": null,
+      "days": [
+        "Fri"
+      ],
+      "start_time": "10:00",
+      "end_time": "11:30",
+      "location": "Law Building 400"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Hugo Choquette",
+      "email": "hugo.choquette@queensu.ca",
+      "office": "Mac-Corry C529",
+      "office_hours": "Mondays 10:00–11:00 a.m. (virtual only—Zoom link here); Wednesdays 1:00–2:00 p.m. (in office); or by appointment"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm Examination",
+      "type": "exam",
+      "date_start": "2026-12-21",
+      "date_end": "2026-12-21",
+      "time": "13:00",
+      "weight": null,
+      "flag": null,
+      "note": "Weight is 10% or 25%: 25% if the grade on the midterm is higher than the grade on the final examination, otherwise 10%."
+    },
+    {
+      "name": "Final Examination",
+      "type": "exam",
+      "date_start": "2027-04-14",
+      "date_end": "2027-04-14",
+      "time": "13:00",
+      "weight": null,
+      "flag": null,
+      "note": "Weight is 55% or 40%, depending on the grade received on the midterm examination."
+    },
+    {
+      "name": "Judicial Opinion",
+      "type": "assignment",
+      "date_start": "2027-02-08",
+      "date_end": "2027-02-08",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": "The evaluation table lists the due date on a separate line ('Assignment – due Feb. 8, 2027') directly below this item; it is treated here as the due date for the Judicial Opinion. Late penalty of 10% per day or part of day applies unless academic consideration is granted."
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": "Textbook: Christopher Essert, Jason W. Neyers & Ernest J. Weinrib, Tort Law: Cases and Materials, 6th ed. (Toronto: Emond Montgomery, 2025), $160.00, available at the Campus Bookstore; e-book also available. Course webpage: https://onq.queensu.ca/d2l/home/1183498. Class times: Wednesdays 10:00–11:30 in Fall and 8:30–10:00 in Winter; Fridays 10:00–11:30. Class schedule is subject to change (last updated October 8, 2026). No class dates listed include Sept. 30 (National Day for Truth and Reconciliation), Nov. 4 and Nov. 6 (Fall Break), Nov. 11 (Remembrance Day), and Feb. 17 and Feb. 19 (Winter Break). Generative AI use (e.g., ChatGPT) is not permitted for any assessment unless specifically authorized in the assignment instructions. Late assignments incur a 10% penalty per day or part of day late unless academic consideration has been requested. Class slides and audio recordings are posted for enrolled students only and may not be shared outside the class without express permission. Laptop use is permitted."
+}

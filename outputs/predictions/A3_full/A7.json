@@ -1,0 +1,81 @@
+{
+  "syllabus_id": "A7",
+  "course": {
+    "code": "BCS4450",
+    "title": "Business Technology and Analytics Capstone Project",
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": null,
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "start_time": "13:00",
+      "end_time": "14:30",
+      "location": "NIC 3115"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Dr. Hafid Agourram",
+      "email": "Hafid.agourram@ubishops.ca",
+      "office": "Hamilton 2218",
+      "office_hours": "Wednesday 10-12"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Project proposal report and presentation",
+      "type": "project",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Formal proposal presentation to supervisor and host organization; the proposal report (including a literature review of at least 5 pages) is submitted in the same period."
+    },
+    {
+      "name": "Project progress report and presentation",
+      "type": "project",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Oral progress presentation to the class, about 20 minutes, with a written progress report."
+    },
+    {
+      "name": "Final project report and presentation",
+      "type": "project",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 60,
+      "flag": null,
+      "note": "Oral presentation of the final report to the class and the host organization representative, about 50 minutes per team."
+    },
+    {
+      "name": "Final project report and presentation",
+      "type": "project",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Written final report submission (at least twenty pages). Part of the 60% final project report and presentation weight, not separately weighted."
+    }
+  ],
+  "notes": "Students work in teams of three on an industry-based IT project for a participating client organization. Students should expect about 10-12 hours per week on the project. The syllabus gives due dates by week only, with no calendar dates or term name. Generative AI tools may only be used after checking with the instructor; unauthorized use may be treated as academic dishonesty."
+}

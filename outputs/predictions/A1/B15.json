@@ -1,0 +1,60 @@
+{
+  "syllabus_id": "B15",
+  "course": {
+    "code": "ANSC323",
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Fall 2017",
+    "year": 2017,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "sarah.kimmins@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm",
+      "type": "exam",
+      "date_start": "2017-10-19",
+      "date_end": "2017-10-19",
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Lab exam and assignments",
+      "type": "exam",
+      "date_start": "2017-11-06",
+      "date_end": "2017-11-06",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "date_start": "2017-12-08",
+      "date_end": "2017-12-08",
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

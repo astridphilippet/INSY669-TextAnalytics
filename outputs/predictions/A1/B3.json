@@ -1,0 +1,40 @@
+{
+  "syllabus_id": "B3",
+  "course": {
+    "code": "ANSC424",
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": null,
+    "year": 2019,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "david.zadworny@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Final (TBA)",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

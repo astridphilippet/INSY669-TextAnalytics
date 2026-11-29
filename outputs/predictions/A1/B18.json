@@ -1,0 +1,29 @@
+{
+  "syllabus_id": "B18",
+  "course": {
+    "code": "ANSC234",
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": null,
+    "year": 2017,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "raj.duggavathi@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [],
+  "notes": null
+}

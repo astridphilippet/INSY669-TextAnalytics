@@ -1,0 +1,90 @@
+{
+  "syllabus_id": "A16",
+  "course": {
+    "code": "BMG221",
+    "title": null,
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": "Winter 2024",
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "jcollin@ubishops.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Participation in class",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Assignments",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Term paper (practical case)",
+      "type": "assignment",
+      "date_start": "2024-04-11",
+      "date_end": "2024-04-11",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": "2024-02-21",
+      "date_end": "2024-02-21",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "to ten percent",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

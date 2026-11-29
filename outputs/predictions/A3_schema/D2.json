@@ -1,0 +1,150 @@
+{
+  "syllabus_id": "D2",
+  "course": {
+    "code": "CCOM 315-702",
+    "title": "Writing the Internet",
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Winter",
+    "year": 2022,
+    "year_inferred": false,
+    "start_date": "2022-01-05",
+    "end_date": "2022-04-06",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Wed"
+      ],
+      "start_time": "14:35",
+      "end_time": "17:25",
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Dr. Eric Powell",
+      "email": "eric.powell@mcgill.ca",
+      "office": null,
+      "office_hours": "By Appointment"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Twitter Bio",
+      "type": "assignment",
+      "date_start": "2022-01-16",
+      "date_end": "2022-01-16",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": "Returned Jan. 23. Twitter bio + APOS form receives written instructor feedback."
+    },
+    {
+      "name": "Video Introduction",
+      "type": "assignment",
+      "date_start": "2022-01-23",
+      "date_end": "2022-01-23",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": "Returned Jan. 30. Short 2-3 minute introduction video posted to myCourses discussion thread; respond to at least 2 classmates' posts."
+    },
+    {
+      "name": "WordPress “About” Page",
+      "type": "assignment",
+      "date_start": "2022-02-06",
+      "date_end": "2022-02-06",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": "Returned Feb. 13. Second draft + APOS form receives written instructor feedback; first draft receives peer feedback. Maximum 250 words."
+    },
+    {
+      "name": "Blog Post #1 (How-to)",
+      "type": "assignment",
+      "date_start": "2022-02-13",
+      "date_end": "2022-02-13",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": "Returned Feb. 20. Part of weekly WordPress blogging (500-700 words per post); upload APOS form and link to published post."
+    },
+    {
+      "name": "Blog Post #2 (Review)",
+      "type": "assignment",
+      "date_start": "2022-02-20",
+      "date_end": "2022-02-20",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": "Returned Feb. 27. Part of weekly WordPress blogging (500-700 words per post); upload APOS form and link to published post."
+    },
+    {
+      "name": "Blog Post #3 (Backgrounder)",
+      "type": "assignment",
+      "date_start": "2022-03-13",
+      "date_end": "2022-03-13",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": "Returned Mar. 20. Part of weekly WordPress blogging (500-700 words per post); upload APOS form and link to published post."
+    },
+    {
+      "name": "Blog Post #4 (Open Letter)",
+      "type": "assignment",
+      "date_start": "2022-03-20",
+      "date_end": "2022-03-20",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": "Returned Mar. 27. Part of weekly WordPress blogging (500-700 words per post); upload APOS form and link to published post."
+    },
+    {
+      "name": "Wikipedia Challenge",
+      "type": "assignment",
+      "date_start": "2022-04-03",
+      "date_end": "2022-04-03",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": "Returned at end of term. Upload completed Wikipedia Challenge Worksheet to myCourses; instructor provides brief written feedback."
+    },
+    {
+      "name": "WordPress Final Portfolio (includes Action Plan + Reflection Video)",
+      "type": "project",
+      "date_start": "2022-04-14",
+      "date_end": "2022-04-14",
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": "Returned at end of term. Includes revision of two blog posts, one new post in a digital genre of choice, a Final Portfolio Action Plan, and a Reflection Video. Syllabus states peer group support for new post (10%), revisions (10%), and site design (2.5%), with Action Plan 2.5% and Reflection Video 5%."
+    },
+    {
+      "name": "Engagement Assessment",
+      "type": "participation",
+      "date_start": "2022-04-14",
+      "date_end": "2022-04-14",
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": "Returned at end of term. Based on weekly online engagement (Twitter microblogging, classmate comments, lightning posts, Helpdesk forum, Zoom discussion) and an Engagement Self-Assessment Form uploaded to myCourses."
+    },
+    {
+      "name": "Peer Group Interaction Assessment",
+      "type": "participation",
+      "date_start": "2022-04-14",
+      "date_end": "2022-04-14",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": "Returned at end of term. Each group member assesses self and peers on quality and frequency of feedback."
+    }
+  ],
+  "notes": "Course delivered remotely (blended delivery) until further notice. No required synchronous class meetings; weekly materials posted on myCourses each Monday, with assignments typically due Sundays. Optional informal Zoom sessions; Peer Group feedback sessions weekly from Week Three; Peer Group meeting with instructor in Week Four. Instructor office hours via Zoom by appointment. No class during reading break (Mar. 02). Late work penalized 2% per day, including weekends; work more than 14 days late (including weekends) not accepted, with case-by-case exceptions discussed by email. Instructor will offer extra flexibility in light of COVID-19. Assignments submitted electronically via myCourses. Instructor's alternate email listed as egpowell@gmail.com; Twitter @eg_powell; Zoom room https://mcgill.zoom.us/j/2813793284. Required materials: WordPress, Twitter, and Zoom accounts; computer with webcam and microphone recommended, plus a Netflix account recommended. Course texts and readings posted on myCourses. Final Portfolios, Peer Group Interaction Assessment, and Engagement Assessment due Apr. 14. Schedule notes that synchronous meeting schedule may change based on student input."
+}

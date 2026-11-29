@@ -1,0 +1,40 @@
+{
+  "syllabus_id": "K44",
+  "course": {
+    "code": "COMP204",
+    "title": null,
+    "credits": null,
+    "university": null
+  },
+  "term": {
+    "name": "Winter 2024",
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "david.becerra@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "demonstrate your understanding",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 4.4,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

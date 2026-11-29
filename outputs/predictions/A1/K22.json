@@ -1,0 +1,90 @@
+{
+  "syllabus_id": "K22",
+  "course": {
+    "code": "RSM270",
+    "title": null,
+    "credits": null,
+    "university": "UofT"
+  },
+  "term": {
+    "name": "Fall 2023",
+    "year": 2023,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "nasser.barjesteh@rotman.utoronto.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Class Participation/Attendance",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 2,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Case Studies",
+      "type": "assignment",
+      "date_start": "2023-10-22",
+      "date_end": "2023-10-22",
+      "time": null,
+      "weight": 16,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Case 2: December 7",
+      "type": "assignment",
+      "date_start": "2023-12-07",
+      "date_end": "2023-12-07",
+      "time": null,
+      "weight": 8,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Mid-Term Exam",
+      "type": "exam",
+      "date_start": "2023-10-20",
+      "date_end": "2023-10-20",
+      "time": "21:00",
+      "weight": 35,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Assignments",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 12,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Term Test",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 35,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

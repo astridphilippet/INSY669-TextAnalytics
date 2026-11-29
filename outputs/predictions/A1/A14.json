@@ -1,0 +1,120 @@
+{
+  "syllabus_id": "A14",
+  "course": {
+    "code": "BMG214",
+    "title": null,
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": "WINTER 2026",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "vincent.cloutier@ubishops.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "TBD April 13 to 24 / FINAL EXAM (120 min. exam worth",
+      "type": "exam",
+      "date_start": "2026-04-13",
+      "date_end": "2026-04-13",
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Group Projects / Group Evaluations*",
+      "type": "project",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Team Contract",
+      "type": "other",
+      "date_start": "2026-01-27",
+      "date_end": "2026-01-27",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Business Plan Part 1 - Fact Sheet",
+      "type": "other",
+      "date_start": "2026-02-17",
+      "date_end": "2026-02-17",
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Business Plan Part 2 – Final version",
+      "type": "exam",
+      "date_start": "2026-02-17",
+      "date_end": "2026-02-17",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Pitch",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Individual Evaluations",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "date_start": "2026-04-13",
+      "date_end": "2026-04-13",
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Attendance, Participation and in-Class Activities / Quizzes",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

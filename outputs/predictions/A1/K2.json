@@ -1,0 +1,40 @@
+{
+  "syllabus_id": "K2",
+  "course": {
+    "code": "RSM437",
+    "title": null,
+    "credits": null,
+    "university": "UofT"
+  },
+  "term": {
+    "name": "WINTER 2026",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "rotenber@rotman.utoronto.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "NOTE: For students who attend all three quizzes and earn a grade of at least",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 60,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

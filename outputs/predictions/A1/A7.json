@@ -1,0 +1,52 @@
+{
+  "syllabus_id": "A7",
+  "course": {
+    "code": null,
+    "title": null,
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": null,
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [],
+  "deliverables": [
+    {
+      "name": "Project proposal report and presentation",
+      "type": "presentation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Project progress report and presentation",
+      "type": "presentation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final project report and presentation",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 60,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

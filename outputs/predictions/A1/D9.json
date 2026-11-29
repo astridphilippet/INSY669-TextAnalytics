@@ -1,0 +1,80 @@
+{
+  "syllabus_id": "D9",
+  "course": {
+    "code": "MRKT438",
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Winter 2022",
+    "year": 2022,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "ashesh.mukherjee@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Mid-Term Exam (individual) / March 11",
+      "type": "exam",
+      "date_start": "2022-03-11",
+      "date_end": "2022-03-11",
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Brand Project (group) / due on Feb 22, April 5",
+      "type": "project",
+      "date_start": "2022-02-22",
+      "date_end": "2022-02-22",
+      "time": null,
+      "weight": 45,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Class Participation (individual) / due throughout the semester",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Discussion Board Participation (individual) / due throughout the semester",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "class average and median between",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 65,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

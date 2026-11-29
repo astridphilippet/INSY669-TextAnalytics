@@ -1,0 +1,80 @@
+{
+  "syllabus_id": "A21",
+  "course": {
+    "code": "BMK 340",
+    "title": "Product Strategy and Innovation",
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": "Winter 2026",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": "2026-01-13",
+    "end_date": "2026-03-31",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Tue"
+      ],
+      "start_time": "17:30",
+      "end_time": "20:30",
+      "location": "NIC 110"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Jennifer Harvey",
+      "email": "jharvey@ubishops.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Assignment 1",
+      "type": "assignment",
+      "date_start": "2026-02-10",
+      "date_end": "2026-02-10",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": "Individual assignment. Students choose between Option A: Product Analysis and Option B: Prototyping Analysis. The option descriptions are laid out in parallel columns and the text does not map cleanly to the labels; the syllabus says the final deliverable is a written report for the prototyping-journey description and a video presentation for the product-analysis description (SWOT, PESTLE and FLOP analysis of a randomly assigned product)."
+    },
+    {
+      "name": "Assignment 2",
+      "type": "assignment",
+      "date_start": "2026-03-24",
+      "date_end": "2026-03-24",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": "Team assignment (teams of 3 or 4). Requires instructor permission before proceeding. Students assess whether a poorly reviewed product can be made profitable and propose strategies. Final deliverable is a 15 to 20 minute in-class presentation with a required MOSCOW Analysis; no written report. The evaluation model lists the due date as Mar. 24 – 31; the schedule marks Mar. 24 as the due date."
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": "In-person final exam during the exam period. More details to be given later."
+    },
+    {
+      "name": "Attendance",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "One point per class attended, up to a maximum of 10 points; 13 classes in the semester. Attendance is taken every class."
+    }
+  ],
+  "notes": "Prerequisite: BMK 214. Withdrawal date: Friday, March 13 (last day to withdraw with permission). Winter Reading Week: March 2-6 (no class). Late penalty: 10% per day for assignments not submitted on time, waived only with a doctor's note. Marking guides are provided for each assignment. Academic integrity standards apply to attendance taking as well as assignments; a student who takes attendance for an absent student is reported to the Dean. Plagiarism is not tolerated. The course lecturer can be contacted by email for assistance with course materials."
+}

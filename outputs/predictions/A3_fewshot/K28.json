@@ -1,0 +1,79 @@
+{
+  "syllabus_id": "K28",
+  "course": {
+    "code": "LAW163A",
+    "title": "Contracts",
+    "credits": null,
+    "university": "Queens"
+  },
+  "term": {
+    "name": "Fall 2026",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": "2026-09-10",
+    "end_date": "2026-12-08",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Tue"
+      ],
+      "start_time": "14:30",
+      "end_time": "16:00",
+      "location": null
+    },
+    {
+      "type": "lecture",
+      "days": [
+        "Thu"
+      ],
+      "start_time": "13:00",
+      "end_time": "14:30",
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Preston Jordan Lim",
+      "email": "preston.lim@queensu.ca",
+      "office": "535",
+      "office_hours": "Tuesday, 11:50-13:30"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Fall term examination",
+      "type": "exam",
+      "date_start": "2026-12-16",
+      "date_end": "2026-12-16",
+      "time": "13:00",
+      "weight": 10,
+      "flag": null,
+      "note": "Examination at the end of the fall term."
+    },
+    {
+      "name": "Winter term examination",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 70,
+      "flag": null,
+      "note": "Examination at the end of the winter term; date not stated."
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": "Students are assigned to Panel Groups A to D, which are listed against reading dates. Reading Week Break is November 2-6, 2026. Two review sessions are scheduled on December 3 and December 8. Grade curve policy (Academic Handbook, p 23): in lecture courses, B is the median grade, no more than 20% of students receive A or A-, and no more than 20% receive C+ or lower. Readings reference both the 11th and 12th editions of the casebook. Assigned materials not in the textbook are posted on onQ."
+}

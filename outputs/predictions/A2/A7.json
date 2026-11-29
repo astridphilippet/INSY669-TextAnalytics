@@ -1,0 +1,32 @@
+{
+  "syllabus_id": "A7",
+  "course": {
+    "code": null,
+    "title": null,
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": null,
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [],
+  "deliverables": [
+    {
+      "name": "The syllabus does not split the",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 60,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

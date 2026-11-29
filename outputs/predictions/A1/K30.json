@@ -1,0 +1,70 @@
+{
+  "syllabus_id": "K30",
+  "course": {
+    "code": "LAW183",
+    "title": null,
+    "credits": null,
+    "university": "Queens"
+  },
+  "term": {
+    "name": "Fall 2026",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "hugo.choquette@queensu.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Optional Failsafe Review",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Examination (Dec. 14)",
+      "type": "exam",
+      "date_start": "2026-12-14",
+      "date_end": "2026-12-14",
+      "time": null,
+      "weight": 65,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Participation (see below)",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "grade (making the final exam worth",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 65,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

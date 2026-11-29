@@ -1,0 +1,80 @@
+{
+  "syllabus_id": "A3",
+  "course": {
+    "code": "BCS216",
+    "title": null,
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": null,
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "Hafid.agourram@ubishops.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm 1",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 32.5,
+      "flag": null,
+      "note": "MIDTERM 1 on February 15"
+    },
+    {
+      "name": "Midterm 2",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 32.5,
+      "flag": null,
+      "note": "MIDTERM 2 on FRIDAY April 12 at 2:30 in NIC 215(class"
+    },
+    {
+      "name": "Case presentation",
+      "type": "presentation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Team Project",
+      "type": "project",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Assignments (2)",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

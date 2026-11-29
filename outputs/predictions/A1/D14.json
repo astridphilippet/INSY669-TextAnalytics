@@ -1,0 +1,90 @@
+{
+  "syllabus_id": "D14",
+  "course": {
+    "code": "BUSA697",
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": null,
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "joshua.slive@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Late submissions will have marks reduced by",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "A",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 85,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "A",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 80,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "B+",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 75,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "B",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 70,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "B",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 65,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

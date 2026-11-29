@@ -1,0 +1,200 @@
+{
+  "syllabus_id": "D2",
+  "course": {
+    "code": null,
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Winter 2022",
+    "year": 2022,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "eric.powell@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Twitter Bio",
+      "type": "other",
+      "date_start": "2022-01-16",
+      "date_end": "2022-01-16",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Video Introduction",
+      "type": "other",
+      "date_start": "2022-01-23",
+      "date_end": "2022-01-23",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "WordPress \"About\" Page",
+      "type": "other",
+      "date_start": "2022-02-06",
+      "date_end": "2022-02-06",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Blog Post #1 (How-to)",
+      "type": "other",
+      "date_start": "2022-02-13",
+      "date_end": "2022-02-13",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Blog Post #2 (Review)",
+      "type": "other",
+      "date_start": "2022-02-20",
+      "date_end": "2022-02-20",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Blog Post #3 (Backgrounder)",
+      "type": "other",
+      "date_start": "2022-03-13",
+      "date_end": "2022-03-13",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Blog Post #4 (Open Letter)",
+      "type": "other",
+      "date_start": "2022-03-20",
+      "date_end": "2022-03-20",
+      "time": null,
+      "weight": 7.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Wikipedia Challenge",
+      "type": "other",
+      "date_start": "2022-04-03",
+      "date_end": "2022-04-03",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "WordPress Final Portfolio",
+      "type": "exam",
+      "date_start": "2022-04-14",
+      "date_end": "2022-04-14",
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Engagement Assessment",
+      "type": "other",
+      "date_start": "2022-04-14",
+      "date_end": "2022-04-14",
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Peer Group Interaction Assessment",
+      "type": "other",
+      "date_start": "2022-04-14",
+      "date_end": "2022-04-14",
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Components of the Final WordPress Portfolio",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Portfolio Action Plan",
+      "type": "exam",
+      "date_start": "2022-04-14",
+      "date_end": "2022-04-14",
+      "time": null,
+      "weight": 2.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "New post in a digital genre of your choice",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Revisions to two blog posts",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Site design and navigability",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 2.5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Reflection Video",
+      "type": "other",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

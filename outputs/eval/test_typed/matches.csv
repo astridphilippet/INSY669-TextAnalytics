@@ -1,0 +1,649 @@
+approach,syllabus_id,university,status,gold_name,pred_name,name_score,gold_type,pred_type,date_kind,gold_start,gold_end,pred_start,pred_end,date_ok,gold_weight,pred_weight,weight_ok,type_ok,time_ok,flag,source
+A1,A13,Bishop's University,missed,Resume,,,assignment,,single,2024-02-08,2024-02-08,,,False,40.0,,False,False,False,,table
+A1,A13,Bishop's University,missed,Career day attendance,,,participation,,single,2024-02-22,2024-02-22,,,False,20.0,,False,False,False,,prose
+A1,A13,Bishop's University,missed,Labor market overview group presentation,,,presentation,,single,2024-02-29,2024-02-29,,,False,40.0,,False,False,False,partial_date,prose
+A1,A16,Bishop's University,found,Participation in class,Participation in class,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,no_date,prose
+A1,A16,Bishop's University,missed,Assignments (3 graded at random),,,assignment,,undated,,,,,False,20.0,,False,False,False,no_date,unknown
+A1,A16,Bishop's University,missed,Term paper (practical case),,,project,,single,2024-04-11,2024-04-11,,,False,20.0,,False,False,False,,prose
+A1,A16,Bishop's University,found,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-02-21,2024-02-21,2024-02-21,2024-02-21,True,20.0,20.0,True,True,True,no_time,table
+A1,A16,Bishop's University,wrong_date,Final exam,Final exam,100.0,exam,exam,range,2024-04-14,2024-04-25,,,False,30.0,30.0,True,True,True,,prose
+A1,A16,Bishop's University,extra,,Assignments,,,assignment,,,,,,,,20.0,,,,,
+A1,A16,Bishop's University,extra,,Term paper (practical case),,,assignment,,,,2024-04-11,2024-04-11,,,20.0,,,,,
+A1,A16,Bishop's University,extra,,to ten percent,,,other,,,,,,,,10.0,,,,,
+A1,A7,Bishop's University,missed,Project proposal report and presentation,,,project,,undated,,,,,False,20.0,,False,False,False,week_only,prose
+A1,A7,Bishop's University,missed,Project progress report and presentation,,,project,,undated,,,,,False,20.0,,False,False,False,week_only,prose
+A1,A7,Bishop's University,missed,Final project report and presentation,,,project,,undated,,,,,False,60.0,,False,False,False,week_only,prose
+A1,A7,Bishop's University,extra,,Project proposal report and presentation,,,presentation,,,,,,,,20.0,,,,,
+A1,A7,Bishop's University,extra,,Project progress report and presentation,,,presentation,,,,,,,,20.0,,,,,
+A1,A7,Bishop's University,extra,,Final project report and presentation,,,exam,,,,,,,,60.0,,,,,
+A1,B10,McGill,missed,Laboratory performance,,,other,,range,2018-01-29,2018-04-13,,,False,5.0,,False,False,False,recurring,prose
+A1,B10,McGill,missed,Lab submissions,,,assignment,,undated,,,,,False,5.0,,False,False,False,,prose
+A1,B10,McGill,missed,Culinary Workshop Quiz,,,exam,,single,2018-04-16,2018-04-16,,,False,10.0,,False,False,False,,table
+A1,B10,McGill,missed,In class activities/MyCourses forum,,,participation,,undated,,,,,False,5.0,,False,False,False,,prose
+A1,B10,McGill,missed,Recipe Proposal,,,assignment,,single,2018-01-29,2018-01-29,,,False,5.0,,False,False,False,,prose
+A1,B10,McGill,missed,World Foods Project Purchase Order form,,,assignment,,single,2018-02-16,2018-02-16,,,False,,,False,False,False,,unknown
+A1,B10,McGill,missed,Midterm World Foods Project,,,project,,range,2018-02-26,2018-03-16,,,False,20.0,,False,False,False,,prose
+A1,B10,McGill,found,Final Examination,Final Examination,100.0,exam,exam,undated,,,,,False,50.0,50.0,True,True,True,,prose
+A1,B10,McGill,extra,,Workshop,,,other,,,,2018-04-16,2018-04-16,,,20.0,,,,,
+A1,B10,McGill,extra,,In class activities/MyCourses forum,,,other,,,,,,,,5.0,,,,,
+A1,B10,McGill,extra,,Midterm World Foods Project,,,exam,,,,,,,,20.0,,,,,
+A1,B10,McGill,extra,,Recipe Proposal,,,other,,,,,,,,5.0,,,,,
+A1,B17,McGill,missed,Midterm Exam,,,exam,,single,2023-02-21,2023-02-21,,,False,30.0,,False,False,False,,prose
+A1,B17,McGill,missed,Laboratory Reports,,,assignment,,undated,,,,,False,15.0,,False,False,False,recurring,prose
+A1,B17,McGill,missed,Final Exam,,,exam,,undated,,,,,False,55.0,,False,False,False,,prose
+A1,B5,McGill,missed,Midterm exam 1,,,exam,,undated,,,,,False,20.0,,False,False,False,,prose
+A1,B5,McGill,missed,Midterm exam 2,,,exam,,undated,,,,,False,30.0,,False,False,False,,prose
+A1,B5,McGill,missed,Quiz (meal plan),,,exam,,undated,,,,,False,5.0,,False,False,False,,prose
+A1,B5,McGill,missed,Final exam,,,exam,,undated,,,,,False,45.0,,False,False,False,,prose
+A1,K12,Queens,missed,Responses to Readings,,,assignment,,undated,,,,,False,40.0,,False,False,False,recurring,prose
+A1,K12,Queens,missed,Participation,,,participation,,undated,,,,,False,10.0,,False,False,False,,prose
+A1,K12,Queens,missed,Quiz,,,exam,,single,2024-01-23,2024-01-23,,,False,5.0,,False,False,False,,prose
+A1,K12,Queens,missed,Bibliography,,,assignment,,single,2024-03-05,2024-03-05,,,False,10.0,,False,False,False,,prose
+A1,K12,Queens,missed,Written assignment,,,assignment,,single,2024-03-26,2024-03-26,,,False,15.0,,False,False,False,,prose
+A1,K12,Queens,missed,Online Final Test,,,exam,,range,2024-04-01,2024-04-07,,,False,20.0,,False,False,False,tentative,prose
+A1,K24,University of British Columbia,found,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-03-02,2024-03-02,2024-03-02,2024-03-02,True,40.0,40.0,True,True,True,,table
+A1,K24,University of British Columbia,found,Final exam,Final exam,100.0,exam,exam,undated,,,,,False,40.0,40.0,True,True,True,no_date,prose
+A1,K24,University of British Columbia,missed,Assignments (two group cases),,,assignment,,undated,,,,,False,20.0,,False,False,False,section_dependent,unknown
+A1,K24,University of British Columbia,extra,,Assignments,,,assignment,,,,,,,,20.0,,,,,
+A1,K25,UBC,found,Current affairs presentation,Current affairs presentation,100.0,presentation,presentation,undated,,,2024-09-30,2024-09-30,False,10.0,10.0,True,True,True,,table
+A1,K25,UBC,missed,Debate,,,presentation,,range,2024-11-19,2024-12-05,,,False,20.0,,False,False,False,,table
+A1,K25,UBC,wrong_date,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-10-22,2024-10-22,,,False,20.0,20.0,True,True,False,,table
+A1,K25,UBC,found,Final exam,Final exam,100.0,exam,exam,undated,,,,,False,40.0,40.0,True,True,True,,prose
+A1,K25,UBC,found,Class participation,Class participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A1,K25,UBC,extra,,Debate,,,other,,,,2024-11-11,2024-11-11,,,20.0,,,,,
+A1,K26,Queens,missed,Show What You Know I,,,exam,,single,2026-10-29,2026-10-29,,,False,25.0,,False,False,False,,prose
+A1,K26,Queens,missed,Show What You Know II,,,exam,,undated,,,,,False,,,False,False,False,,prose
+A1,K26,Queens,missed,Participation Bump,,,participation,,undated,,,,,False,,,False,False,False,,prose
+A1,K27,Queens,wrong_date,Midterm Examination,Midterm Examination,100.0,exam,exam,single,2026-12-01,2026-12-01,,,False,10.0,10.0,True,True,False,,prose
+A1,K27,Queens,wrong_date,Final Examination,Final Examination (Apr,89.5,exam,exam,single,2027-04-14,2027-04-14,,,False,55.0,55.0,True,True,False,,prose
+A1,K27,Queens,missed,Judicial Opinion Assignement,,,assignment,,single,2027-02-08,2027-02-08,,,False,25.0,,False,False,False,,unknown
+A1,K27,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A1,K27,Queens,extra,,Judicial Opinion,,,other,,,,,,,,25.0,,,,,
+A1,K27,Queens,extra,,Late assignments in this course will incur a penalty of,,,assignment,,,,,,,,10.0,,,,,
+A1,K28,Queens,missed,Fall term examination,,,exam,,single,2026-12-16,2026-12-16,,,False,10.0,,False,False,False,,unknown
+A1,K28,Queens,missed,Winter term examination,,,exam,,undated,,,,,False,70.0,,False,False,False,,unknown
+A1,K28,Queens,missed,Participation,,,participation,,undated,,,,,False,20.0,,False,False,False,,prose
+A1,K28,Queens,extra,,"You will have an examination at the end of the fall term, which will be worth",,,exam,,,,,,,,10.0,,,,,
+A1,K28,Queens,extra,,of your final grade. Participation will be worth,,,exam,,,,,,,,20.0,,,,,
+A1,K28,Queens,extra,,"median grade, no more than",,,other,,,,,,,,20.0,,,,,
+A1,K29,Queens,missed,Introduction and Reflection Video,,,assignment,,single,2026-09-06,2026-09-06,,,False,2.0,,False,False,False,,prose
+A1,K29,Queens,missed,Integration workshops: Participation & Assignments,,,participation,,undated,,,,,False,8.0,,False,False,False,,unknown
+A1,K29,Queens,missed,Midterm,,,exam,,single,2026-12-18,2026-12-18,,,False,30.0,,False,False,False,,prose
+A1,K29,Queens,missed,Final,,,exam,,single,2027-04-16,2027-04-16,,,False,60.0,,False,False,False,,prose
+A1,K29,Queens,wrong_date,Optional assignment,Optional Assignment: Worth,86.4,assignment,assignment,single,2026-09-16,2026-09-16,,,False,2.0,2.0,True,True,True,optional,prose
+A1,K29,Queens,extra,,Participation and Engagement: Worth,,,participation,,,,,,,,10.0,,,,,
+A1,K29,Queens,extra,,Introduction and Reflection Video,,,other,,,,,,,,2.0,,,,,
+A1,K29,Queens,extra,,Assignments,,,assignment,,,,,,,,8.0,,,,,
+A1,K29,Queens,extra,,Midterm examination: Worth 15 or,,,exam,,,,,,,,30.0,,,,,
+A1,K29,Queens,extra,,Final examination: Worth 60 or,,,exam,,,,,,,,75.0,,,,,
+A1,K29,Queens,extra,,Reflection Letter,,,other,,,,,,,,2.0,,,,,
+A1,K30,Queens,missed,Optional Quiz,,,exam,,single,2026-11-23,2026-11-23,,,False,25.0,,False,False,False,optional,unknown
+A1,K30,Queens,missed,Final,,,exam,,single,2026-12-14,2026-12-14,,,False,65.0,,False,False,False,,prose
+A1,K30,Queens,missed,Participation,,,participation,,undated,,,,,False,10.0,,False,False,False,,prose
+A1,K30,Queens,extra,,Optional Failsafe Review,,,other,,,,,,,,25.0,,,,,
+A1,K30,Queens,extra,,Final Examination (Dec. 14),,,exam,,,,2026-12-14,2026-12-14,,,65.0,,,,,
+A1,K30,Queens,extra,,Participation (see below),,,participation,,,,,,,,10.0,,,,,
+A1,K30,Queens,extra,,grade (making the final exam worth,,,exam,,,,,,,,65.0,,,,,
+A1,K36,McGill,missed,"Briefing note, Part 1 (4-5 pages)",,,assignment,,single,2025-11-07,2025-11-07,,,False,35.0,,False,False,False,,unknown
+A1,K36,McGill,missed,"Elevator briefing, Part 2",,,presentation,,undated,,,,,False,10.0,,False,False,False,,unknown
+A1,K36,McGill,missed,Final exam,,,exam,,undated,,,,,False,55.0,,False,False,False,,table
+A1,K5,UofT,missed,Class Participation/Attendance,,,participation,,undated,,,,,False,15.0,,False,False,False,,table
+A1,K5,UofT,missed,Quiz 1,,,exam,,single,2026-01-06,2026-01-06,,,False,2.5,,False,False,False,,table
+A1,K5,UofT,missed,Quiz 2,,,exam,,single,2026-01-20,2026-01-20,,,False,2.5,,False,False,False,,table
+A1,K5,UofT,missed,Quiz 3,,,exam,,single,2026-02-03,2026-02-03,,,False,2.5,,False,False,False,,table
+A1,K5,UofT,missed,Quiz 4,,,exam,,single,2026-02-24,2026-02-24,,,False,2.5,,False,False,False,,table
+A1,K5,UofT,missed,Quiz 5,,,exam,,single,2026-03-17,2026-03-17,,,False,2.5,,False,False,False,,table
+A1,K5,UofT,missed,Quiz 6,,,exam,,single,2026-03-31,2026-03-31,,,False,2.5,,False,False,False,,table
+A1,K5,UofT,missed,Case Write up,,,assignment,,single,2026-01-18,2026-01-18,,,False,10.0,,False,False,False,,table
+A1,K5,UofT,missed,Case Write up,,,assignment,,single,2026-02-01,2026-02-01,,,False,10.0,,False,False,False,,table
+A1,K5,UofT,missed,Case Write up,,,assignment,,single,2026-02-24,2026-02-24,,,False,10.0,,False,False,False,,table
+A1,K5,UofT,missed,Case Write up,,,assignment,,single,2026-03-15,2026-03-15,,,False,10.0,,False,False,False,,table
+A1,K5,UofT,missed,Final Exam,,,exam,,undated,,,,,False,30.0,,False,False,False,,table
+A1,K5,UofT,extra,,"Class Participation (individual,",,,participation,,,,,,,,15.0,,,,,
+A1,P12,Maastricht,missed,Written multiple-choice exam,,,exam,,undated,,,,,False,,,False,False,False,,prose
+A1,P12,Maastricht,missed,Attendance (PASS/FAIL),,,participation,,undated,,,,,False,,,False,False,False,,unknown
+A1,P12,Maastricht,missed,Participation (PASS/FAIL),,,participation,,undated,,,,,False,,,False,False,False,,unknown
+A1,P29,Maastricht,missed,Final exam,,,exam,,single,2022-12-22,2022-12-22,,,False,100.0,,False,False,False,,unknown
+A1,P29,Maastricht,missed,Participation,,,participation,,undated,,,,,False,,,False,False,False,,prose
+A1,P4,Maastricht,missed,Case 1: scientific poster,,,assignment,,single,2025-11-17,2025-11-17,,,False,15.0,,False,False,False,,unknown
+A1,P4,Maastricht,missed,Case 2: XFC slide deck,,,assignment,,single,2025-12-09,2025-12-09,,,False,15.0,,False,False,False,,unknown
+A1,P4,Maastricht,missed,Attendance and participation (professionalism),,,participation,,undated,,,,,False,20.0,,False,False,False,,unknown
+A1,P4,Maastricht,missed,Final exam,,,exam,,range,2025-12-15,2025-12-19,,,False,50.0,,False,False,False,,prose
+A2,A13,Bishop's University,missed,Resume,,,assignment,,single,2024-02-08,2024-02-08,,,False,40.0,,False,False,False,,table
+A2,A13,Bishop's University,missed,Career day attendance,,,participation,,single,2024-02-22,2024-02-22,,,False,20.0,,False,False,False,,prose
+A2,A13,Bishop's University,missed,Labor market overview group presentation,,,presentation,,single,2024-02-29,2024-02-29,,,False,40.0,,False,False,False,partial_date,prose
+A2,A13,Bishop's University,extra,,"Late submissions:** A maximum grace period of 3 days applies, with a",,,other,,,,,,,,10.0,,,,,
+A2,A16,Bishop's University,found,Participation in class,Class participation,92.7,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,no_date,prose
+A2,A16,Bishop's University,missed,Assignments (3 graded at random),,,assignment,,undated,,,,,False,20.0,,False,False,False,no_date,unknown
+A2,A16,Bishop's University,missed,Term paper (practical case),,,project,,single,2024-04-11,2024-04-11,,,False,20.0,,False,False,False,,prose
+A2,A16,Bishop's University,found,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-02-21,2024-02-21,2024-02-21,2024-02-21,True,20.0,20.0,True,True,True,no_time,table
+A2,A16,Bishop's University,found,Final exam,Final exam,100.0,exam,exam,range,2024-04-14,2024-04-25,2024-04-14,2024-04-25,True,30.0,30.0,True,True,True,,prose
+A2,A16,Bishop's University,extra,,Term paper (team case study),,,assignment,,,,2024-04-11,2024-04-11,,,20.0,,,,,
+A2,A16,Bishop's University,extra,,Assignments (3 randomly selected for grading),,,assignment,,,,,,,,20.0,,,,,
+A2,A16,Bishop's University,extra,,The syllabus also says,,,assignment,,,,,,,,10.0,,,,,
+A2,A16,Bishop's University,extra,,"Assignments may be accepted up to three days late, with a",,,assignment,,,,,,,,10.0,,,,,
+A2,A7,Bishop's University,missed,Project proposal report and presentation,,,project,,undated,,,,,False,20.0,,False,False,False,week_only,prose
+A2,A7,Bishop's University,missed,Project progress report and presentation,,,project,,undated,,,,,False,20.0,,False,False,False,week_only,prose
+A2,A7,Bishop's University,missed,Final project report and presentation,,,project,,undated,,,,,False,60.0,,False,False,False,week_only,prose
+A2,A7,Bishop's University,extra,,The syllabus does not split the,,,assignment,,,,,,,,60.0,,,,,
+A2,B10,McGill,missed,Laboratory performance,,,other,,range,2018-01-29,2018-04-13,,,False,5.0,,False,False,False,recurring,prose
+A2,B10,McGill,missed,Lab submissions,,,assignment,,undated,,,,,False,5.0,,False,False,False,,prose
+A2,B10,McGill,missed,Culinary Workshop Quiz,,,exam,,single,2018-04-16,2018-04-16,,,False,10.0,,False,False,False,,table
+A2,B10,McGill,missed,In class activities/MyCourses forum,,,participation,,undated,,,,,False,5.0,,False,False,False,,prose
+A2,B10,McGill,missed,Recipe Proposal,,,assignment,,single,2018-01-29,2018-01-29,,,False,5.0,,False,False,False,,prose
+A2,B10,McGill,missed,World Foods Project Purchase Order form,,,assignment,,single,2018-02-16,2018-02-16,,,False,,,False,False,False,,unknown
+A2,B10,McGill,missed,Midterm World Foods Project,,,project,,range,2018-02-26,2018-03-16,,,False,20.0,,False,False,False,,prose
+A2,B10,McGill,found,Final Examination,Final Examination,100.0,exam,exam,undated,,,,,False,50.0,50.0,True,True,True,,prose
+A2,B10,McGill,extra,,Workshop,,,other,,,,2018-04-16,2018-04-16,,,20.0,,,,,
+A2,B10,McGill,extra,,In-class activities/MyCourses forum,,,other,,,,,,,,5.0,,,,,
+A2,B10,McGill,extra,,Midterm World Foods Project,,,exam,,,,2018-01-29,2018-01-29,,,20.0,,,,,
+A2,B10,McGill,extra,,Recipe Proposal,,,other,,,,2018-01-29,2018-01-29,,,5.0,,,,,
+A2,B10,McGill,extra,,"To pass, you need at least",,,other,,,,,,,,55.0,,,,,
+A2,B17,McGill,wrong_date,Midterm Exam,Midterm exam,100.0,exam,exam,single,2023-02-21,2023-02-21,,,False,30.0,30.0,True,True,True,,prose
+A2,B17,McGill,found,Laboratory Reports,Laboratory reports,100.0,assignment,assignment,undated,,,,,False,15.0,15.0,True,True,True,recurring,prose
+A2,B17,McGill,missed,Final Exam,,,exam,,undated,,,,,False,55.0,,False,False,False,,prose
+A2,B17,McGill,extra,,Final exam (includes lab questions),,,exam,,,,,,,,55.0,,,,,
+A2,B5,McGill,found,Midterm exam 1,Midterm exam 1,100.0,exam,exam,undated,,,,,False,20.0,20.0,True,True,True,,prose
+A2,B5,McGill,found,Midterm exam 2,Midterm exam 2,100.0,exam,exam,undated,,,,,False,30.0,30.0,True,True,True,,prose
+A2,B5,McGill,found,Quiz (meal plan),Quiz (meal plan),100.0,exam,exam,undated,,,,,False,5.0,5.0,True,True,True,,prose
+A2,B5,McGill,found,Final exam,Final exam,100.0,exam,exam,undated,,,,,False,45.0,45.0,True,True,True,,prose
+A2,B5,McGill,extra,,The final exam must also be passed with at least,,,exam,,,,,,,,55.0,,,,,
+A2,K12,Queens,missed,Responses to Readings,,,assignment,,undated,,,,,False,40.0,,False,False,False,recurring,prose
+A2,K12,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A2,K12,Queens,wrong_date,Quiz,Quiz,100.0,exam,exam,single,2024-01-23,2024-01-23,,,False,5.0,5.0,True,True,True,,prose
+A2,K12,Queens,missed,Bibliography,,,assignment,,single,2024-03-05,2024-03-05,,,False,10.0,,False,False,False,,prose
+A2,K12,Queens,wrong_date,Written assignment,Written Assignment,100.0,assignment,assignment,single,2024-03-26,2024-03-26,,,False,15.0,15.0,True,True,True,,prose
+A2,K12,Queens,wrong_date,Online Final Test,Online Final Test,100.0,exam,exam,range,2024-04-01,2024-04-07,,,False,20.0,20.0,True,True,True,tentative,prose
+A2,K12,Queens,extra,,Responses to Readings,,,other,,,,,,,,40.0,,,,,
+A2,K12,Queens,extra,,Bibliography,,,other,,,,,,,,10.0,,,,,
+A2,K12,Queens,extra,,Weekly Response deadlines:** Each response is worth,,,other,,,,,,,,5.0,,,,,
+A2,K12,Queens,extra,,"Late responses are not accepted. For the other assignments, late work incurs a",,,assignment,,,,,,,,5.0,,,,,
+A2,K24,University of British Columbia,missed,Midterm exam,,,exam,,single,2024-03-02,2024-03-02,,,False,40.0,,False,False,False,,table
+A2,K24,University of British Columbia,missed,Final exam,,,exam,,undated,,,,,False,40.0,,False,False,False,no_date,prose
+A2,K24,University of British Columbia,missed,Assignments (two group cases),,,assignment,,undated,,,,,False,20.0,,False,False,False,section_dependent,unknown
+A2,K24,University of British Columbia,extra,,Assignments are,,,assignment,,,,,,,,20.0,,,,,
+A2,K25,UBC,found,Current affairs presentation,Current affairs presentation,100.0,presentation,presentation,undated,,,2024-09-16,2024-09-16,False,10.0,10.0,True,True,True,,table
+A2,K25,UBC,missed,Debate,,,presentation,,range,2024-11-19,2024-12-05,,,False,20.0,,False,False,False,,table
+A2,K25,UBC,found,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-10-22,2024-10-22,2024-10-22,2024-10-22,True,20.0,20.0,True,True,False,,table
+A2,K25,UBC,found,Final exam,Final exam,100.0,exam,exam,undated,,,,,False,40.0,40.0,True,True,True,,prose
+A2,K25,UBC,found,Class participation,Class participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A2,K25,UBC,extra,,"Debate (team, 6 debates)",,,other,,,,2024-11-18,2024-12-02,,,20.0,,,,,
+A2,K26,Queens,missed,Show What You Know I,,,exam,,single,2026-10-29,2026-10-29,,,False,25.0,,False,False,False,,prose
+A2,K26,Queens,missed,Show What You Know II,,,exam,,undated,,,,,False,,,False,False,False,,prose
+A2,K26,Queens,missed,Participation Bump,,,participation,,undated,,,,,False,,,False,False,False,,prose
+A2,K27,Queens,missed,Midterm Examination,,,exam,,single,2026-12-01,2026-12-01,,,False,10.0,,False,False,False,,prose
+A2,K27,Queens,missed,Final Examination,,,exam,,single,2027-04-14,2027-04-14,,,False,55.0,,False,False,False,,prose
+A2,K27,Queens,missed,Judicial Opinion Assignement,,,assignment,,single,2027-02-08,2027-02-08,,,False,25.0,,False,False,False,,unknown
+A2,K27,Queens,missed,Participation,,,participation,,undated,,,,,False,10.0,,False,False,False,,prose
+A2,K27,Queens,extra,,"Assignment due:** Feb. 8, 2027",,,assignment,,,,2027-02-08,2027-02-08,,,25.0,,,,,
+A2,K27,Queens,extra,,"Midterm Examination:** Dec. 21, 1:00 p.m",,,exam,,,,2026-12-21,2026-12-21,,,10.0,,,,,
+A2,K27,Queens,extra,,"Final Examination:** Apr. 14, 2027, 1:00 p.m",,,exam,,,,2027-04-14,2027-04-14,,,55.0,,,,,
+A2,K27,Queens,extra,,Participation:** ongoing,,,participation,,,,,,,,10.0,,,,,
+A2,K27,Queens,extra,,The syllabus lists the Judicial Opinion,,,assignment,,,,2027-02-08,2027-02-08,,,25.0,,,,,
+A2,K27,Queens,extra,,Late assignments incur a,,,assignment,,,,,,,,10.0,,,,,
+A2,K28,Queens,found,Fall term examination,Fall term examination,100.0,exam,exam,single,2026-12-16,2026-12-16,2026-12-16,2026-12-16,True,10.0,10.0,True,True,True,,unknown
+A2,K28,Queens,found,Winter term examination,Winter term examination,100.0,exam,exam,undated,,,,,False,70.0,70.0,True,True,True,,unknown
+A2,K28,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,20.0,20.0,True,True,True,,prose
+A2,K29,Queens,missed,Introduction and Reflection Video,,,assignment,,single,2026-09-06,2026-09-06,,,False,2.0,,False,False,False,,prose
+A2,K29,Queens,found,Integration workshops: Participation & Assignments,Integration Workshops: Participation and Assignments,95.9,participation,participation,undated,,,,,False,8.0,8.0,True,True,True,,unknown
+A2,K29,Queens,missed,Midterm,,,exam,,single,2026-12-18,2026-12-18,,,False,30.0,,False,False,False,,prose
+A2,K29,Queens,missed,Final,,,exam,,single,2027-04-16,2027-04-16,,,False,60.0,,False,False,False,,prose
+A2,K29,Queens,missed,Optional assignment,,,assignment,,single,2026-09-16,2026-09-16,,,False,2.0,,False,False,False,optional,prose
+A2,K29,Queens,extra,,Introduction and Reflection Video,,,other,,,,2026-09-06,2026-09-06,,,2.0,,,,,
+A2,K29,Queens,extra,,Reflection Letter (optional),,,other,,,,2026-09-16,2026-09-16,,,2.0,,,,,
+A2,K29,Queens,extra,,Midterm Examination (2 hours),,,exam,,,,2026-12-18,2026-12-18,,,15.0,,,,,
+A2,K29,Queens,extra,,Final Examination (3 hours),,,exam,,,,2027-04-16,2027-04-16,,,60.0,,,,,
+A2,K29,Queens,extra,,The,,,other,,,,2026-09-06,2026-09-06,,,15.0,,,,,
+A2,K30,Queens,missed,Optional Quiz,,,exam,,single,2026-11-23,2026-11-23,,,False,25.0,,False,False,False,optional,unknown
+A2,K30,Queens,missed,Final,,,exam,,single,2026-12-14,2026-12-14,,,False,65.0,,False,False,False,,prose
+A2,K30,Queens,missed,Participation,,,participation,,undated,,,,,False,10.0,,False,False,False,,prose
+A2,K30,Queens,extra,,Participation (attendance and sign-in each class) is worth **,,,participation,,,,,,,,10.0,,,,,
+A2,K30,Queens,extra,,The grade breakdown is,,,other,,,,2026-11-23,2026-11-23,,,25.0,,,,,
+A2,K36,McGill,missed,"Briefing note, Part 1 (4-5 pages)",,,assignment,,single,2025-11-07,2025-11-07,,,False,35.0,,False,False,False,,unknown
+A2,K36,McGill,missed,"Elevator briefing, Part 2",,,presentation,,undated,,,,,False,10.0,,False,False,False,,unknown
+A2,K36,McGill,found,Final exam,Final Exam,100.0,exam,exam,undated,,,,,False,55.0,55.0,True,True,True,,table
+A2,K36,McGill,extra,,"Briefing Note, Part 1 (4-5 pages)",,,other,,,,2025-11-07,2025-11-07,,,35.0,,,,,
+A2,K36,McGill,extra,,Elevator briefing (rapid verbal summary of the briefing note),,,other,,,,,,,,10.0,,,,,
+A2,K5,UofT,found,Class Participation/Attendance,Class Participation/Attendance,100.0,participation,participation,undated,,,,,False,15.0,15.0,True,True,True,,table
+A2,K5,UofT,found,Quiz 1,Quiz 1,100.0,exam,exam,single,2026-01-06,2026-01-06,2026-01-06,2026-01-06,True,2.5,2.5,True,True,True,,table
+A2,K5,UofT,found,Quiz 2,Quiz 2,100.0,exam,exam,single,2026-01-20,2026-01-20,2026-01-20,2026-01-20,True,2.5,2.5,True,True,True,,table
+A2,K5,UofT,found,Quiz 3,Quiz 3,100.0,exam,exam,single,2026-02-03,2026-02-03,2026-02-03,2026-02-03,True,2.5,2.5,True,True,True,,table
+A2,K5,UofT,found,Quiz 4,Quiz 4,100.0,exam,exam,single,2026-02-24,2026-02-24,2026-02-24,2026-02-24,True,2.5,2.5,True,True,True,,table
+A2,K5,UofT,found,Quiz 5,Quiz 5,100.0,exam,exam,single,2026-03-17,2026-03-17,2026-03-17,2026-03-17,True,2.5,2.5,True,True,True,,table
+A2,K5,UofT,found,Quiz 6,Quiz 6,100.0,exam,exam,single,2026-03-31,2026-03-31,2026-03-31,2026-03-31,True,2.5,2.5,True,True,True,,table
+A2,K5,UofT,missed,Case Write up,,,assignment,,single,2026-01-18,2026-01-18,,,False,10.0,,False,False,False,,table
+A2,K5,UofT,missed,Case Write up,,,assignment,,single,2026-02-01,2026-02-01,,,False,10.0,,False,False,False,,table
+A2,K5,UofT,missed,Case Write up,,,assignment,,single,2026-02-24,2026-02-24,,,False,10.0,,False,False,False,,table
+A2,K5,UofT,missed,Case Write up,,,assignment,,single,2026-03-15,2026-03-15,,,False,10.0,,False,False,False,,table
+A2,K5,UofT,missed,Final Exam,,,exam,,undated,,,,,False,30.0,,False,False,False,,table
+A2,K5,UofT,extra,,Case Write-Up 1: Ristorante D'O,,,assignment,,,,2026-01-18,2026-01-18,,,10.0,,,,,
+A2,K5,UofT,extra,,Case Write-Up 2: ScharffenBerger Chocolate Maker (A),,,assignment,,,,2026-02-01,2026-02-01,,,10.0,,,,,
+A2,K5,UofT,extra,,Case Write-Up 3: Athletic Knit,,,assignment,,,,2026-02-24,2026-02-24,,,10.0,,,,,
+A2,K5,UofT,extra,,Case Write-Up 4: Baria Planning Solutions,,,assignment,,,,2026-03-15,2026-03-15,,,10.0,,,,,
+A2,K5,UofT,extra,,Final Term Test (in person),,,exam,,,,,,,,30.0,,,,,
+A2,K5,UofT,extra,,Quizzes are,,,exam,,,,,,,,15.0,,,,,
+A2,P12,Maastricht,missed,Written multiple-choice exam,,,exam,,undated,,,,,False,,,False,False,False,,prose
+A2,P12,Maastricht,missed,Attendance (PASS/FAIL),,,participation,,undated,,,,,False,,,False,False,False,,unknown
+A2,P12,Maastricht,missed,Participation (PASS/FAIL),,,participation,,undated,,,,,False,,,False,False,False,,unknown
+A2,P29,Maastricht,missed,Final exam,,,exam,,single,2022-12-22,2022-12-22,,,False,100.0,,False,False,False,,unknown
+A2,P29,Maastricht,missed,Participation,,,participation,,undated,,,,,False,,,False,False,False,,prose
+A2,P4,Maastricht,missed,Case 1: scientific poster,,,assignment,,single,2025-11-17,2025-11-17,,,False,15.0,,False,False,False,,unknown
+A2,P4,Maastricht,missed,Case 2: XFC slide deck,,,assignment,,single,2025-12-09,2025-12-09,,,False,15.0,,False,False,False,,unknown
+A2,P4,Maastricht,found,Attendance and participation (professionalism),Attendance and participation (professionalism),100.0,participation,participation,undated,,,,,False,20.0,20.0,True,True,True,,unknown
+A2,P4,Maastricht,wrong_date,Final exam,Final exam,100.0,exam,exam,range,2025-12-15,2025-12-19,,,False,50.0,50.0,True,True,True,,prose
+A2,P4,Maastricht,extra,,Case studies (equally weighted average of Case 1 and Case 2),,,assignment,,,,,,,,30.0,,,,,
+A3_schema,A13,Bishop's University,found,Resume,Resume,100.0,assignment,assignment,single,2024-02-08,2024-02-08,2024-02-08,2024-02-08,True,40.0,40.0,True,True,True,,table
+A3_schema,A13,Bishop's University,missed,Career day attendance,,,participation,,single,2024-02-22,2024-02-22,,,False,20.0,,False,False,False,,prose
+A3_schema,A13,Bishop's University,wrong_date,Labor market overview group presentation,Labor Market overview group presentations,98.8,presentation,presentation,single,2024-02-29,2024-02-29,2024-02-15,2024-02-15,False,40.0,40.0,True,True,True,partial_date,prose
+A3_schema,A13,Bishop's University,extra,,Career Day,,,participation,,,,2024-02-22,2024-02-22,,,20.0,,,,,
+A3_schema,A16,Bishop's University,found,Participation in class,Participation in class,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,no_date,prose
+A3_schema,A16,Bishop's University,missed,Assignments (3 graded at random),,,assignment,,undated,,,,,False,20.0,,False,False,False,no_date,unknown
+A3_schema,A16,Bishop's University,found,Term paper (practical case),Term paper (practical case),100.0,project,project,single,2024-04-11,2024-04-11,2024-04-11,2024-04-11,True,20.0,20.0,True,True,True,,prose
+A3_schema,A16,Bishop's University,found,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-02-21,2024-02-21,2024-02-21,2024-02-21,True,20.0,20.0,True,True,True,no_time,table
+A3_schema,A16,Bishop's University,found,Final exam,Final exam,100.0,exam,exam,range,2024-04-14,2024-04-25,2024-04-14,2024-04-25,True,30.0,30.0,True,True,True,,prose
+A3_schema,A16,Bishop's University,extra,,Assignments,,,assignment,,,,,,,,20.0,,,,,
+A3_schema,A7,Bishop's University,found,Project proposal report and presentation,Project proposal report and presentation,100.0,project,project,undated,,,,,False,20.0,20.0,True,True,True,week_only,prose
+A3_schema,A7,Bishop's University,found,Project progress report and presentation,Project progress report and presentation,100.0,project,project,undated,,,,,False,20.0,20.0,True,True,True,week_only,prose
+A3_schema,A7,Bishop's University,found,Final project report and presentation,Final project report and presentation,100.0,project,project,undated,,,,,False,60.0,60.0,True,True,True,week_only,prose
+A3_schema,B10,McGill,wrong_date,Laboratory performance,Laboratory performance,100.0,other,other,range,2018-01-29,2018-04-13,,,False,5.0,5.0,True,True,True,recurring,prose
+A3_schema,B10,McGill,found,Lab submissions,Lab submissions,100.0,assignment,assignment,undated,,,,,False,5.0,5.0,True,True,True,,prose
+A3_schema,B10,McGill,missed,Culinary Workshop Quiz,,,exam,,single,2018-04-16,2018-04-16,,,False,10.0,,False,False,False,,table
+A3_schema,B10,McGill,found,In class activities/MyCourses forum,In class activities/MyCourses forum,100.0,participation,participation,undated,,,,,False,5.0,5.0,True,True,True,,prose
+A3_schema,B10,McGill,found,Recipe Proposal,Recipe Proposal,100.0,assignment,assignment,single,2018-01-29,2018-01-29,2018-01-29,2018-01-29,True,5.0,5.0,True,True,True,,prose
+A3_schema,B10,McGill,missed,World Foods Project Purchase Order form,,,assignment,,single,2018-02-16,2018-02-16,,,False,,,False,False,False,,unknown
+A3_schema,B10,McGill,wrong_date,Midterm World Foods Project,Midterm World Foods Project,100.0,project,project,range,2018-02-26,2018-03-16,,,False,20.0,20.0,True,True,True,,prose
+A3_schema,B10,McGill,found,Final Examination,Final Examination,100.0,exam,exam,undated,,,,,False,50.0,50.0,True,True,True,,prose
+A3_schema,B10,McGill,extra,,Final quiz,,,exam,,,,2018-04-16,2018-04-16,,,10.0,,,,,
+A3_schema,B17,McGill,found,Midterm Exam,Midterm exam,100.0,exam,exam,single,2023-02-21,2023-02-21,2023-02-21,2023-02-21,True,30.0,30.0,True,True,True,,prose
+A3_schema,B17,McGill,found,Laboratory Reports,Laboratory reports,100.0,assignment,assignment,undated,,,,,False,15.0,15.0,True,True,True,recurring,prose
+A3_schema,B17,McGill,found,Final Exam,Final exam,100.0,exam,exam,undated,,,,,False,55.0,55.0,True,True,True,,prose
+A3_schema,B5,McGill,found,Midterm exam 1,Midterm exam 1,100.0,exam,exam,undated,,,,,False,20.0,20.0,True,True,True,,prose
+A3_schema,B5,McGill,found,Midterm exam 2,Midterm exam 2,100.0,exam,exam,undated,,,,,False,30.0,30.0,True,True,True,,prose
+A3_schema,B5,McGill,found,Quiz (meal plan),Quiz (meal plan),100.0,exam,exam,undated,,,,,False,5.0,5.0,True,True,True,,prose
+A3_schema,B5,McGill,found,Final exam,Final exam,100.0,exam,exam,undated,,,,,False,45.0,45.0,True,True,True,,prose
+A3_schema,K12,Queens,found,Responses to Readings,Responses to Readings,100.0,assignment,assignment,undated,,,,,False,40.0,40.0,True,True,False,recurring,prose
+A3_schema,K12,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A3_schema,K12,Queens,wrong_date,Quiz,Quiz,100.0,exam,exam,single,2024-01-23,2024-01-23,,,False,5.0,5.0,True,True,True,,prose
+A3_schema,K12,Queens,wrong_date,Bibliography,Bibliography,100.0,assignment,assignment,single,2024-03-05,2024-03-05,,,False,10.0,10.0,True,True,True,,prose
+A3_schema,K12,Queens,wrong_date,Written assignment,Written Assignment,100.0,assignment,assignment,single,2024-03-26,2024-03-26,,,False,15.0,15.0,True,True,True,,prose
+A3_schema,K12,Queens,wrong_date,Online Final Test,Online Final Test,100.0,exam,exam,range,2024-04-01,2024-04-07,,,False,20.0,20.0,True,True,True,tentative,prose
+A3_schema,K24,University of British Columbia,found,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-03-02,2024-03-02,2024-03-02,2024-03-02,True,40.0,40.0,True,True,True,,table
+A3_schema,K24,University of British Columbia,found,Final exam,Final exam,100.0,exam,exam,undated,,,,,False,40.0,40.0,True,True,True,no_date,prose
+A3_schema,K24,University of British Columbia,missed,Assignments (two group cases),,,assignment,,undated,,,,,False,20.0,,False,False,False,section_dependent,unknown
+A3_schema,K24,University of British Columbia,extra,,Assignment 1,,,assignment,,,,2024-02-12,2024-02-12,,,,,,,,
+A3_schema,K24,University of British Columbia,extra,,Assignment 2,,,assignment,,,,2024-04-10,2024-04-10,,,,,,,,
+A3_schema,K25,UBC,found,Current affairs presentation,Current affairs presentation,100.0,presentation,presentation,undated,,,,,False,10.0,10.0,True,True,True,,table
+A3_schema,K25,UBC,found,Debate,Debate,100.0,presentation,presentation,range,2024-11-19,2024-12-05,2024-11-18,2024-12-02,True,20.0,20.0,True,True,True,,table
+A3_schema,K25,UBC,found,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-10-22,2024-10-22,2024-10-22,2024-10-22,True,20.0,20.0,True,True,True,,table
+A3_schema,K25,UBC,found,Final exam,Final exam,100.0,exam,exam,undated,,,,,False,40.0,40.0,True,True,True,,prose
+A3_schema,K25,UBC,found,Class participation,Class participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A3_schema,K26,Queens,found,Show What You Know I,Show What You Know I,100.0,exam,exam,single,2026-10-29,2026-10-29,2026-10-29,2026-10-29,True,25.0,25.0,True,True,True,,prose
+A3_schema,K26,Queens,found,Show What You Know II,Show What You Know II,100.0,exam,exam,undated,,,,,False,,75.0,False,True,True,,prose
+A3_schema,K26,Queens,found,Participation Bump,The Participation Bump,90.0,participation,participation,undated,,,,,False,,,True,True,True,,prose
+A3_schema,K27,Queens,wrong_date,Midterm Examination,Midterm Examination,100.0,exam,exam,single,2026-12-01,2026-12-01,2026-12-21,2026-12-21,False,10.0,,False,True,True,,prose
+A3_schema,K27,Queens,found,Final Examination,Final Examination,100.0,exam,exam,single,2027-04-14,2027-04-14,2027-04-14,2027-04-14,True,55.0,,False,True,True,,prose
+A3_schema,K27,Queens,missed,Judicial Opinion Assignement,,,assignment,,single,2027-02-08,2027-02-08,,,False,25.0,,False,False,False,,unknown
+A3_schema,K27,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A3_schema,K27,Queens,extra,,Judicial Opinion,,,assignment,,,,2027-02-08,2027-02-08,,,25.0,,,,,
+A3_schema,K28,Queens,missed,Fall term examination,,,exam,,single,2026-12-16,2026-12-16,,,False,10.0,,False,False,False,,unknown
+A3_schema,K28,Queens,missed,Winter term examination,,,exam,,undated,,,,,False,70.0,,False,False,False,,unknown
+A3_schema,K28,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,20.0,20.0,True,True,True,,prose
+A3_schema,K28,Queens,extra,,Examination,,,exam,,,,2026-12-16,2026-12-16,,,10.0,,,,,
+A3_schema,K28,Queens,extra,,Examination,,,exam,,,,,,,,70.0,,,,,
+A3_schema,K29,Queens,found,Introduction and Reflection Video,Introduction and Reflection Video,100.0,assignment,assignment,single,2026-09-06,2026-09-06,2026-09-06,2026-09-06,True,2.0,2.0,True,True,True,,prose
+A3_schema,K29,Queens,found,Integration workshops: Participation & Assignments,Integration Workshops: Participation and Assignments,95.9,participation,participation,undated,,,,,False,8.0,8.0,True,True,True,,unknown
+A3_schema,K29,Queens,missed,Midterm,,,exam,,single,2026-12-18,2026-12-18,,,False,30.0,,False,False,False,,prose
+A3_schema,K29,Queens,missed,Final,,,exam,,single,2027-04-16,2027-04-16,,,False,60.0,,False,False,False,,prose
+A3_schema,K29,Queens,missed,Optional assignment,,,assignment,,single,2026-09-16,2026-09-16,,,False,2.0,,False,False,False,optional,prose
+A3_schema,K29,Queens,extra,,Midterm examination,,,exam,,,,2026-12-18,2026-12-18,,,,,,,,
+A3_schema,K29,Queens,extra,,Final examination,,,exam,,,,2027-04-16,2027-04-16,,,,,,,,
+A3_schema,K29,Queens,extra,,Reflection Letter,,,assignment,,,,2026-09-16,2026-09-16,,,2.0,,,,,
+A3_schema,K30,Queens,missed,Optional Quiz,,,exam,,single,2026-11-23,2026-11-23,,,False,25.0,,False,False,False,optional,unknown
+A3_schema,K30,Queens,missed,Final,,,exam,,single,2026-12-14,2026-12-14,,,False,65.0,,False,False,False,,prose
+A3_schema,K30,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A3_schema,K30,Queens,extra,,Optional Failsafe Review,,,exam,,,,2026-11-23,2026-11-23,,,25.0,,,,,
+A3_schema,K30,Queens,extra,,Final Examination,,,exam,,,,2026-12-14,2026-12-14,,,,,,,,
+A3_schema,K36,McGill,found,"Briefing note, Part 1 (4-5 pages)","4-5-page briefing note, Part 1",98.3,assignment,assignment,single,2025-11-07,2025-11-07,2025-11-07,2025-11-07,True,35.0,35.0,True,True,True,,unknown
+A3_schema,K36,McGill,found,"Elevator briefing, Part 2",Elevator briefing,82.9,presentation,presentation,undated,,,,,False,10.0,10.0,True,True,True,,unknown
+A3_schema,K36,McGill,found,Final exam,Final Exam,100.0,exam,exam,undated,,,,,False,55.0,55.0,True,True,True,,table
+A3_schema,K5,UofT,found,Class Participation/Attendance,Class Participation/Attendance,100.0,participation,participation,undated,,,,,False,15.0,15.0,True,True,True,,table
+A3_schema,K5,UofT,found,Quiz 1,Quiz 1,100.0,exam,exam,single,2026-01-06,2026-01-06,2026-01-06,2026-01-06,True,2.5,2.5,True,True,True,,table
+A3_schema,K5,UofT,found,Quiz 2,Quiz 2,100.0,exam,exam,single,2026-01-20,2026-01-20,2026-01-20,2026-01-20,True,2.5,2.5,True,True,True,,table
+A3_schema,K5,UofT,found,Quiz 3,Quiz 3,100.0,exam,exam,single,2026-02-03,2026-02-03,2026-02-03,2026-02-03,True,2.5,2.5,True,True,True,,table
+A3_schema,K5,UofT,found,Quiz 4,Quiz 4,100.0,exam,exam,single,2026-02-24,2026-02-24,2026-02-24,2026-02-24,True,2.5,2.5,True,True,True,,table
+A3_schema,K5,UofT,found,Quiz 5,Quiz 5,100.0,exam,exam,single,2026-03-17,2026-03-17,2026-03-17,2026-03-17,True,2.5,2.5,True,True,True,,table
+A3_schema,K5,UofT,found,Quiz 6,Quiz 6,100.0,exam,exam,single,2026-03-31,2026-03-31,2026-03-31,2026-03-31,True,2.5,2.5,True,True,True,,table
+A3_schema,K5,UofT,found,Case Write up,Case Write Up,100.0,assignment,assignment,single,2026-01-18,2026-01-18,2026-01-18,2026-01-18,True,10.0,10.0,True,True,False,,table
+A3_schema,K5,UofT,found,Case Write up,Case Write Up,100.0,assignment,assignment,single,2026-02-01,2026-02-01,2026-02-01,2026-02-01,True,10.0,10.0,True,True,False,,table
+A3_schema,K5,UofT,found,Case Write up,Case Write Up,100.0,assignment,assignment,single,2026-02-24,2026-02-24,2026-02-24,2026-02-24,True,10.0,10.0,True,True,False,,table
+A3_schema,K5,UofT,found,Case Write up,Case Write Up,100.0,assignment,assignment,single,2026-03-15,2026-03-15,2026-03-15,2026-03-15,True,10.0,10.0,True,True,False,,table
+A3_schema,K5,UofT,missed,Final Exam,,,exam,,undated,,,,,False,30.0,,False,False,False,,table
+A3_schema,K5,UofT,extra,,Final Term Test,,,exam,,,,,,,,30.0,,,,,
+A3_schema,P12,Maastricht,missed,Written multiple-choice exam,,,exam,,undated,,,,,False,,,False,False,False,,prose
+A3_schema,P12,Maastricht,missed,Attendance (PASS/FAIL),,,participation,,undated,,,,,False,,,False,False,False,,unknown
+A3_schema,P12,Maastricht,missed,Participation (PASS/FAIL),,,participation,,undated,,,,,False,,,False,False,False,,unknown
+A3_schema,P12,Maastricht,extra,,Exam,,,exam,,,,,,,,,,,,,
+A3_schema,P12,Maastricht,extra,,Participation,,,participation,,,,,,,,,,,,,
+A3_schema,P29,Maastricht,missed,Final exam,,,exam,,single,2022-12-22,2022-12-22,,,False,100.0,,False,False,False,,unknown
+A3_schema,P29,Maastricht,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,,,True,True,True,,prose
+A3_schema,P29,Maastricht,extra,,Examination,,,exam,,,,2022-12-22,2022-12-22,,,,,,,,
+A3_schema,P4,Maastricht,missed,Case 1: scientific poster,,,assignment,,single,2025-11-17,2025-11-17,,,False,15.0,,False,False,False,,unknown
+A3_schema,P4,Maastricht,missed,Case 2: XFC slide deck,,,assignment,,single,2025-12-09,2025-12-09,,,False,15.0,,False,False,False,,unknown
+A3_schema,P4,Maastricht,found,Attendance and participation (professionalism),"Attendance, participation (professionalism)",95.2,participation,participation,undated,,,,,False,20.0,20.0,True,True,True,,unknown
+A3_schema,P4,Maastricht,found,Final exam,Final Exam,100.0,exam,exam,range,2025-12-15,2025-12-19,2025-12-19,2025-12-19,True,50.0,50.0,True,True,True,,prose
+A3_schema,P4,Maastricht,extra,,Case 1 How I built this,,,assignment,,,,2025-11-17,2025-11-17,,,,,,,,
+A3_schema,P4,Maastricht,extra,,Case 2 XFC,,,assignment,,,,2025-12-09,2025-12-09,,,,,,,,
+A3_sections,A13,Bishop's University,found,Resume,Resume,100.0,assignment,assignment,single,2024-02-08,2024-02-08,2024-02-08,2024-02-08,True,40.0,40.0,True,True,True,,table
+A3_sections,A13,Bishop's University,missed,Career day attendance,,,participation,,single,2024-02-22,2024-02-22,,,False,20.0,,False,False,False,,prose
+A3_sections,A13,Bishop's University,found,Labor market overview group presentation,Labor Market overview group presentations,98.8,presentation,presentation,single,2024-02-29,2024-02-29,2024-02-29,2024-02-29,True,40.0,40.0,True,True,True,partial_date,prose
+A3_sections,A13,Bishop's University,extra,,Career Day,,,participation,,,,2024-02-22,2024-02-22,,,20.0,,,,,
+A3_sections,A16,Bishop's University,found,Participation in class,Participation in class,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,no_date,prose
+A3_sections,A16,Bishop's University,missed,Assignments (3 graded at random),,,assignment,,undated,,,,,False,20.0,,False,False,False,no_date,unknown
+A3_sections,A16,Bishop's University,found,Term paper (practical case),Term paper (practical case),100.0,project,project,single,2024-04-11,2024-04-11,2024-04-11,2024-04-11,True,20.0,20.0,True,True,True,,prose
+A3_sections,A16,Bishop's University,found,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-02-21,2024-02-21,2024-02-21,2024-02-21,True,20.0,20.0,True,True,True,no_time,table
+A3_sections,A16,Bishop's University,found,Final exam,Final exam,100.0,exam,exam,range,2024-04-14,2024-04-25,2024-04-14,2024-04-14,True,30.0,30.0,True,True,True,,prose
+A3_sections,A16,Bishop's University,extra,,Assignments,,,assignment,,,,,,,,20.0,,,,,
+A3_sections,A7,Bishop's University,found,Project proposal report and presentation,Project proposal report and presentation,100.0,project,project,undated,,,,,False,20.0,20.0,True,True,True,week_only,prose
+A3_sections,A7,Bishop's University,found,Project progress report and presentation,Project progress report and presentation,100.0,project,project,undated,,,,,False,20.0,20.0,True,True,True,week_only,prose
+A3_sections,A7,Bishop's University,found,Final project report and presentation,Final project report and presentation,100.0,project,project,undated,,,,,False,60.0,60.0,True,True,True,week_only,prose
+A3_sections,B10,McGill,wrong_date,Laboratory performance,Laboratory performance (5),95.7,other,other,range,2018-01-29,2018-04-13,,,False,5.0,5.0,True,True,True,recurring,prose
+A3_sections,B10,McGill,found,Lab submissions,Lab submissions (5),93.8,assignment,assignment,undated,,,,,False,5.0,5.0,True,True,True,,prose
+A3_sections,B10,McGill,missed,Culinary Workshop Quiz,,,exam,,single,2018-04-16,2018-04-16,,,False,10.0,,False,False,False,,table
+A3_sections,B10,McGill,found,In class activities/MyCourses forum,In class activities/MyCourses forum,100.0,participation,participation,undated,,,,,False,5.0,5.0,True,True,True,,prose
+A3_sections,B10,McGill,wrong_date,Recipe Proposal,Recipe Proposal,100.0,assignment,assignment,single,2018-01-29,2018-01-29,,,False,5.0,5.0,True,True,True,,prose
+A3_sections,B10,McGill,missed,World Foods Project Purchase Order form,,,assignment,,single,2018-02-16,2018-02-16,,,False,,,False,False,False,,unknown
+A3_sections,B10,McGill,wrong_date,Midterm World Foods Project,Midterm World Foods Project,100.0,project,project,range,2018-02-26,2018-03-16,,,False,20.0,20.0,True,True,True,,prose
+A3_sections,B10,McGill,found,Final Examination,Final Examination,100.0,exam,exam,undated,,,,,False,50.0,50.0,True,True,True,,prose
+A3_sections,B10,McGill,extra,,Final quiz (10),,,exam,,,,2018-04-16,2018-04-16,,,10.0,,,,,
+A3_sections,B17,McGill,wrong_date,Midterm Exam,Midterm exam,100.0,exam,exam,single,2023-02-21,2023-02-21,,,False,30.0,30.0,True,True,True,,prose
+A3_sections,B17,McGill,found,Laboratory Reports,laboratory reports,100.0,assignment,assignment,undated,,,,,False,15.0,15.0,True,True,True,recurring,prose
+A3_sections,B17,McGill,found,Final Exam,Final exam,100.0,exam,exam,undated,,,,,False,55.0,55.0,True,True,True,,prose
+A3_sections,B5,McGill,found,Midterm exam 1,Midterm exam 1,100.0,exam,exam,undated,,,,,False,20.0,20.0,True,True,True,,prose
+A3_sections,B5,McGill,found,Midterm exam 2,Midterm exam 2,100.0,exam,exam,undated,,,,,False,30.0,30.0,True,True,True,,prose
+A3_sections,B5,McGill,found,Quiz (meal plan),Quiz (meal plan),100.0,exam,exam,undated,,,,,False,5.0,5.0,True,True,True,,prose
+A3_sections,B5,McGill,found,Final exam,Final exam,100.0,exam,exam,undated,,,,,False,45.0,45.0,True,True,True,,prose
+A3_sections,K12,Queens,found,Responses to Readings,Responses to Readings,100.0,assignment,assignment,undated,,,,,False,40.0,40.0,True,True,True,recurring,prose
+A3_sections,K12,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A3_sections,K12,Queens,found,Quiz,Quiz,100.0,exam,exam,single,2024-01-23,2024-01-23,2024-01-23,2024-01-23,True,5.0,5.0,True,True,True,,prose
+A3_sections,K12,Queens,found,Bibliography,Bibliography,100.0,assignment,assignment,single,2024-03-05,2024-03-05,2024-03-05,2024-03-05,True,10.0,10.0,True,True,True,,prose
+A3_sections,K12,Queens,found,Written assignment,Written Assignment,100.0,assignment,assignment,single,2024-03-26,2024-03-26,2024-03-26,2024-03-26,True,15.0,15.0,True,True,True,,prose
+A3_sections,K12,Queens,found,Online Final Test,Online Final Test,100.0,exam,exam,range,2024-04-01,2024-04-07,2024-04-01,2024-04-07,True,20.0,20.0,True,True,True,tentative,prose
+A3_sections,K24,University of British Columbia,found,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-03-02,2024-03-02,2024-03-02,2024-03-02,True,40.0,40.0,True,True,True,,table
+A3_sections,K24,University of British Columbia,found,Final exam,Final exam,100.0,exam,exam,undated,,,,,False,40.0,40.0,True,True,True,no_date,prose
+A3_sections,K24,University of British Columbia,missed,Assignments (two group cases),,,assignment,,undated,,,,,False,20.0,,False,False,False,section_dependent,unknown
+A3_sections,K24,University of British Columbia,extra,,Assignment 1,,,assignment,,,,,,,,,,,,,
+A3_sections,K24,University of British Columbia,extra,,Assignment 2,,,assignment,,,,,,,,,,,,,
+A3_sections,K25,UBC,found,Current affairs presentation,Current affairs presentation,100.0,presentation,presentation,undated,,,2024-09-19,2024-09-19,False,10.0,10.0,True,True,True,,table
+A3_sections,K25,UBC,found,Debate,Debate,100.0,presentation,presentation,range,2024-11-19,2024-12-05,2024-11-19,2024-12-05,True,20.0,20.0,True,True,True,,table
+A3_sections,K25,UBC,found,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-10-22,2024-10-22,2024-10-22,2024-10-22,True,20.0,20.0,True,True,True,,table
+A3_sections,K25,UBC,found,Final exam,Final exam,100.0,exam,exam,undated,,,,,False,40.0,40.0,True,True,True,,prose
+A3_sections,K25,UBC,found,Class participation,Class participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A3_sections,K26,Queens,found,Show What You Know I,Show What You Know I,100.0,exam,exam,single,2026-10-29,2026-10-29,2026-10-29,2026-10-29,True,25.0,25.0,True,True,True,,prose
+A3_sections,K26,Queens,found,Show What You Know II,Show What You Know II,100.0,exam,exam,undated,,,,,False,,75.0,False,True,True,,prose
+A3_sections,K26,Queens,found,Participation Bump,The Participation Bump,90.0,participation,participation,undated,,,,,False,,,True,True,True,,prose
+A3_sections,K27,Queens,wrong_date,Midterm Examination,Midterm Examination,100.0,exam,exam,single,2026-12-01,2026-12-01,2026-12-21,2026-12-21,False,10.0,,False,True,True,,prose
+A3_sections,K27,Queens,found,Final Examination,Final Examination,100.0,exam,exam,single,2027-04-14,2027-04-14,2027-04-14,2027-04-14,True,55.0,,False,True,True,,prose
+A3_sections,K27,Queens,missed,Judicial Opinion Assignement,,,assignment,,single,2027-02-08,2027-02-08,,,False,25.0,,False,False,False,,unknown
+A3_sections,K27,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A3_sections,K27,Queens,extra,,Judicial Opinion,,,assignment,,,,2027-02-08,2027-02-08,,,25.0,,,,,
+A3_sections,K28,Queens,missed,Fall term examination,,,exam,,single,2026-12-16,2026-12-16,,,False,10.0,,False,False,False,,unknown
+A3_sections,K28,Queens,missed,Winter term examination,,,exam,,undated,,,,,False,70.0,,False,False,False,,unknown
+A3_sections,K28,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,20.0,20.0,True,True,True,,prose
+A3_sections,K28,Queens,extra,,Examination,,,exam,,,,2026-12-16,2026-12-16,,,10.0,,,,,
+A3_sections,K28,Queens,extra,,Examination,,,exam,,,,,,,,70.0,,,,,
+A3_sections,K29,Queens,missed,Introduction and Reflection Video,,,assignment,,single,2026-09-06,2026-09-06,,,False,2.0,,False,False,False,,prose
+A3_sections,K29,Queens,missed,Integration workshops: Participation & Assignments,,,participation,,undated,,,,,False,8.0,,False,False,False,,unknown
+A3_sections,K29,Queens,missed,Midterm,,,exam,,single,2026-12-18,2026-12-18,,,False,30.0,,False,False,False,,prose
+A3_sections,K29,Queens,missed,Final,,,exam,,single,2027-04-16,2027-04-16,,,False,60.0,,False,False,False,,prose
+A3_sections,K29,Queens,missed,Optional assignment,,,assignment,,single,2026-09-16,2026-09-16,,,False,2.0,,False,False,False,optional,prose
+A3_sections,K29,Queens,extra,,Participation and Engagement,,,participation,,,,,,,,10.0,,,,,
+A3_sections,K29,Queens,extra,,Midterm examination,,,exam,,,,2026-12-18,2026-12-18,,,,,,,,
+A3_sections,K29,Queens,extra,,Final examination,,,exam,,,,2027-04-16,2027-04-16,,,,,,,,
+A3_sections,K29,Queens,extra,,Reflection Letter,,,assignment,,,,2026-09-16,2026-09-16,,,2.0,,,,,
+A3_sections,K30,Queens,missed,Optional Quiz,,,exam,,single,2026-11-23,2026-11-23,,,False,25.0,,False,False,False,optional,unknown
+A3_sections,K30,Queens,missed,Final,,,exam,,single,2026-12-14,2026-12-14,,,False,65.0,,False,False,False,,prose
+A3_sections,K30,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A3_sections,K30,Queens,extra,,Optional Failsafe Review,,,exam,,,,2026-11-23,2026-11-23,,,25.0,,,,,
+A3_sections,K30,Queens,extra,,Final Examination,,,exam,,,,2026-12-14,2026-12-14,,,,,,,,
+A3_sections,K36,McGill,found,"Briefing note, Part 1 (4-5 pages)","4-5-page briefing note, Part 1",98.3,assignment,assignment,single,2025-11-07,2025-11-07,2025-11-07,2025-11-07,True,35.0,35.0,True,True,True,,unknown
+A3_sections,K36,McGill,found,"Elevator briefing, Part 2",Elevator briefing,82.9,presentation,presentation,undated,,,,,False,10.0,10.0,True,True,True,,unknown
+A3_sections,K36,McGill,found,Final exam,Final Exam,100.0,exam,exam,undated,,,,,False,55.0,55.0,True,True,True,,table
+A3_sections,K5,UofT,found,Class Participation/Attendance,Class Participation/Attendance,100.0,participation,participation,undated,,,,,False,15.0,15.0,True,True,True,,table
+A3_sections,K5,UofT,found,Quiz 1,Quiz 1,100.0,exam,exam,single,2026-01-06,2026-01-06,2026-01-06,2026-01-06,True,2.5,,False,True,True,,table
+A3_sections,K5,UofT,found,Quiz 2,Quiz 2,100.0,exam,exam,single,2026-01-20,2026-01-20,2026-01-20,2026-01-20,True,2.5,,False,True,True,,table
+A3_sections,K5,UofT,found,Quiz 3,Quiz 3,100.0,exam,exam,single,2026-02-03,2026-02-03,2026-02-03,2026-02-03,True,2.5,,False,True,True,,table
+A3_sections,K5,UofT,found,Quiz 4,Quiz 4,100.0,exam,exam,single,2026-02-24,2026-02-24,2026-02-24,2026-02-24,True,2.5,,False,True,True,,table
+A3_sections,K5,UofT,found,Quiz 5,Quiz 5,100.0,exam,exam,single,2026-03-17,2026-03-17,2026-03-17,2026-03-17,True,2.5,,False,True,True,,table
+A3_sections,K5,UofT,found,Quiz 6,Quiz 6,100.0,exam,exam,single,2026-03-31,2026-03-31,2026-03-31,2026-03-31,True,2.5,,False,True,True,,table
+A3_sections,K5,UofT,found,Case Write up,Case Write Up,100.0,assignment,assignment,single,2026-01-18,2026-01-18,2026-01-18,2026-01-18,True,10.0,10.0,True,True,False,,table
+A3_sections,K5,UofT,found,Case Write up,Case Write Up,100.0,assignment,assignment,single,2026-02-01,2026-02-01,2026-02-01,2026-02-01,True,10.0,10.0,True,True,False,,table
+A3_sections,K5,UofT,found,Case Write up,Case Write Up,100.0,assignment,assignment,single,2026-02-24,2026-02-24,2026-02-24,2026-02-24,True,10.0,10.0,True,True,True,,table
+A3_sections,K5,UofT,found,Case Write up,Case Write Up,100.0,assignment,assignment,single,2026-03-15,2026-03-15,2026-03-15,2026-03-15,True,10.0,10.0,True,True,False,,table
+A3_sections,K5,UofT,missed,Final Exam,,,exam,,undated,,,,,False,30.0,,False,False,False,,table
+A3_sections,K5,UofT,extra,,Final Term Test,,,exam,,,,,,,,30.0,,,,,
+A3_sections,P12,Maastricht,missed,Written multiple-choice exam,,,exam,,undated,,,,,False,,,False,False,False,,prose
+A3_sections,P12,Maastricht,missed,Attendance (PASS/FAIL),,,participation,,undated,,,,,False,,,False,False,False,,unknown
+A3_sections,P12,Maastricht,missed,Participation (PASS/FAIL),,,participation,,undated,,,,,False,,,False,False,False,,unknown
+A3_sections,P12,Maastricht,extra,,Exam,,,exam,,,,,,,,,,,,,
+A3_sections,P12,Maastricht,extra,,Attendance,,,other,,,,,,,,,,,,,
+A3_sections,P12,Maastricht,extra,,Participation,,,participation,,,,,,,,,,,,,
+A3_sections,P12,Maastricht,extra,,course assignment,,,assignment,,,,2025-07-11,2025-07-11,,,,,,,,
+A3_sections,P29,Maastricht,missed,Final exam,,,exam,,single,2022-12-22,2022-12-22,,,False,100.0,,False,False,False,,unknown
+A3_sections,P29,Maastricht,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,,,True,True,True,,prose
+A3_sections,P29,Maastricht,extra,,Exam,,,exam,,,,2022-12-22,2022-12-22,,,,,,,,
+A3_sections,P4,Maastricht,missed,Case 1: scientific poster,,,assignment,,single,2025-11-17,2025-11-17,,,False,15.0,,False,False,False,,unknown
+A3_sections,P4,Maastricht,missed,Case 2: XFC slide deck,,,assignment,,single,2025-12-09,2025-12-09,,,False,15.0,,False,False,False,,unknown
+A3_sections,P4,Maastricht,found,Attendance and participation (professionalism),"Attendance, participation (professionalism)",95.2,participation,participation,undated,,,,,False,20.0,20.0,True,True,True,,unknown
+A3_sections,P4,Maastricht,found,Final exam,Final Exam,100.0,exam,exam,range,2025-12-15,2025-12-19,2025-12-19,2025-12-19,True,50.0,50.0,True,True,True,,prose
+A3_sections,P4,Maastricht,extra,,Case 1,,,assignment,,,,2025-11-17,2025-11-17,,,,,,,,
+A3_sections,P4,Maastricht,extra,,Case 2,,,assignment,,,,2025-12-09,2025-12-09,,,,,,,,
+A3_fewshot,A13,Bishop's University,found,Resume,Resume,100.0,assignment,assignment,single,2024-02-08,2024-02-08,2024-02-08,2024-02-08,True,40.0,40.0,True,True,True,,table
+A3_fewshot,A13,Bishop's University,missed,Career day attendance,,,participation,,single,2024-02-22,2024-02-22,,,False,20.0,,False,False,False,,prose
+A3_fewshot,A13,Bishop's University,found,Labor market overview group presentation,Labor Market overview group presentations,98.8,presentation,presentation,single,2024-02-29,2024-02-29,2024-02-29,2024-02-29,True,40.0,40.0,True,True,True,partial_date,prose
+A3_fewshot,A13,Bishop's University,extra,,Career Day,,,participation,,,,2024-02-22,2024-02-22,,,20.0,,,,,
+A3_fewshot,A16,Bishop's University,found,Participation in class,Participation in class,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,no_date,prose
+A3_fewshot,A16,Bishop's University,missed,Assignments (3 graded at random),,,assignment,,undated,,,,,False,20.0,,False,False,False,no_date,unknown
+A3_fewshot,A16,Bishop's University,found,Term paper (practical case),Term paper (practical case),100.0,project,project,single,2024-04-11,2024-04-11,2024-04-11,2024-04-11,True,20.0,20.0,True,True,True,,prose
+A3_fewshot,A16,Bishop's University,found,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-02-21,2024-02-21,2024-02-21,2024-02-21,True,20.0,20.0,True,True,True,no_time,table
+A3_fewshot,A16,Bishop's University,wrong_date,Final exam,Final exam,100.0,exam,exam,range,2024-04-14,2024-04-25,,,False,30.0,30.0,True,True,True,,prose
+A3_fewshot,A16,Bishop's University,extra,,Assignments,,,assignment,,,,,,,,20.0,,,,,
+A3_fewshot,A7,Bishop's University,found,Project proposal report and presentation,Project proposal report and presentation,100.0,project,project,undated,,,,,False,20.0,20.0,True,True,True,week_only,prose
+A3_fewshot,A7,Bishop's University,found,Project progress report and presentation,Project progress report and presentation,100.0,project,project,undated,,,,,False,20.0,20.0,True,True,True,week_only,prose
+A3_fewshot,A7,Bishop's University,found,Final project report and presentation,Final project report and presentation,100.0,project,project,undated,,,,,False,60.0,60.0,True,True,True,week_only,prose
+A3_fewshot,A7,Bishop's University,extra,,Final project report and presentation,,,project,,,,,,,,,,,,,
+A3_fewshot,B10,McGill,missed,Laboratory performance,,,other,,range,2018-01-29,2018-04-13,,,False,5.0,,False,False,False,recurring,prose
+A3_fewshot,B10,McGill,found,Lab submissions,Lab submissions,100.0,assignment,assignment,undated,,,,,False,5.0,5.0,True,True,True,,prose
+A3_fewshot,B10,McGill,missed,Culinary Workshop Quiz,,,exam,,single,2018-04-16,2018-04-16,,,False,10.0,,False,False,False,,table
+A3_fewshot,B10,McGill,found,In class activities/MyCourses forum,In class activities/MyCourses forum,100.0,participation,participation,undated,,,,,False,5.0,5.0,True,True,True,,prose
+A3_fewshot,B10,McGill,found,Recipe Proposal,Recipe Proposal,100.0,assignment,assignment,single,2018-01-29,2018-01-29,2018-01-29,2018-01-29,True,5.0,5.0,True,True,True,,prose
+A3_fewshot,B10,McGill,missed,World Foods Project Purchase Order form,,,assignment,,single,2018-02-16,2018-02-16,,,False,,,False,False,False,,unknown
+A3_fewshot,B10,McGill,found,Midterm World Foods Project,Midterm World Foods Project,100.0,project,project,range,2018-02-26,2018-03-16,2018-02-26,2018-03-16,True,20.0,20.0,True,True,True,,prose
+A3_fewshot,B10,McGill,found,Final Examination,Final Examination,100.0,exam,exam,undated,,,,,False,50.0,50.0,True,True,True,,prose
+A3_fewshot,B10,McGill,extra,,Laboratory performance,,,participation,,,,,,,,5.0,,,,,
+A3_fewshot,B10,McGill,extra,,Final quiz,,,exam,,,,2018-04-16,2018-04-16,,,10.0,,,,,
+A3_fewshot,B17,McGill,wrong_date,Midterm Exam,Midterm exam,100.0,exam,exam,single,2023-02-21,2023-02-21,,,False,30.0,30.0,True,True,True,,prose
+A3_fewshot,B17,McGill,found,Laboratory Reports,Laboratory reports,100.0,assignment,assignment,undated,,,,,False,15.0,15.0,True,True,True,recurring,prose
+A3_fewshot,B17,McGill,found,Final Exam,Final exam,100.0,exam,exam,undated,,,,,False,55.0,55.0,True,True,True,,prose
+A3_fewshot,B5,McGill,found,Midterm exam 1,Midterm exam 1,100.0,exam,exam,undated,,,,,False,20.0,20.0,True,True,True,,prose
+A3_fewshot,B5,McGill,found,Midterm exam 2,Midterm exam 2,100.0,exam,exam,undated,,,,,False,30.0,30.0,True,True,True,,prose
+A3_fewshot,B5,McGill,found,Quiz (meal plan),Quiz (meal plan),100.0,exam,exam,undated,,,,,False,5.0,5.0,True,True,True,,prose
+A3_fewshot,B5,McGill,found,Final exam,Final exam,100.0,exam,exam,undated,,,,,False,45.0,45.0,True,True,True,,prose
+A3_fewshot,K12,Queens,found,Responses to Readings,Responses to Readings,100.0,assignment,assignment,undated,,,,,False,40.0,40.0,True,True,True,recurring,prose
+A3_fewshot,K12,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A3_fewshot,K12,Queens,found,Quiz,Quiz,100.0,exam,exam,single,2024-01-23,2024-01-23,2024-01-23,2024-01-23,True,5.0,5.0,True,True,True,,prose
+A3_fewshot,K12,Queens,found,Bibliography,Bibliography,100.0,assignment,assignment,single,2024-03-05,2024-03-05,2024-03-05,2024-03-05,True,10.0,10.0,True,True,True,,prose
+A3_fewshot,K12,Queens,found,Written assignment,Written Assignment,100.0,assignment,assignment,single,2024-03-26,2024-03-26,2024-03-26,2024-03-26,True,15.0,15.0,True,True,True,,prose
+A3_fewshot,K12,Queens,found,Online Final Test,Online Final Test,100.0,exam,exam,range,2024-04-01,2024-04-07,2024-04-01,2024-04-07,True,20.0,20.0,True,True,True,tentative,prose
+A3_fewshot,K24,University of British Columbia,found,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-03-02,2024-03-02,2024-03-02,2024-03-02,True,40.0,40.0,True,True,True,,table
+A3_fewshot,K24,University of British Columbia,found,Final exam,Final exam,100.0,exam,exam,undated,,,,,False,40.0,40.0,True,True,True,no_date,prose
+A3_fewshot,K24,University of British Columbia,missed,Assignments (two group cases),,,assignment,,undated,,,,,False,20.0,,False,False,False,section_dependent,unknown
+A3_fewshot,K24,University of British Columbia,extra,,Assignment 1,,,assignment,,,,2024-02-12,2024-02-12,,,,,,,,
+A3_fewshot,K24,University of British Columbia,extra,,Assignment 2,,,assignment,,,,2024-04-10,2024-04-10,,,,,,,,
+A3_fewshot,K25,UBC,found,Current affairs presentation,Current affairs presentation,100.0,presentation,presentation,undated,,,,,False,10.0,10.0,True,True,True,,table
+A3_fewshot,K25,UBC,missed,Debate,,,presentation,,range,2024-11-19,2024-12-05,,,False,20.0,,False,False,False,,table
+A3_fewshot,K25,UBC,found,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-10-22,2024-10-22,2024-10-22,2024-10-22,True,20.0,20.0,True,True,True,,table
+A3_fewshot,K25,UBC,found,Final exam,Final exam,100.0,exam,exam,undated,,,,,False,40.0,40.0,True,True,True,,prose
+A3_fewshot,K25,UBC,found,Class participation,Class participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A3_fewshot,K25,UBC,extra,,Debate,,,assignment,,,,2024-11-18,2024-12-02,,,20.0,,,,,
+A3_fewshot,K26,Queens,found,Show What You Know I,Show What You Know I,100.0,exam,exam,single,2026-10-29,2026-10-29,2026-10-29,2026-10-29,True,25.0,25.0,True,True,True,,prose
+A3_fewshot,K26,Queens,found,Show What You Know II,Show What You Know II,100.0,exam,exam,undated,,,,,False,,75.0,False,True,True,,prose
+A3_fewshot,K26,Queens,found,Participation Bump,Participation,83.9,participation,participation,undated,,,,,False,,,True,True,True,,prose
+A3_fewshot,K27,Queens,wrong_date,Midterm Examination,Midterm Examination,100.0,exam,exam,single,2026-12-01,2026-12-01,2026-12-21,2026-12-21,False,10.0,,False,True,True,,prose
+A3_fewshot,K27,Queens,found,Final Examination,Final Examination,100.0,exam,exam,single,2027-04-14,2027-04-14,2027-04-14,2027-04-14,True,55.0,,False,True,True,,prose
+A3_fewshot,K27,Queens,missed,Judicial Opinion Assignement,,,assignment,,single,2027-02-08,2027-02-08,,,False,25.0,,False,False,False,,unknown
+A3_fewshot,K27,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A3_fewshot,K27,Queens,extra,,Judicial Opinion,,,assignment,,,,2027-02-08,2027-02-08,,,25.0,,,,,
+A3_fewshot,K28,Queens,found,Fall term examination,Fall term examination,100.0,exam,exam,single,2026-12-16,2026-12-16,2026-12-16,2026-12-16,True,10.0,10.0,True,True,True,,unknown
+A3_fewshot,K28,Queens,found,Winter term examination,Winter term examination,100.0,exam,exam,undated,,,,,False,70.0,70.0,True,True,True,,unknown
+A3_fewshot,K28,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,20.0,20.0,True,True,True,,prose
+A3_fewshot,K29,Queens,found,Introduction and Reflection Video,Introduction and Reflection Video,100.0,assignment,assignment,single,2026-09-06,2026-09-06,2026-09-06,2026-09-06,True,2.0,2.0,True,True,True,,prose
+A3_fewshot,K29,Queens,found,Integration workshops: Participation & Assignments,Integration Workshops: Participation and Assignments,95.9,participation,participation,undated,,,,,False,8.0,8.0,True,True,True,,unknown
+A3_fewshot,K29,Queens,missed,Midterm,,,exam,,single,2026-12-18,2026-12-18,,,False,30.0,,False,False,False,,prose
+A3_fewshot,K29,Queens,missed,Final,,,exam,,single,2027-04-16,2027-04-16,,,False,60.0,,False,False,False,,prose
+A3_fewshot,K29,Queens,missed,Optional assignment,,,assignment,,single,2026-09-16,2026-09-16,,,False,2.0,,False,False,False,optional,prose
+A3_fewshot,K29,Queens,extra,,Midterm examination,,,exam,,,,2026-12-18,2026-12-18,,,,,,,,
+A3_fewshot,K29,Queens,extra,,Final examination,,,exam,,,,2027-04-16,2027-04-16,,,,,,,,
+A3_fewshot,K29,Queens,extra,,Reflection Letter,,,assignment,,,,2026-09-16,2026-09-16,,,2.0,,,,,
+A3_fewshot,K30,Queens,missed,Optional Quiz,,,exam,,single,2026-11-23,2026-11-23,,,False,25.0,,False,False,False,optional,unknown
+A3_fewshot,K30,Queens,missed,Final,,,exam,,single,2026-12-14,2026-12-14,,,False,65.0,,False,False,False,,prose
+A3_fewshot,K30,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A3_fewshot,K30,Queens,extra,,Optional Failsafe Review,,,exam,,,,2026-11-23,2026-11-23,,,25.0,,,,,
+A3_fewshot,K30,Queens,extra,,Final Examination,,,exam,,,,2026-12-14,2026-12-14,,,,,,,,
+A3_fewshot,K36,McGill,missed,"Briefing note, Part 1 (4-5 pages)",,,assignment,,single,2025-11-07,2025-11-07,,,False,35.0,,False,False,False,,unknown
+A3_fewshot,K36,McGill,missed,"Elevator briefing, Part 2",,,presentation,,undated,,,,,False,10.0,,False,False,False,,unknown
+A3_fewshot,K36,McGill,found,Final exam,Final Exam,100.0,exam,exam,undated,,,,,False,55.0,55.0,True,True,True,,table
+A3_fewshot,K36,McGill,extra,,Briefing Note Part 1,,,assignment,,,,2025-11-07,2025-11-07,,,35.0,,,,,
+A3_fewshot,K36,McGill,extra,,Briefing Note Part 2,,,presentation,,,,,,,,10.0,,,,,
+A3_fewshot,K5,UofT,found,Class Participation/Attendance,Class Participation/Attendance,100.0,participation,participation,undated,,,,,False,15.0,15.0,True,True,True,,table
+A3_fewshot,K5,UofT,found,Quiz 1,Quiz 1,100.0,exam,exam,single,2026-01-06,2026-01-06,2026-01-06,2026-01-06,True,2.5,2.5,True,True,True,,table
+A3_fewshot,K5,UofT,found,Quiz 2,Quiz 2,100.0,exam,exam,single,2026-01-20,2026-01-20,2026-01-20,2026-01-20,True,2.5,2.5,True,True,True,,table
+A3_fewshot,K5,UofT,found,Quiz 3,Quiz 3,100.0,exam,exam,single,2026-02-03,2026-02-03,2026-02-03,2026-02-03,True,2.5,2.5,True,True,True,,table
+A3_fewshot,K5,UofT,found,Quiz 4,Quiz 4,100.0,exam,exam,single,2026-02-24,2026-02-24,2026-02-24,2026-02-24,True,2.5,2.5,True,True,True,,table
+A3_fewshot,K5,UofT,found,Quiz 5,Quiz 5,100.0,exam,exam,single,2026-03-17,2026-03-17,2026-03-17,2026-03-17,True,2.5,2.5,True,True,True,,table
+A3_fewshot,K5,UofT,found,Quiz 6,Quiz 6,100.0,exam,exam,single,2026-03-31,2026-03-31,2026-03-31,2026-03-31,True,2.5,2.5,True,True,True,,table
+A3_fewshot,K5,UofT,found,Case Write up,Case Write Up,100.0,assignment,assignment,single,2026-01-18,2026-01-18,2026-01-18,2026-01-18,True,10.0,10.0,True,True,True,,table
+A3_fewshot,K5,UofT,found,Case Write up,Case Write Up,100.0,assignment,assignment,single,2026-02-01,2026-02-01,2026-02-01,2026-02-01,True,10.0,10.0,True,True,True,,table
+A3_fewshot,K5,UofT,found,Case Write up,Case Write Up,100.0,assignment,assignment,single,2026-02-24,2026-02-24,2026-02-24,2026-02-24,True,10.0,10.0,True,True,True,,table
+A3_fewshot,K5,UofT,found,Case Write up,Case Write Up,100.0,assignment,assignment,single,2026-03-15,2026-03-15,2026-03-15,2026-03-15,True,10.0,10.0,True,True,True,,table
+A3_fewshot,K5,UofT,missed,Final Exam,,,exam,,undated,,,,,False,30.0,,False,False,False,,table
+A3_fewshot,K5,UofT,extra,,Final Term Test,,,exam,,,,,,,,30.0,,,,,
+A3_fewshot,P12,Maastricht,missed,Written multiple-choice exam,,,exam,,undated,,,,,False,,,False,False,False,,prose
+A3_fewshot,P12,Maastricht,missed,Attendance (PASS/FAIL),,,participation,,undated,,,,,False,,,False,False,False,,unknown
+A3_fewshot,P12,Maastricht,missed,Participation (PASS/FAIL),,,participation,,undated,,,,,False,,,False,False,False,,unknown
+A3_fewshot,P12,Maastricht,extra,,Exam,,,exam,,,,,,,,,,,,,
+A3_fewshot,P12,Maastricht,extra,,Attendance,,,participation,,,,,,,,,,,,,
+A3_fewshot,P12,Maastricht,extra,,Participation,,,participation,,,,,,,,,,,,,
+A3_fewshot,P29,Maastricht,missed,Final exam,,,exam,,single,2022-12-22,2022-12-22,,,False,100.0,,False,False,False,,unknown
+A3_fewshot,P29,Maastricht,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,,,True,True,True,,prose
+A3_fewshot,P29,Maastricht,extra,,Examination,,,exam,,,,2022-12-22,2022-12-22,,,,,,,,
+A3_fewshot,P4,Maastricht,missed,Case 1: scientific poster,,,assignment,,single,2025-11-17,2025-11-17,,,False,15.0,,False,False,False,,unknown
+A3_fewshot,P4,Maastricht,missed,Case 2: XFC slide deck,,,assignment,,single,2025-12-09,2025-12-09,,,False,15.0,,False,False,False,,unknown
+A3_fewshot,P4,Maastricht,found,Attendance and participation (professionalism),"Attendance, participation (professionalism)",95.2,participation,participation,undated,,,,,False,20.0,20.0,True,True,True,,unknown
+A3_fewshot,P4,Maastricht,found,Final exam,Final Exam,100.0,exam,exam,range,2025-12-15,2025-12-19,2025-12-19,2025-12-19,True,50.0,50.0,True,True,True,,prose
+A3_fewshot,P4,Maastricht,extra,,Case 1,,,assignment,,,,2025-11-17,2025-11-17,,,,,,,,
+A3_fewshot,P4,Maastricht,extra,,Case 2,,,assignment,,,,2025-12-09,2025-12-09,,,,,,,,
+A3_full,A13,Bishop's University,found,Resume,Resume,100.0,assignment,assignment,single,2024-02-08,2024-02-08,2024-02-08,2024-02-08,True,40.0,40.0,True,True,True,,table
+A3_full,A13,Bishop's University,missed,Career day attendance,,,participation,,single,2024-02-22,2024-02-22,,,False,20.0,,False,False,False,,prose
+A3_full,A13,Bishop's University,found,Labor market overview group presentation,Labor Market overview group presentations,98.8,presentation,presentation,single,2024-02-29,2024-02-29,2024-02-29,2024-02-29,True,40.0,40.0,True,True,True,partial_date,prose
+A3_full,A13,Bishop's University,extra,,Career Day,,,participation,,,,2024-02-22,2024-02-22,,,20.0,,,,,
+A3_full,A16,Bishop's University,found,Participation in class,Participation in class,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,no_date,prose
+A3_full,A16,Bishop's University,missed,Assignments (3 graded at random),,,assignment,,undated,,,,,False,20.0,,False,False,False,no_date,unknown
+A3_full,A16,Bishop's University,found,Term paper (practical case),Term paper (practical case),100.0,project,project,single,2024-04-11,2024-04-11,2024-04-11,2024-04-11,True,20.0,20.0,True,True,True,,prose
+A3_full,A16,Bishop's University,found,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-02-21,2024-02-21,2024-02-21,2024-02-21,True,20.0,20.0,True,True,True,no_time,table
+A3_full,A16,Bishop's University,wrong_date,Final exam,Final exam,100.0,exam,exam,range,2024-04-14,2024-04-25,,,False,30.0,30.0,True,True,True,,prose
+A3_full,A16,Bishop's University,extra,,Assignments,,,assignment,,,,,,,,20.0,,,,,
+A3_full,A7,Bishop's University,found,Project proposal report and presentation,Project proposal report and presentation,100.0,project,project,undated,,,,,False,20.0,20.0,True,True,True,week_only,prose
+A3_full,A7,Bishop's University,found,Project progress report and presentation,Project progress report and presentation,100.0,project,project,undated,,,,,False,20.0,20.0,True,True,True,week_only,prose
+A3_full,A7,Bishop's University,found,Final project report and presentation,Final project report and presentation,100.0,project,project,undated,,,,,False,60.0,60.0,True,True,True,week_only,prose
+A3_full,A7,Bishop's University,extra,,Final project report and presentation,,,project,,,,,,,,,,,,,
+A3_full,B10,McGill,missed,Laboratory performance,,,other,,range,2018-01-29,2018-04-13,,,False,5.0,,False,False,False,recurring,prose
+A3_full,B10,McGill,found,Lab submissions,Lab submissions,100.0,assignment,assignment,undated,,,,,False,5.0,5.0,True,True,True,,prose
+A3_full,B10,McGill,missed,Culinary Workshop Quiz,,,exam,,single,2018-04-16,2018-04-16,,,False,10.0,,False,False,False,,table
+A3_full,B10,McGill,found,In class activities/MyCourses forum,In class activities/MyCourses forum,100.0,participation,participation,undated,,,,,False,5.0,5.0,True,True,True,,prose
+A3_full,B10,McGill,found,Recipe Proposal,Recipe Proposal,100.0,assignment,assignment,single,2018-01-29,2018-01-29,2018-01-29,2018-01-29,True,5.0,5.0,True,True,True,,prose
+A3_full,B10,McGill,missed,World Foods Project Purchase Order form,,,assignment,,single,2018-02-16,2018-02-16,,,False,,,False,False,False,,unknown
+A3_full,B10,McGill,found,Midterm World Foods Project,Midterm World Foods Project,100.0,project,project,range,2018-02-26,2018-03-16,2018-02-26,2018-03-16,True,20.0,20.0,True,True,True,,prose
+A3_full,B10,McGill,found,Final Examination,Final Examination,100.0,exam,exam,undated,,,,,False,50.0,50.0,True,True,True,,prose
+A3_full,B10,McGill,extra,,Laboratory performance,,,participation,,,,,,,,5.0,,,,,
+A3_full,B10,McGill,extra,,Final quiz,,,exam,,,,2018-04-16,2018-04-16,,,10.0,,,,,
+A3_full,B17,McGill,wrong_date,Midterm Exam,Midterm exam,100.0,exam,exam,single,2023-02-21,2023-02-21,,,False,30.0,30.0,True,True,True,,prose
+A3_full,B17,McGill,found,Laboratory Reports,Laboratory reports,100.0,assignment,assignment,undated,,,,,False,15.0,15.0,True,True,True,recurring,prose
+A3_full,B17,McGill,found,Final Exam,Final exam,100.0,exam,exam,undated,,,,,False,55.0,55.0,True,True,True,,prose
+A3_full,B5,McGill,found,Midterm exam 1,Midterm exam 1,100.0,exam,exam,undated,,,,,False,20.0,20.0,True,True,True,,prose
+A3_full,B5,McGill,found,Midterm exam 2,Midterm exam 2,100.0,exam,exam,undated,,,,,False,30.0,30.0,True,True,True,,prose
+A3_full,B5,McGill,found,Quiz (meal plan),Quiz (meal plan),100.0,exam,exam,undated,,,,,False,5.0,5.0,True,True,True,,prose
+A3_full,B5,McGill,found,Final exam,Final exam,100.0,exam,exam,undated,,,,,False,45.0,45.0,True,True,True,,prose
+A3_full,K12,Queens,found,Responses to Readings,Responses to Readings,100.0,assignment,assignment,undated,,,,,False,40.0,40.0,True,True,True,recurring,prose
+A3_full,K12,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A3_full,K12,Queens,found,Quiz,Quiz,100.0,exam,exam,single,2024-01-23,2024-01-23,2024-01-23,2024-01-23,True,5.0,5.0,True,True,True,,prose
+A3_full,K12,Queens,found,Bibliography,Bibliography,100.0,assignment,assignment,single,2024-03-05,2024-03-05,2024-03-05,2024-03-05,True,10.0,10.0,True,True,True,,prose
+A3_full,K12,Queens,found,Written assignment,Written Assignment,100.0,assignment,assignment,single,2024-03-26,2024-03-26,2024-03-26,2024-03-26,True,15.0,15.0,True,True,True,,prose
+A3_full,K12,Queens,found,Online Final Test,Online Final Test,100.0,exam,exam,range,2024-04-01,2024-04-07,2024-04-01,2024-04-07,True,20.0,20.0,True,True,True,tentative,prose
+A3_full,K24,University of British Columbia,found,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-03-02,2024-03-02,2024-03-02,2024-03-02,True,40.0,40.0,True,True,True,,table
+A3_full,K24,University of British Columbia,found,Final exam,Final exam,100.0,exam,exam,undated,,,,,False,40.0,40.0,True,True,True,no_date,prose
+A3_full,K24,University of British Columbia,missed,Assignments (two group cases),,,assignment,,undated,,,,,False,20.0,,False,False,False,section_dependent,unknown
+A3_full,K24,University of British Columbia,extra,,Assignment 1,,,assignment,,,,2024-02-12,2024-02-12,,,,,,,,
+A3_full,K24,University of British Columbia,extra,,Assignment 2,,,assignment,,,,2024-04-10,2024-04-10,,,,,,,,
+A3_full,K25,UBC,found,Current affairs presentation,Current affairs presentation,100.0,presentation,presentation,undated,,,,,False,10.0,10.0,True,True,True,,table
+A3_full,K25,UBC,missed,Debate,,,presentation,,range,2024-11-19,2024-12-05,,,False,20.0,,False,False,False,,table
+A3_full,K25,UBC,found,Midterm exam,Midterm exam,100.0,exam,exam,single,2024-10-22,2024-10-22,2024-10-22,2024-10-22,True,20.0,20.0,True,True,True,,table
+A3_full,K25,UBC,found,Final exam,Final exam,100.0,exam,exam,undated,,,,,False,40.0,40.0,True,True,True,,prose
+A3_full,K25,UBC,found,Class participation,Class participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A3_full,K25,UBC,extra,,Debate,,,assignment,,,,2024-11-18,2024-12-02,,,20.0,,,,,
+A3_full,K26,Queens,found,Show What You Know I,Show What You Know I,100.0,exam,exam,single,2026-10-29,2026-10-29,2026-10-29,2026-10-29,True,25.0,25.0,True,True,True,,prose
+A3_full,K26,Queens,found,Show What You Know II,Show What You Know II,100.0,exam,exam,undated,,,,,False,,75.0,False,True,True,,prose
+A3_full,K26,Queens,found,Participation Bump,Participation,83.9,participation,participation,undated,,,,,False,,,True,True,True,,prose
+A3_full,K27,Queens,wrong_date,Midterm Examination,Midterm Examination,100.0,exam,exam,single,2026-12-01,2026-12-01,2026-12-21,2026-12-21,False,10.0,,False,True,True,,prose
+A3_full,K27,Queens,found,Final Examination,Final Examination,100.0,exam,exam,single,2027-04-14,2027-04-14,2027-04-14,2027-04-14,True,55.0,,False,True,True,,prose
+A3_full,K27,Queens,missed,Judicial Opinion Assignement,,,assignment,,single,2027-02-08,2027-02-08,,,False,25.0,,False,False,False,,unknown
+A3_full,K27,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A3_full,K27,Queens,extra,,Judicial Opinion,,,assignment,,,,2027-02-08,2027-02-08,,,25.0,,,,,
+A3_full,K28,Queens,found,Fall term examination,Fall term examination,100.0,exam,exam,single,2026-12-16,2026-12-16,2026-12-16,2026-12-16,True,10.0,10.0,True,True,True,,unknown
+A3_full,K28,Queens,found,Winter term examination,Winter term examination,100.0,exam,exam,undated,,,,,False,70.0,70.0,True,True,True,,unknown
+A3_full,K28,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,20.0,20.0,True,True,True,,prose
+A3_full,K29,Queens,found,Introduction and Reflection Video,Introduction and Reflection Video,100.0,assignment,assignment,single,2026-09-06,2026-09-06,2026-09-06,2026-09-06,True,2.0,2.0,True,True,True,,prose
+A3_full,K29,Queens,found,Integration workshops: Participation & Assignments,Integration Workshops: Participation and Assignments (8%),94.0,participation,participation,undated,,,,,False,8.0,8.0,True,True,True,,unknown
+A3_full,K29,Queens,missed,Midterm,,,exam,,single,2026-12-18,2026-12-18,,,False,30.0,,False,False,False,,prose
+A3_full,K29,Queens,missed,Final,,,exam,,single,2027-04-16,2027-04-16,,,False,60.0,,False,False,False,,prose
+A3_full,K29,Queens,missed,Optional assignment,,,assignment,,single,2026-09-16,2026-09-16,,,False,2.0,,False,False,False,optional,prose
+A3_full,K29,Queens,extra,,Midterm examination,,,exam,,,,2026-12-18,2026-12-18,,,,,,,,
+A3_full,K29,Queens,extra,,Final examination,,,exam,,,,2027-04-16,2027-04-16,,,,,,,,
+A3_full,K29,Queens,extra,,Reflection Letter,,,assignment,,,,2026-09-16,2026-09-16,,,2.0,,,,,
+A3_full,K30,Queens,missed,Optional Quiz,,,exam,,single,2026-11-23,2026-11-23,,,False,25.0,,False,False,False,optional,unknown
+A3_full,K30,Queens,missed,Final,,,exam,,single,2026-12-14,2026-12-14,,,False,65.0,,False,False,False,,prose
+A3_full,K30,Queens,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,10.0,10.0,True,True,True,,prose
+A3_full,K30,Queens,extra,,Optional Failsafe Review,,,exam,,,,2026-11-23,2026-11-23,,,25.0,,,,,
+A3_full,K30,Queens,extra,,Final Examination,,,exam,,,,2026-12-14,2026-12-14,,,,,,,,
+A3_full,K36,McGill,missed,"Briefing note, Part 1 (4-5 pages)",,,assignment,,single,2025-11-07,2025-11-07,,,False,35.0,,False,False,False,,unknown
+A3_full,K36,McGill,missed,"Elevator briefing, Part 2",,,presentation,,undated,,,,,False,10.0,,False,False,False,,unknown
+A3_full,K36,McGill,found,Final exam,Final Exam,100.0,exam,exam,undated,,,,,False,55.0,55.0,True,True,True,,table
+A3_full,K36,McGill,extra,,Briefing Note Part 1,,,assignment,,,,2025-11-07,2025-11-07,,,35.0,,,,,
+A3_full,K36,McGill,extra,,Briefing Note Part 2,,,presentation,,,,,,,,10.0,,,,,
+A3_full,K5,UofT,found,Class Participation/Attendance,Class Participation/Attendance,100.0,participation,participation,undated,,,,,False,15.0,15.0,True,True,True,,table
+A3_full,K5,UofT,found,Quiz 1,Quiz 1,100.0,exam,exam,single,2026-01-06,2026-01-06,2026-01-06,2026-01-06,True,2.5,2.5,True,True,True,,table
+A3_full,K5,UofT,found,Quiz 2,Quiz 2,100.0,exam,exam,single,2026-01-20,2026-01-20,2026-01-20,2026-01-20,True,2.5,2.5,True,True,True,,table
+A3_full,K5,UofT,found,Quiz 3,Quiz 3,100.0,exam,exam,single,2026-02-03,2026-02-03,2026-02-03,2026-02-03,True,2.5,2.5,True,True,True,,table
+A3_full,K5,UofT,found,Quiz 4,Quiz 4,100.0,exam,exam,single,2026-02-24,2026-02-24,2026-02-24,2026-02-24,True,2.5,2.5,True,True,True,,table
+A3_full,K5,UofT,found,Quiz 5,Quiz 5,100.0,exam,exam,single,2026-03-17,2026-03-17,2026-03-17,2026-03-17,True,2.5,2.5,True,True,True,,table
+A3_full,K5,UofT,found,Quiz 6,Quiz 6,100.0,exam,exam,single,2026-03-31,2026-03-31,2026-03-31,2026-03-31,True,2.5,2.5,True,True,True,,table
+A3_full,K5,UofT,found,Case Write up,Case Write Up,100.0,assignment,assignment,single,2026-01-18,2026-01-18,2026-01-18,2026-01-18,True,10.0,10.0,True,True,True,,table
+A3_full,K5,UofT,found,Case Write up,Case Write Up,100.0,assignment,assignment,single,2026-02-01,2026-02-01,2026-02-01,2026-02-01,True,10.0,10.0,True,True,True,,table
+A3_full,K5,UofT,found,Case Write up,Case Write Up,100.0,assignment,assignment,single,2026-02-24,2026-02-24,2026-02-24,2026-02-24,True,10.0,10.0,True,True,True,,table
+A3_full,K5,UofT,found,Case Write up,Case Write Up,100.0,assignment,assignment,single,2026-03-15,2026-03-15,2026-03-15,2026-03-15,True,10.0,10.0,True,True,True,,table
+A3_full,K5,UofT,missed,Final Exam,,,exam,,undated,,,,,False,30.0,,False,False,False,,table
+A3_full,K5,UofT,extra,,Final Term Test,,,exam,,,,,,,,30.0,,,,,
+A3_full,P12,Maastricht,missed,Written multiple-choice exam,,,exam,,undated,,,,,False,,,False,False,False,,prose
+A3_full,P12,Maastricht,missed,Attendance (PASS/FAIL),,,participation,,undated,,,,,False,,,False,False,False,,unknown
+A3_full,P12,Maastricht,missed,Participation (PASS/FAIL),,,participation,,undated,,,,,False,,,False,False,False,,unknown
+A3_full,P12,Maastricht,extra,,Exam,,,exam,,,,,,,,,,,,,
+A3_full,P12,Maastricht,extra,,Attendance,,,participation,,,,,,,,,,,,,
+A3_full,P12,Maastricht,extra,,Participation,,,participation,,,,,,,,,,,,,
+A3_full,P29,Maastricht,missed,Final exam,,,exam,,single,2022-12-22,2022-12-22,,,False,100.0,,False,False,False,,unknown
+A3_full,P29,Maastricht,found,Participation,Participation,100.0,participation,participation,undated,,,,,False,,,True,True,True,,prose
+A3_full,P29,Maastricht,extra,,Examination,,,exam,,,,2022-12-22,2022-12-22,,,,,,,,
+A3_full,P4,Maastricht,missed,Case 1: scientific poster,,,assignment,,single,2025-11-17,2025-11-17,,,False,15.0,,False,False,False,,unknown
+A3_full,P4,Maastricht,missed,Case 2: XFC slide deck,,,assignment,,single,2025-12-09,2025-12-09,,,False,15.0,,False,False,False,,unknown
+A3_full,P4,Maastricht,found,Attendance and participation (professionalism),"Attendance, participation (professionalism)",95.2,participation,participation,undated,,,,,False,20.0,20.0,True,True,True,,unknown
+A3_full,P4,Maastricht,found,Final exam,Final Exam,100.0,exam,exam,range,2025-12-15,2025-12-19,2025-12-19,2025-12-19,True,50.0,50.0,True,True,True,,prose
+A3_full,P4,Maastricht,extra,,Case 1,,,assignment,,,,2025-11-17,2025-11-17,,,,,,,,
+A3_full,P4,Maastricht,extra,,Case 2,,,assignment,,,,2025-12-09,2025-12-09,,,,,,,,

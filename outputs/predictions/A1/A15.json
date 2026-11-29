@@ -1,0 +1,70 @@
+{
+  "syllabus_id": "A15",
+  "course": {
+    "code": "BMG215",
+    "title": null,
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": null,
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "abernath@ubishops.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Internet Group Research Assignment Presentation",
+      "type": "presentation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": "Oct. 10 | Internet Group Research + Peer reviewed evaluation (Ch. 4)"
+    },
+    {
+      "name": "Participation and chapter questions 1",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Midterm Test",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 35,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final Examination",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 35,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

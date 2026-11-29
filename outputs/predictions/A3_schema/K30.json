@@ -1,0 +1,79 @@
+{
+  "syllabus_id": "K30",
+  "course": {
+    "code": "LAW 183",
+    "title": "Property",
+    "credits": null,
+    "university": "Queens"
+  },
+  "term": {
+    "name": "Fall",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": "2026-09-10",
+    "end_date": "2026-12-08",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Tue"
+      ],
+      "start_time": "11:30",
+      "end_time": "13:00",
+      "location": "Law Building 201"
+    },
+    {
+      "type": null,
+      "days": [
+        "Thu"
+      ],
+      "start_time": "11:30",
+      "end_time": "13:00",
+      "location": "Mac-Corry B201"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Hugo Choquette, LLB, LLM, PhD",
+      "email": "hugo.choquette@queensu.ca",
+      "office": "Mac-Corry C529",
+      "office_hours": "Mondays 10:00–11:00 a.m. (virtual only—Zoom link here); Wednesdays 1:00–2:00 p.m. (in office); or by appointment"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Optional Failsafe Review",
+      "type": "exam",
+      "date_start": "2026-11-23",
+      "date_end": "2026-11-23",
+      "time": null,
+      "weight": 25,
+      "flag": "optional",
+      "note": "Optional review quiz open all day on the course webpage in onQ; one (1) hour to complete once begun. Counts for 25% only if it results in a higher final grade; otherwise the final exam is worth 90%."
+    },
+    {
+      "name": "Final Examination",
+      "type": "exam",
+      "date_start": "2026-12-14",
+      "date_end": "2026-12-14",
+      "time": "13:00",
+      "weight": null,
+      "flag": "tentative",
+      "note": "Three hours long; two sections: fact-pattern question(s) and an essay section with a choice of at least two essay topics. Weight is 65% if the optional review quiz counts, otherwise 90%. More information to be provided closer to the exam date."
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Attendance and participation; students sign in each class."
+    }
+  ],
+  "notes": "Course overview: examines the concept of property and the historical development of interests in personal and real property, including estates in land, interests less than estates, future interests, adverse possession, co-ownership, private means of control over land use, and equity pertaining to property. Textbook: Property: Cases and Commentary, 5th ed. (Emond Montgomery, 2026), $146, available at the Campus Bookstore; e-book also available. Course webpage: https://onq.queensu.ca/d2l/home/1183480. No class on Tue, Nov. 3 and Thu, Nov. 5 (Fall Break). Late assessments will not be graded unless an appropriate request for academic consideration has been made. Generative AI use (e.g., ChatGPT) is not permitted for any assessment unless specifically authorized in the assignment instructions. Class schedule is subject to change; last updated October 28, 2026. Final Exam Review is scheduled for Tue, Dec. 8. Laptop use is permitted. Class slides and audio recordings are posted for enrolled students only and may not be shared outside the class without the instructor's express permission."
+}

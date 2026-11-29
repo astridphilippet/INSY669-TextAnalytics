@@ -1,0 +1,98 @@
+{
+  "syllabus_id": "K24",
+  "course": {
+    "code": "COMM 298",
+    "title": "Introduction to Finance",
+    "credits": 3,
+    "university": "UBC"
+  },
+  "term": {
+    "name": "2023W1",
+    "year": 2023,
+    "year_inferred": false,
+    "start_date": "2024-01-08",
+    "end_date": "2024-04-12",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    },
+    {
+      "type": "lecture",
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Dr. Ruth Freedman",
+      "email": "ruth.freedman@sauder.ubc.ca",
+      "office": "HA 879",
+      "office_hours": "T 11am-1:30pm; W 12:30pm-2pm"
+    },
+    {
+      "role": "instructor",
+      "name": "Darren Degraaf",
+      "email": "darren.degraaf@sauder.ubc.ca",
+      "office": "DL 424",
+      "office_hours": "F 10am-1pm"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": "2024-03-02",
+      "date_end": "2024-03-02",
+      "time": "19:00",
+      "weight": 40,
+      "flag": null,
+      "note": "Closed book, online Canvas exam written in person in assigned UBC campus exam rooms. Common across all sections. Scheduled for 7:00pm-9:00pm."
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": "Closed book, online Canvas exam written in person on campus. Covers material not examined on the midterm. Common across all sections."
+    },
+    {
+      "name": "Assignment 1",
+      "type": "assignment",
+      "date_start": "2024-02-12",
+      "date_end": "2024-02-12",
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Group experiential case; two equal components: Excel-based part or report (5 marks) and class presentation (5 marks), total 10 marks. Mandatory peer evaluation required. Assignments 1 and 2 together make up the 20% Assignments weight; individual weight not stated. Presentation date is 'Group Project I - Presentations'. The Tue/Thu schedule lists this as Tue – Feb 13."
+    },
+    {
+      "name": "Assignment 2",
+      "type": "assignment",
+      "date_start": "2024-04-10",
+      "date_end": "2024-04-10",
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Group experiential case; two equal components: Excel-based part or report (5 marks) and class presentation (5 marks), total 10 marks. Mandatory peer evaluation required. Assignments 1 and 2 together make up the 20% Assignments weight; individual weight not stated. Presentation date is 'Group Project II - Presentations'. The Tue/Thu schedule lists this as Thu – Apr 11."
+    }
+  ],
+  "notes": "Grading: Midterm exam 40%, Final exam 40%, Assignments 20%; weights stated as non-negotiable. To pass: overall weighted average of at least 50% (exams and assignments/cases, subject to peer review reduction), and exam weighted average of at least 38% (0.5*Midterm + 0.5*Final), with both exams taken. Assignments are group work; late or missing assignments receive no marks; groups may request regrading in writing. Mandatory peer evaluation must be submitted to receive assignment marks. Practice quizzes are not graded. Exams require a laptop with Lockdown Browser, a non-graphing scientific or business calculator, charger, and student ID. Class times and locations are listed only as 'See Canvas Homepage'. The syllabus gives two class schedules (Mon/Wed and Tue/Thu) without stating which applies to which section. Class is cancelled for the Winter Session Term 2 midterm break (Feb 19 to 23 inclusive, Mon/Wed schedule) and Easter Monday (Apr 1 in the Mon/Wed schedule, Apr 2 in the Tue/Thu schedule). Attendance is expected; no recordings are distributed. Generative AI is permitted only where the instructor specifies it, with attribution. Sections 201, 202, 206 and 207 are taught by Dr. Ruth Freedman; sections 203, 204 and 205 by Darren Degraaf. Co-requisites: COMM 293 and one of COMM 190, COMM 290 and one of COMM 295, ECON 301. Optional online PASS sessions are offered, with no grades taken. Course is in-person; course covers UN Sustainable Development Goals 9, 12 and 13."
+}

@@ -1,0 +1,71 @@
+{
+  "syllabus_id": "K30",
+  "course": {
+    "code": "LAW183",
+    "title": "Property",
+    "credits": null,
+    "university": "Queens"
+  },
+  "term": {
+    "name": "Fall 2026",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": "2026-09-10",
+    "end_date": "2026-12-08",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Hugo Choquette",
+      "email": "hugo.choquette@queensu.ca",
+      "office": "Mac-Corry C529",
+      "office_hours": "Mondays 10:00–11:00 a.m. (virtual only—Zoom link here); Wednesdays 1:00–2:00"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Optional Failsafe Review",
+      "type": "exam",
+      "date_start": "2026-11-23",
+      "date_end": "2026-11-23",
+      "time": null,
+      "weight": 25,
+      "flag": "optional",
+      "note": "Optional review quiz, open all day on Monday, November 23 on the course webpage in onQ; one hour to complete once begun. Counts for 25% only if it results in a higher final grade; otherwise not counted and the final exam is worth 90%."
+    },
+    {
+      "name": "Final Examination",
+      "type": "exam",
+      "date_start": "2026-12-14",
+      "date_end": "2026-12-14",
+      "time": "13:00",
+      "weight": null,
+      "flag": "tentative",
+      "note": "Weight is 65% or 90% depending on whether the optional review quiz counts. Three hours long; two sections (fact-pattern questions and essay with a choice of at least two topics)."
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Attendance and participation; see Class Participation section."
+    }
+  ],
+  "notes": "Weights do not sum to 100% in every case. The syllabus states the optional review quiz is worth 25% and the final exam is worth 65% if the quiz counts or 90% if it does not; participation is 10%. Under the quiz-counts scenario the total is 100%; otherwise it is 100% with the final exam at 90%. Class schedule is subject to change (last updated October 28, 2026). No class on Nov. 3 and Nov. 5 (Fall Break). Use of generative AI tools such as ChatGPT is not permitted for any assessment unless specifically authorized in the assignment instructions. Last class date listed is Tuesday, Dec. 8 (Exam Review)."
+}

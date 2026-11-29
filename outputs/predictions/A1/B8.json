@@ -1,0 +1,100 @@
+{
+  "syllabus_id": "B8",
+  "course": {
+    "code": "NUTR345",
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Fall 2018",
+    "year": 2018,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "paul-guy.duhamel@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "FST exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 5,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Foodservice and Law exam",
+      "type": "exam",
+      "date_start": "2018-10-03",
+      "date_end": "2018-10-03",
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Foodservice Engineering exam",
+      "type": "exam",
+      "date_start": "2018-11-07",
+      "date_end": "2018-11-07",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "and value statements",
+      "type": "other",
+      "date_start": "2018-10-24",
+      "date_end": "2018-10-24",
+      "time": null,
+      "weight": 6,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Article review",
+      "type": "other",
+      "date_start": "2018-10-19",
+      "date_end": "2018-10-19",
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Term Paper",
+      "type": "assignment",
+      "date_start": "2018-11-28",
+      "date_end": "2018-11-28",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Competency Journal",
+      "type": "other",
+      "date_start": "2018-12-03",
+      "date_end": "2018-12-03",
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

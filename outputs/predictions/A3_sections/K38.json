@@ -1,0 +1,100 @@
+{
+  "syllabus_id": "K38",
+  "course": {
+    "code": "PSYCHOLOGY 332",
+    "title": "Introduction to Personality",
+    "credits": 3,
+    "university": "McGill"
+  },
+  "term": {
+    "name": null,
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Mon"
+      ],
+      "start_time": "14:35",
+      "end_time": "17:25",
+      "location": "McIntyre 522"
+    },
+    {
+      "type": null,
+      "days": [
+        "Wed"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": "MyCourses"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Richard Koestner",
+      "email": null,
+      "office": "2001 McGill College Avenue RM 1456",
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "James Avery",
+      "email": null,
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Xiaoyan Fang",
+      "email": null,
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Josephine Levy",
+      "email": null,
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": "2025-10-20",
+      "date_end": "2025-10-20",
+      "time": "14:35",
+      "weight": 50,
+      "flag": null,
+      "note": "Multiple-choice; covers McAdams book up to the end of chapter 5. Students with a verifiable conflict or medical excuse may take a make-up midterm on Oct 27th at McIntyre 522 from 4:35 PM to 5:55 PM."
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": "Multiple-choice; covers the final 6 lectures and the second half of the McAdams book. Not cumulative. Exam date not stated in the syllabus."
+    },
+    {
+      "name": "Psychology Department Subject Pool",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Earn up to two points, added to the final course grade, by participating in experiments. Weight stated in points, not percent."
+    }
+  ],
+  "notes": "UNOFFICIAL syllabus dated Sep 2, 2025. Textbook: The Art and Science of Personality Development, Dan McAdams (2015), covering the prologue and all chapters; also available as an e-book, and the first 2 chapters are posted on MyCourses. Students are advised to read the prologue and chapters 1 and 2 right away. Live lectures are about 2 hours and are not based directly on the McAdams book; they focus on the structure of personality. Each week a 50-minute recorded lecture is posted on MyCourses on Wednesdays. The Method section gives the live lecture as 2:25 to 4:30 approximately, while the Time section gives 2:35 to 5:25 as the scheduled class time with teaching planned from 2:35 to 4:30 and a 10-minute break. McIntyre 522 has a seating capacity of 430. The syllabus includes a clause that content and/or evaluation scheme may change in extraordinary circumstances beyond the University's control. Students may submit written work in English or French. The syllabus also lists course topics (e.g., personality consistency across situations, sibling differences, lifespan change, motives and careers, young adult challenges, childhood attachment, life narratives)."
+}

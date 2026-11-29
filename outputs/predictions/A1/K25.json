@@ -1,0 +1,80 @@
+{
+  "syllabus_id": "K25",
+  "course": {
+    "code": "COMM394",
+    "title": null,
+    "credits": null,
+    "university": "UBC"
+  },
+  "term": {
+    "name": null,
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "steven.minns@sauder.ubc.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Current affairs presentation",
+      "type": "presentation",
+      "date_start": "2024-09-30",
+      "date_end": "2024-09-30",
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Debate",
+      "type": "other",
+      "date_start": "2024-11-11",
+      "date_end": "2024-11-11",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Class participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": null
+}

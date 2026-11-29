@@ -1,0 +1,29 @@
+{
+  "syllabus_id": "D16",
+  "course": {
+    "code": "INSY669",
+    "title": null,
+    "credits": null,
+    "university": null
+  },
+  "term": {
+    "name": null,
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [
+    {
+      "role": "instructor",
+      "name": null,
+      "email": "taha.havakhor@mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [],
+  "notes": null
+}

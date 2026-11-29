@@ -1,0 +1,21 @@
+{
+  "syllabus_id": "K31",
+  "course": {
+    "code": null,
+    "title": null,
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Fall 2025",
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [],
+  "people": [],
+  "deliverables": [],
+  "notes": null
+}

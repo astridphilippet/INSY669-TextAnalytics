@@ -1,0 +1,80 @@
+{
+  "syllabus_id": "B17",
+  "course": {
+    "code": "FDSC251",
+    "title": "Food Chemistry I",
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": null,
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "start_time": "11:35",
+      "end_time": "12:55",
+      "location": "CC163"
+    },
+    {
+      "type": null,
+      "days": [
+        "Tue"
+      ],
+      "start_time": "14:30",
+      "end_time": "17:30",
+      "location": "MSB-031"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Dr. Ashraf A. Ismail",
+      "email": "Ashraf.Ismail@mcgill.ca",
+      "office": "MS3-068",
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": "Held during the lab period in the Centennial Center (ballroom). Year not stated, so the date could not be converted to YYYY-MM-DD."
+    },
+    {
+      "name": "Laboratory reports",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": "Single graded item; individual due dates not stated."
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 55,
+      "flag": null,
+      "note": "Includes questions on the lab component of the course."
+    }
+  ],
+  "notes": "Recommended textbook: Fennema's Food Chemistry (Srinivasan Damodaran, Kirk Parkin, Owen R. Fennema), 4th ed., on reserve in library. Calendar description: study of the chemistry of lipids, proteins, carbohydrates and water, and their relationship to food stability through degradative reactions and food processing. Laboratory sections: (1A) and (1B) Fundamental Laboratory Procedures on Jan 17 and Jan 24; (2A) and (2B) Lipids on Jan 31 and Feb 7; (3A) and (3B) Proteins/Protein Degradation on Mar 14 and Mar 21; (4A) and (4B) Sugars and Water Activity on Mar 28 and Apr 4 (all Tuesdays, MSB-031). Core topics include lipids: classification and distribution in foods, composition of fats and oils, deteriorative reactions (autoxidation, lipolysis, reversion), and food solutions (suspensions, gels, emulsions, foams). Students may submit written work in English or French per McGill's Charter of Students' Rights."
+}

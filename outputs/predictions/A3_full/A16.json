@@ -1,0 +1,91 @@
+{
+  "syllabus_id": "A16",
+  "course": {
+    "code": "BMG221",
+    "title": "Business Law and Ethics",
+    "credits": 3,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": "Winter 2024",
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": "2024-01-10",
+    "end_date": "2024-04-09",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "start_time": "16:00",
+      "end_time": null,
+      "location": "Johnson : Bishop Williams Hall"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Prof. Julien Collin",
+      "email": "jcollin@ubishops.ca",
+      "office": null,
+      "office_hours": "Available by appointment only"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Participation in class",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Covers attendance and class contributions, at the instructor's discretion."
+    },
+    {
+      "name": "Assignments",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Three assignments are picked and graded at random; together they account for 20% of the final grade. Other assignments are not graded."
+    },
+    {
+      "name": "Term paper (practical case)",
+      "type": "project",
+      "date_start": "2024-04-11",
+      "date_end": "2024-04-11",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Completed in teams of 4 or 5; graded as a whole."
+    },
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": "2024-02-21",
+      "date_end": "2024-02-21",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Short answers only; allocated time 1:30 hour; held in the classroom; invigilated with online proctoring (Proctorio)."
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": "Cumulative with strong emphasis on the second half of the semester. Short answers only; allocated time 3:00 hours; held in a space designated by the University; invigilated with online proctoring (Proctorio). Held during the winter examination period (April 14 to April 25, 2024); specific date not stated."
+    }
+  ],
+  "notes": "Students are not permitted to use generative AI in this course. Exams are invigilated and use online proctoring (Proctorio). Missed exams are not made up unless absence was authorized in advance by the instructor or Student Accessibility and Accommodation Services. Written assignments are submitted in hard copy on the provided template. Up to 10% of points on written components (term paper and final exam) can be deducted for mistakes, grammatical errors, or poor writing; no points are awarded for language quality itself. Students may submit individual written work in English or French by notifying the instructor by the Add/Drop deadline. Reading Week is March 4 to 9, 2024. Easter Monday (April 1, 2024) has no classes, made up on Thursday April 11, 2024. Last day to add/drop was January 23, 2024. Last day to withdraw with permission is April 11, 2024. The meeting time end is written as '5400 PM' and is unclear, so end_time was left null."
+}

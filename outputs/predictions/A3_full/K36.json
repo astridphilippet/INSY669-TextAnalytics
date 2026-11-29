@@ -1,0 +1,78 @@
+{
+  "syllabus_id": "K36",
+  "course": {
+    "code": "ECON316",
+    "title": "The Underground Economy",
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Fall 2025",
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "start_time": "13:05",
+      "end_time": "14:25",
+      "location": "Burnside 1B45"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Julian Karaguesian",
+      "email": "Julian.karaguesian@mcgill.ca",
+      "office": "LEA 327",
+      "office_hours": "Tuesdays and Thursdays 10:30-11:15am, 14:30-15:00"
+    },
+    {
+      "role": "TA",
+      "name": "Amirhossein Rafati Sahneh Saraei",
+      "email": "amirhossein.rafatisahnehsaraei@mail.mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Briefing Note Part 1",
+      "type": "assignment",
+      "date_start": "2025-11-07",
+      "date_end": "2025-11-07",
+      "time": null,
+      "weight": 35,
+      "flag": null,
+      "note": "4-5-page briefing note, part 1 of 2. Part 2 is a separate elevator briefing."
+    },
+    {
+      "name": "Briefing Note Part 2",
+      "type": "presentation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Elevator briefing: a rapid verbal summary of the briefing note."
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 55,
+      "flag": null,
+      "note": "date, time and location TBC by Exams Office"
+    }
+  ],
+  "notes": "Course is taught in person. Up to 15% of lectures (up to 4 90-minute lectures) could be delivered online via Zoom. The course has 26 classes, with 2-3 lectures including guest speakers. Required and suggested readings will be presented in the first lecture. Term paper instructions were to be posted on myCourses in the first half of September 2025. Generative AI tools may be used for learning and practicing course concepts but are prohibited for completing assignments and term papers. Students may submit written work in English or French. Prerequisites: ECON-208 and ECON-209 (exceptions possible by contacting the instructor). Attendance is strongly recommended but not graded."
+}

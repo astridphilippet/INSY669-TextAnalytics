@@ -1,0 +1,91 @@
+{
+  "syllabus_id": "A16",
+  "course": {
+    "code": "BMG 221",
+    "title": "Business Law and Ethics",
+    "credits": 3,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": "Winter",
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": "2024-01-10",
+    "end_date": "2024-04-25",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "start_time": "16:00",
+      "end_time": null,
+      "location": "Johnson : Bishop Williams Hall"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Prof. Julien Collin, LL.B.",
+      "email": "jcollin@ubishops.ca",
+      "office": null,
+      "office_hours": "Available by appointment only"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Participation in class",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Attendance and class contributions, at the sole discretion of the instructor."
+    },
+    {
+      "name": "Assignments",
+      "type": "assignment",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": "recurring",
+      "note": "Weekly assignments submitted through Moodle in PDF only. Three assignments are picked and graded at random; the others are not graded."
+    },
+    {
+      "name": "Term paper (practical case)",
+      "type": "project",
+      "date_start": "2024-04-11",
+      "date_end": "2024-04-11",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Completed in teams of 4 or 5 students. Graded as a whole. Up to 10% of points may be deducted for language and writing mistakes."
+    },
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": "2024-02-21",
+      "date_end": "2024-02-21",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Open-book, short answers, invigilated, 1:30 hours, held in the classroom."
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": "2024-04-14",
+      "date_end": "2024-04-25",
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": "Cumulative with strong emphasis on the second half of the course. Open-book, short answers, invigilated, 3:00 hours, held in a space designated by the University. Exact date not stated; falls within the winter examination period. Up to 10% of points may be deducted for language and writing mistakes."
+    }
+  ],
+  "notes": "Class end time is written as '5400 PM', which is not a valid time, so end_time is left null. Required text: none. Additional reading: Alexander, T. (et al.), Canadian Business Law, 3rd edition, Emond, 2018. Grading: A 80-100, B 70-79, C 60-69, D 50-59, F 0-49. No supplemental privileges. Late written assignments may be accepted up to three days late with a penalty of 10% per day. Missed exams without prior authorization receive a grade of 0. Reading Week is March 4-9, 2024. Easter Monday (April 1, 2024) has no classes, made up on April 11, 2024. Last day of regular classes is April 9, 2024. Last day to add/drop is January 23, 2024. Students may submit individual written work in English or French by notifying the instructor by the Add/Drop deadline. Generative AI tools are not permitted in this course. Cell phones and other electronic devices are subject to a zero-tolerance policy in class. Online proctoring (Proctorio) may be used for exams if evaluations are conducted online. Students must have a functioning computer or tablet with webcam, microphone, speakers, and stable internet if online."
+}

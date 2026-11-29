@@ -1,0 +1,81 @@
+{
+  "syllabus_id": "K27",
+  "course": {
+    "code": "LAW193",
+    "title": "Torts",
+    "credits": null,
+    "university": "Queens"
+  },
+  "term": {
+    "name": "2026–2027",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": "2026-09-11",
+    "end_date": "2027-04-05",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Wed",
+        "Fri"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Hugo Choquette",
+      "email": "hugo.choquette@queensu.ca",
+      "office": "Mac-Corry C529",
+      "office_hours": "Mondays 10:00–11:00 a.m. (virtual only—Zoom link here); Wednesdays"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Midterm Examination",
+      "type": "exam",
+      "date_start": "2026-12-21",
+      "date_end": "2026-12-21",
+      "time": "13:00",
+      "weight": null,
+      "flag": null,
+      "note": "Weight is 10% or 25%: 25% if the midterm grade is higher than the final exam grade, otherwise 10%."
+    },
+    {
+      "name": "Final Examination",
+      "type": "exam",
+      "date_start": "2027-04-14",
+      "date_end": "2027-04-14",
+      "time": "13:00",
+      "weight": null,
+      "flag": null,
+      "note": "Weight is 55% or 40%: 40% if the midterm grade is higher than the final exam grade, otherwise 55%, depending on the midterm grade."
+    },
+    {
+      "name": "Judicial Opinion",
+      "type": "assignment",
+      "date_start": "2027-02-08",
+      "date_end": "2027-02-08",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": "Listed in the evaluation table as 'Judicial Opinion 25%' with the due date shown on the following line as 'Assignment – due Feb. 8, 2027'."
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": "Late assignments incur a penalty of 10% per day or part of day late, unless an appropriate request for academic consideration has been made. Use of AI tools such as ChatGPT is not permitted for any assessment unless specifically authorized in the assignment instructions. Class schedule is subject to change (last updated October 8, 2026). No class on Sept. 30 (National Day for Truth and Reconciliation), Nov. 4, Nov. 6 (Fall Break), Nov. 11 (Remembrance Day), Feb. 17 and Feb. 19 (Winter Break). Midterm Exam Review on Dec. 4, 2026; Final Exam Review on Apr. 2 and Apr. 5, 2027."
+}

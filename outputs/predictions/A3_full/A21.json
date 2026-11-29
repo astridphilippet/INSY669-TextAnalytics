@@ -1,0 +1,80 @@
+{
+  "syllabus_id": "A21",
+  "course": {
+    "code": "BMK340",
+    "title": "Product Strategy and Innovation",
+    "credits": null,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": "Winter",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": "2026-01-13",
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Tue"
+      ],
+      "start_time": "17:30",
+      "end_time": "20:30",
+      "location": "NIC 110"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Jennifer Harvey",
+      "email": "jharvey@ubishops.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Assignment 1",
+      "type": "assignment",
+      "date_start": "2026-02-10",
+      "date_end": "2026-02-10",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": "Individual. Option A: Product Analysis (video presentation) or Option B: Prototyping Analysis (written report)."
+    },
+    {
+      "name": "Assignment 2",
+      "type": "presentation",
+      "date_start": "2026-03-24",
+      "date_end": "2026-03-24",
+      "time": null,
+      "weight": 25,
+      "flag": null,
+      "note": "Team of 3 or 4 (all students). 15 to 20 minute in-class presentation; MOSCOW Analysis required; no written report. Evaluation table gives window Mar. 24 – 31; schedule shows student presentations on Mar. 24 and Mar. 31."
+    },
+    {
+      "name": "Final Exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": "In-person, held during the exam period; more details to be given later."
+    },
+    {
+      "name": "Attendance",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "One point per class attended, up to a maximum of 10 points; 13 classes in the semester."
+    }
+  ],
+  "notes": "Prerequisite: BMK 214. Withdrawal: Friday, March 13 is the last day to withdraw with permission. Late penalty: 10% per day late for assignments not submitted on time; waived only with a doctor's note. Winter Reading Week (March 2-6) has no class. Schedule: 13 weeks, Jan. 13 to Mar. 31 class dates shown."
+}

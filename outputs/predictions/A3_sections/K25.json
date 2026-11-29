@@ -1,0 +1,111 @@
+{
+  "syllabus_id": "K25",
+  "course": {
+    "code": "COMM 394",
+    "title": "Environment, Society and Government",
+    "credits": 3,
+    "university": "UBC"
+  },
+  "term": {
+    "name": "2024W1",
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": "2024-09-03",
+    "end_date": "2024-12-06",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "start_time": "08:00",
+      "end_time": "09:30",
+      "location": "HA 345"
+    },
+    {
+      "type": null,
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "start_time": "09:30",
+      "end_time": "11:00",
+      "location": "HA 345"
+    },
+    {
+      "type": null,
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "start_time": "15:30",
+      "end_time": "17:00",
+      "location": "HA 345"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Steven Minns",
+      "email": "steven.minns@sauder.ubc.ca",
+      "office": "HA270",
+      "office_hours": "Tuesdays 14:00-15:00"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Current affairs presentation",
+      "type": "presentation",
+      "date_start": "2024-09-19",
+      "date_end": "2024-09-19",
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Individual presentation on a current affairs article, given in each class from the third week of the course. Presentations start on Thursday of the week of September 16."
+    },
+    {
+      "name": "Debate",
+      "type": "presentation",
+      "date_start": "2024-11-19",
+      "date_end": "2024-12-05",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Team debates (For and Against sides, four team members each) on Debate topics 1-6 across the schedule weeks of November 18 to December 2. Debate topic 1: Due to increased unemployment from automation and AI, all Canadians should receive a Universal Basic Income."
+    },
+    {
+      "name": "Midterm exam",
+      "type": "exam",
+      "date_start": "2024-10-22",
+      "date_end": "2024-10-22",
+      "time": "19:00",
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Class participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Based on attendance, conduct in class, and frequency and quality of classroom contributions. Using iClicker Cloud without being in attendance results in an overall participation score of zero."
+    }
+  ],
+  "notes": "Sections 105 (08.00-09.30), 106 (09.30-11.00) and 109 (15.30-17.00) share location HA 345 and meet Tuesdays and Thursdays. Prerequisites: one of COMM295, ECON201, ECON301. Co-requisite: COEC394. Division: Strategy and Business; Economics. Course uses the textbook 'Government Policy, Business and Society' (James A. Brander, ed., 6th edition), available free digitally on Canvas, plus five assigned readings on Canvas. Course is in person with no distribution of recordings. Schedule: no class September 2 (UBC Imagine Day), September 30 and November 11 week (Mid-term Break; Debate Preparation on Thursday). Midterm is in the evening on Tuesday, October 22, so there is no class that day. Missed midterm subject to valid concession: weight moves to the final exam. Missed debate subject to valid concession: weight is reallocated to the other components. Missed final exam subject to valid concession: exam taken in the Standing Deferred exam period of the next term. Concession webform must be submitted within 48 hours of the missed deadline. Course emphasises UN Sustainable Development Goals 10, 12, 13, 14, 15 and 16. Schedule and topics are subject to change with class consultation. Teaching assistant is listed as tba."
+}

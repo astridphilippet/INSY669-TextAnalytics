@@ -1,0 +1,68 @@
+{
+  "syllabus_id": "A13",
+  "course": {
+    "code": "BMG 191",
+    "title": "Fundamentals of Workplace Preparation and Professional Development",
+    "credits": 1,
+    "university": "Bishops"
+  },
+  "term": {
+    "name": "WINTER 2024",
+    "year": 2024,
+    "year_inferred": false,
+    "start_date": "2024-01-11",
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lab",
+      "days": [],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Marlene Canuel, c.o.",
+      "email": "mcanuel@crcmail.net",
+      "office": null,
+      "office_hours": "by email"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Resume",
+      "type": "assignment",
+      "date_start": "2024-02-08",
+      "date_end": "2024-02-08",
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": "Submit 2 paper copies of resume in class. Evaluated on how well information is presented and synthesized, adherence to resume and cover letter requirements; creativity accepted if document remains professional."
+    },
+    {
+      "name": "Career Day",
+      "type": "participation",
+      "date_start": "2024-02-22",
+      "date_end": "2024-02-22",
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Career day attendance; attendance is taken at the event. The schedule also lists 'Career Day Ponderation 20%' in a second block under Week 5 (February 8th)."
+    },
+    {
+      "name": "Labor Market overview group presentations",
+      "type": "presentation",
+      "date_start": "2024-02-29",
+      "date_end": "2024-02-29",
+      "time": null,
+      "weight": 40,
+      "flag": null,
+      "note": "Group project; teams research an assigned field. Group must submit a PowerPoint paper copy to the professor on presentation day. Presentation is evaluated on information presentation, creativity and consistency, and group fluidity. Schedule lists the Feb. 29 session (Information Technology, Finance, International Business, Accounting, Entrepreneurship) and the Feb. 15 session (Computer Science, Human Resources, Marketing, Business Analytics, Management). See Annex B for grading."
+    }
+  ],
+  "notes": "BMG 191 is graded Pass (P) or Fail (F) and does not count toward degree credit or the cumulative average. There is no exam or test. Late submissions are accepted only in specific cases with instructor permission, with a grace period of three days and a 10% penalty per day. Week 4 (February 1st) has no class, and Week 9 (March 7th) is March break. Attachments must be named Last name_First name_name of the work term_2024.doc."
+}

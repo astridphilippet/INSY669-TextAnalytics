@@ -1,0 +1,167 @@
+{
+  "syllabus_id": "K5",
+  "course": {
+    "code": "RSM 415 H1 S",
+    "title": "Strategic Decisions in Operations",
+    "credits": null,
+    "university": "UofT"
+  },
+  "term": {
+    "name": "Winter",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": "2026-01-06",
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Tue"
+      ],
+      "start_time": "13:00",
+      "end_time": "15:00",
+      "location": "WO"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Vahid Roshanaei",
+      "email": "v.roshanaei@utoronto.ca",
+      "office": "Room 419",
+      "office_hours": "Tuesdays 10:30 am to 12:30 pm and by appointment"
+    },
+    {
+      "role": "TA",
+      "name": "Fiorella Torres Nino",
+      "email": "fiorella.torres@rotman.utoronto.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Class Participation/Attendance",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": null,
+      "note": "Individual. 20% of the participation grade is for in-person engaged attendance and 80% for effective participation in discussions."
+    },
+    {
+      "name": "Quiz 1",
+      "type": "exam",
+      "date_start": "2026-01-06",
+      "date_end": "2026-01-06",
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Individual online quiz, mostly MCQs, completed at the beginning of the lecture. Quizzes total 15% (6 quizzes, each 2.5%)."
+    },
+    {
+      "name": "Quiz 2",
+      "type": "exam",
+      "date_start": "2026-01-20",
+      "date_end": "2026-01-20",
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Individual online quiz, mostly MCQs, completed at the beginning of the lecture. Quizzes total 15% (6 quizzes, each 2.5%)."
+    },
+    {
+      "name": "Quiz 3",
+      "type": "exam",
+      "date_start": "2026-02-03",
+      "date_end": "2026-02-03",
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Individual online quiz, mostly MCQs, completed at the beginning of the lecture. Quizzes total 15% (6 quizzes, each 2.5%)."
+    },
+    {
+      "name": "Quiz 4",
+      "type": "exam",
+      "date_start": "2026-02-24",
+      "date_end": "2026-02-24",
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Individual online quiz, mostly MCQs, completed at the beginning of the lecture. Quizzes total 15% (6 quizzes, each 2.5%)."
+    },
+    {
+      "name": "Quiz 5",
+      "type": "exam",
+      "date_start": "2026-03-17",
+      "date_end": "2026-03-17",
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Individual online quiz, mostly MCQs, completed at the beginning of the lecture. Quizzes total 15% (6 quizzes, each 2.5%)."
+    },
+    {
+      "name": "Quiz 6",
+      "type": "exam",
+      "date_start": "2026-03-31",
+      "date_end": "2026-03-31",
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Individual online quiz, mostly MCQs, completed at the beginning of the lecture. Quizzes total 15% (6 quizzes, each 2.5%)."
+    },
+    {
+      "name": "Case Write Up",
+      "type": "assignment",
+      "date_start": "2026-01-18",
+      "date_end": "2026-01-18",
+      "time": "23:59",
+      "weight": 10,
+      "flag": null,
+      "note": "Group case analysis (preferably 4 students). Case write-ups total 40% (4 cases, 10% each). Submitted via Quercus; assignments are generally due Sundays at 11:59 p.m."
+    },
+    {
+      "name": "Case Write Up",
+      "type": "assignment",
+      "date_start": "2026-02-01",
+      "date_end": "2026-02-01",
+      "time": "23:59",
+      "weight": 10,
+      "flag": null,
+      "note": "Group case analysis (preferably 4 students). Case write-ups total 40% (4 cases, 10% each). Submitted via Quercus; assignments are generally due Sundays at 11:59 p.m."
+    },
+    {
+      "name": "Case Write Up",
+      "type": "assignment",
+      "date_start": "2026-02-24",
+      "date_end": "2026-02-24",
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Group case analysis (preferably 4 students). Case write-ups total 40% (4 cases, 10% each). Submitted via Quercus."
+    },
+    {
+      "name": "Case Write Up",
+      "type": "assignment",
+      "date_start": "2026-03-15",
+      "date_end": "2026-03-15",
+      "time": "23:59",
+      "weight": 10,
+      "flag": null,
+      "note": "Group case analysis (preferably 4 students). Case write-ups total 40% (4 cases, 10% each). Submitted via Quercus; assignments are generally due Sundays at 11:59 p.m."
+    },
+    {
+      "name": "Final Term Test",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": "Individual, in person. Covers conceptual and quantitative questions from lectures, cases, and class discussions. Date listed as TBA by FSA in the schedule."
+    }
+  ],
+  "notes": "Mandatory course materials cost approximately $37.65 CAD; optional materials approximately $150.95 CAD. The textbook (Van Mieghem, Operations Strategy, 2nd Ed.) is recommended but not required. Generative AI tools are permitted only for assignments and case studies, with documentation required on request, and are prohibited during examinations. Late policy: late submissions are not graded, except that one late submission per student may be accepted with a 35% per day penalty. Missed deliverables: special consideration requests must be made within 2 business days; students may use the ACORN Absence Declaration once per term. For a missed exam, the instructor will either offer a make-up test or re-weight other deliverables. Some due dates may be adjusted; students should check Quercus. Weekly schedule runs Tuesdays. Students are strongly encouraged but not required to attend lectures."
+}

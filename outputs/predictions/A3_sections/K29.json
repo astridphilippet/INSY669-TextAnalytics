@@ -1,0 +1,89 @@
+{
+  "syllabus_id": "K29",
+  "course": {
+    "code": "LAW 171AB",
+    "title": "CRIMINAL LAW",
+    "credits": 6,
+    "university": "Queens"
+  },
+  "term": {
+    "name": "Fall 2026/Winter 2027",
+    "year": null,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": null,
+      "days": [
+        "Mon"
+      ],
+      "start_time": "14:30",
+      "end_time": "15:50",
+      "location": null
+    },
+    {
+      "type": null,
+      "days": [
+        "Wed"
+      ],
+      "start_time": "13:00",
+      "end_time": "14:20",
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Dr. Debra M Haak",
+      "email": "debra.haak@queensu.ca",
+      "office": "LawBld 519",
+      "office_hours": "Wednesdays 2:30-5pm"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Participation and Engagement",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "Comprised of: Introduction and Reflection Video (2%), due September 6, 2026, by 6pm; Integration Workshops: Participation and Assignments (8%), due during and before the end of each Integration Workshop."
+    },
+    {
+      "name": "Midterm examination",
+      "type": "exam",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-18",
+      "time": "13:00",
+      "weight": null,
+      "flag": "tentative",
+      "note": "Worth 15 or 30% of the final grade, depending on whether the student does better on the midterm or final examination. Time: 2 hours."
+    },
+    {
+      "name": "Final examination",
+      "type": "exam",
+      "date_start": "2027-04-16",
+      "date_end": "2027-04-16",
+      "time": "13:00",
+      "weight": null,
+      "flag": "tentative",
+      "note": "Worth 60 or 75% of the final grade, depending on whether the student does better on the midterm or final examination. Time: 3 hours."
+    },
+    {
+      "name": "Reflection Letter",
+      "type": "assignment",
+      "date_start": "2026-09-16",
+      "date_end": "2026-09-16",
+      "time": null,
+      "weight": 2,
+      "flag": "optional",
+      "note": "Listed under Optional Assignment; worth 2% of the final grade if completed."
+    }
+  ],
+  "notes": "The syllabus states that the course has no class on November 2 and 4, 2026, and February 15 and 17, 2027. The syllabus text is incomplete in places: the course description and learning outcomes are cut off (outcome 3 appears without outcomes 1 and 2), and the assessment section begins mid-sentence ('which are mandatory'). The syllabus also mentions the Law Society of Ontario good character requirement, that students with accommodations for lecture recording must contact the instructor to confirm arrangements, and that all course material is for personal study only."
+}

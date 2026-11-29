@@ -1,0 +1,167 @@
+{
+  "syllabus_id": "K5",
+  "course": {
+    "code": "RSM 415 H1 S",
+    "title": "Strategic Decisions in Operations",
+    "credits": null,
+    "university": "UofT"
+  },
+  "term": {
+    "name": "Winter",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": "2026-01-06",
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Tue"
+      ],
+      "start_time": "13:00",
+      "end_time": "15:00",
+      "location": "WO"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Vahid Roshanaei",
+      "email": "v.roshanaei@utoronto.ca",
+      "office": "Room 419",
+      "office_hours": "Tuesdays 10:30 am to 12:30 pm and by appointment"
+    },
+    {
+      "role": "TA",
+      "name": "Fiorella Torres Nino",
+      "email": "fiorella.torres@rotman.utoronto.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Class Participation/Attendance",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 15,
+      "flag": "recurring",
+      "note": "Individual. Syllabus: 20% of participation grade for in-person attendance and 80% for effective participation in discussions."
+    },
+    {
+      "name": "Quiz 1",
+      "type": "exam",
+      "date_start": "2026-01-06",
+      "date_end": "2026-01-06",
+      "time": null,
+      "weight": 2.5,
+      "flag": null,
+      "note": "Individual online quiz (mostly MCQs, up to 10). One of six quizzes totalling 15% of the final grade. Completed at the beginning of lecture."
+    },
+    {
+      "name": "Quiz 2",
+      "type": "exam",
+      "date_start": "2026-01-20",
+      "date_end": "2026-01-20",
+      "time": null,
+      "weight": 2.5,
+      "flag": null,
+      "note": "Individual online quiz (mostly MCQs, up to 10). One of six quizzes totalling 15% of the final grade. Completed at the beginning of lecture."
+    },
+    {
+      "name": "Quiz 3",
+      "type": "exam",
+      "date_start": "2026-02-03",
+      "date_end": "2026-02-03",
+      "time": null,
+      "weight": 2.5,
+      "flag": null,
+      "note": "Individual online quiz (mostly MCQs, up to 10). One of six quizzes totalling 15% of the final grade. Completed at the beginning of lecture."
+    },
+    {
+      "name": "Quiz 4",
+      "type": "exam",
+      "date_start": "2026-02-24",
+      "date_end": "2026-02-24",
+      "time": null,
+      "weight": 2.5,
+      "flag": null,
+      "note": "Individual online quiz (mostly MCQs, up to 10). One of six quizzes totalling 15% of the final grade. Completed at the beginning of lecture."
+    },
+    {
+      "name": "Quiz 5",
+      "type": "exam",
+      "date_start": "2026-03-17",
+      "date_end": "2026-03-17",
+      "time": null,
+      "weight": 2.5,
+      "flag": null,
+      "note": "Individual online quiz (mostly MCQs, up to 10). One of six quizzes totalling 15% of the final grade. Completed at the beginning of lecture."
+    },
+    {
+      "name": "Quiz 6",
+      "type": "exam",
+      "date_start": "2026-03-31",
+      "date_end": "2026-03-31",
+      "time": null,
+      "weight": 2.5,
+      "flag": null,
+      "note": "Individual online quiz (mostly MCQs, up to 10). One of six quizzes totalling 15% of the final grade. Completed at the beginning of lecture."
+    },
+    {
+      "name": "Case Write Up",
+      "type": "assignment",
+      "date_start": "2026-01-18",
+      "date_end": "2026-01-18",
+      "time": "23:59",
+      "weight": 10,
+      "flag": null,
+      "note": "Group (preferably 4 students). Case 1 of 4 (10% each, 40% total): report for Chef Davide Oldani and Ristorante D'O. Submitted on Quercus; syllabus states assignments are generally due Sundays at 11:59 p.m."
+    },
+    {
+      "name": "Case Write Up",
+      "type": "assignment",
+      "date_start": "2026-02-01",
+      "date_end": "2026-02-01",
+      "time": "23:59",
+      "weight": 10,
+      "flag": null,
+      "note": "Group (preferably 4 students). Case 2 of 4 (10% each, 40% total): report for ScharffenBerger Chocolate Maker (A). Submitted on Quercus; syllabus states assignments are generally due Sundays at 11:59 p.m."
+    },
+    {
+      "name": "Case Write Up",
+      "type": "assignment",
+      "date_start": "2026-02-24",
+      "date_end": "2026-02-24",
+      "time": "23:59",
+      "weight": 10,
+      "flag": null,
+      "note": "Group (preferably 4 students). Case 3 of 4 (10% each, 40% total): report for Athletic Knit. Submitted on Quercus; syllabus states assignments are generally due Sundays at 11:59 p.m."
+    },
+    {
+      "name": "Case Write Up",
+      "type": "assignment",
+      "date_start": "2026-03-15",
+      "date_end": "2026-03-15",
+      "time": "23:59",
+      "weight": 10,
+      "flag": null,
+      "note": "Group (preferably 4 students). Case 4 of 4 (10% each, 40% total): report for Baria Planning Solutions, Inc.: Fixing the Sales Process. Submitted on Quercus; syllabus states assignments are generally due Sundays at 11:59 p.m."
+    },
+    {
+      "name": "Final Term Test",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 30,
+      "flag": null,
+      "note": "Individual, in person. Covers lectures, cases and class discussions. Schedule lists the final exam as TBA by FSA."
+    }
+  ],
+  "notes": "Grading: Class Participation/Attendance 15%, Quizzes 15% (six at 2.5% each), Case Write Ups 40% (four at 10% each), Final Term Test 30%. Textbook (Van Mieghem & Alon, Operations Strategy: Principles and Practice, 2nd ed.) is optional; mandatory course materials cost approximately $37.65 CAD and optional materials $150.95 CAD. Cases must be purchased from Ivey Publishing. Last day to drop the course is March 16, 2026. Late submissions are not graded, except that one late submission per student may be accepted with a 35% penalty per day. Missed assessments require a special consideration request within 2 business days. Generative AI tools are permitted for assignments with documented use, and prohibited during examinations. Prerequisite: RSM 270: Operations Management. Schedule has no class in the week of Feb. 17 (Study week)."
+}

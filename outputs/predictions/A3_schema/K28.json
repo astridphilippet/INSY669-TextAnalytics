@@ -1,0 +1,79 @@
+{
+  "syllabus_id": "K28",
+  "course": {
+    "code": "LAW 163 A",
+    "title": "Contracts",
+    "credits": null,
+    "university": "Queens"
+  },
+  "term": {
+    "name": "Fall 2026 Term",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": "2026-09-10",
+    "end_date": "2026-12-08",
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Tue"
+      ],
+      "start_time": "14:30",
+      "end_time": "16:00",
+      "location": null
+    },
+    {
+      "type": "lecture",
+      "days": [
+        "Thu"
+      ],
+      "start_time": "13:00",
+      "end_time": "14:30",
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Preston Jordan Lim",
+      "email": "preston.lim@queensu.ca",
+      "office": "535",
+      "office_hours": "Tuesday, 11:50-13:30"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Examination",
+      "type": "exam",
+      "date_start": "2026-12-16",
+      "date_end": "2026-12-16",
+      "time": "13:00",
+      "weight": 10,
+      "flag": null,
+      "note": "Examination at the end of the fall term."
+    },
+    {
+      "name": "Examination",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 70,
+      "flag": null,
+      "note": "Examination at the end of the winter term; date not given in this syllabus."
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": "Readings are listed by date with panel groups A-D; the casebook 12th edition is recommended, with 11th edition page references also given. Assigned readings not in the textbook are posted on onQ, and reading assignments are subject to change on reasonable notice. Reading Week Break is November 2-6, 2026. Review sessions are on December 3 and December 8. Grading follows the Academic Handbook curve policy: B is the median grade in lecture courses, with no more than 20% of students receiving A or A- and no more than 20% receiving C+ or lower."
+}
