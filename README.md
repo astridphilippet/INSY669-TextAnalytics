@@ -42,7 +42,7 @@ The full task list, syllabus assignments and status are in `SAM_Project_Tracker.
 - Split: 19 test syllabi and 119 training syllabi (was 18 test, 40 training, 3 demo, rest unlabeled). Training syllabi have LLM pre-labels in `labels/prelabels/`, corrected by hand into `labels/train/`.
 - Test set: 7 syllabi come from schools never seen in training: Queen's (K26, K27, K28, K29, K30) and UBC (K24, K25). The other 12 are A7, A13, A16, B5, B10, B17, K5, K12, K36, P4, P12, P29.
 - Test syllabi are labeled by hand with no LLM help, because the LLM approaches are evaluated against them.
-- Demo: the demo uses courses D5, D7 and D16 (in `demo/courses/`). These are training syllabi in the current split. Confirm this is intended.
+- Demo: the demo uses courses D5, D7 and D16 (in demo/courses/). D5 and D7 are training syllabi in the current split. D16 is not in the 138 syllabi and was added for the demo.
 
 ## Repo layout
 
