@@ -5,6 +5,7 @@ Loads every course file in courses/ (falls back to sample_data/), or drop your o
 JSON files in the sidebar (same format as gold/_template.json)."""
 import calendar as cal
 import html
+import json
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -55,6 +56,8 @@ st.markdown("""
 .sam-cal .cell {background:#fff; border:1px solid rgba(11,11,11,0.10); border-radius:8px; min-height:104px; padding:4px 6px;}
 .sam-cal .cell.out {background:transparent; border-color:transparent;}
 .sam-cal .cell.today {border:2px solid #257de0;}
+.sam-cal .cell.wk {min-height:320px;}
+.sam-cal .cell.wk .sam-pill {-webkit-line-clamp:4;}
 .sam-cal .d {color:#666666; font-size:0.8rem;}
 .sam-pill {display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
            font-size:0.72rem; line-height:1.25; color:#191919; background:#f3f3f3; border-radius:4px;
@@ -143,6 +146,25 @@ def card(row):
       <div class="sam-main"><div class="sam-title">{icon} {e(row['deliverable'])}{weight}{flag}</div>
       <div class="sam-meta">{e(row['course'])} · {e(row['type'] or 'item')}{note}</div></div>
       <div class="sam-right"><div class="sam-when">{e(when)}</div><div class="sam-rel">{e(rel)}</div></div></div>"""
+
+
+# ---------------- saved grades ----------------
+GRADES_FILE = HERE / "my_grades.json"  # {course code: {"target": 85, "items": {item name: {...}}}}
+
+
+def load_grades():
+    try:
+        return json.loads(GRADES_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def save_grades(data):
+    try:
+        GRADES_FILE.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
+        return True
+    except Exception:
+        return False
 
 
 # ---------------- review & fix (human in the loop) ----------------
@@ -299,21 +321,53 @@ with t_agenda:
                 st.markdown(card(r), unsafe_allow_html=True)
 
 # ---------------- calendar ----------------
-with t_cal:
-    months = sorted({(d.year, d.month) for d in list(dated["d0"]) + list(dated["d1"])} | {(today.year, today.month)})
-    labels = [f"{cal.month_name[m]} {y}" for y, m in months]
-    default = labels.index(f"{cal.month_name[today.month]} {today.year}")
-    pick_month = st.selectbox("Month", labels, index=default, label_visibility="collapsed")
-    year, month = months[labels.index(pick_month)]
+def _wide_button(slot, label, key, help=None):
+    try:  # newer Streamlit
+        return slot.button(label, key=key, help=help, width="stretch")
+    except TypeError:  # older Streamlit
+        return slot.button(label, key=key, help=help, use_container_width=True)
 
+
+def _shift_month(d, n):
+    m = d.month - 1 + n
+    return date(d.year + m // 12, m % 12 + 1, 1)
+
+
+with t_cal:
+    # Where the calendar is looking. Resets to "today" whenever the sidebar date changes.
+    if st.session_state.get("cal_today") != today:
+        st.session_state["cal_today"] = today
+        st.session_state["cal_anchor"] = today
+    anchor = st.session_state["cal_anchor"]
+
+    view = st.radio("View", ["Month", "Week"], horizontal=True, label_visibility="collapsed", key="cal_view")
+    step = (lambda d, n: _shift_month(d, n)) if view == "Month" else (lambda d, n: d + timedelta(days=7 * n))
+    if view == "Month":
+        title = f"{cal.month_name[anchor.month]} {anchor.year}"
+    else:
+        monday = anchor - timedelta(days=anchor.weekday())
+        sunday = monday + timedelta(days=6)
+        title = f"{monday:%b %d} – {sunday:%b %d, %Y}"
+
+    b_prev, b_today, b_title, b_next = st.columns([1, 1.4, 6, 1])
+    if _wide_button(b_prev, "◀", "cal_prev", "Previous " + view.lower()):
+        st.session_state["cal_anchor"] = step(anchor, -1)
+        st.rerun()
+    if _wide_button(b_today, "Today", "cal_go_today"):
+        st.session_state["cal_anchor"] = today
+        st.rerun()
+    if _wide_button(b_next, "▶", "cal_next", "Next " + view.lower()):
+        st.session_state["cal_anchor"] = step(anchor, 1)
+        st.rerun()
+    b_title.markdown(f'<div style="font-size:1.25rem; font-weight:650; padding-top:2px; text-align:center">{e(title)}</div>',
+                     unsafe_allow_html=True)
+
+    # what happens on each day
     by_day = {}
     for _, r in dated.iterrows():
         d = r["d0"]
         while d <= r["d1"]:
-            by_day.setdefault(d, []).append(
-                f'<span class="sam-pill" style="border-color:{COLOR.get(r["course"], OVERFLOW)}" '
-                f'title="{e(r["course"])}: {e(r["deliverable"])}"><b>{e(r["course"])}</b> '
-                f'{TYPE_ICON.get(r["type"], "📌")} {e(r["deliverable"])}</span>')
+            by_day.setdefault(d, []).append(r)
             d += timedelta(days=1)
     classes = {}
     if show_classes:
@@ -324,21 +378,60 @@ with t_cal:
                     if day in core.DAYS:
                         classes.setdefault(core.DAYS.index(day), []).append((core.code(c), m, t0, t1))
 
-    rows = ['<div class="sam-cal">' + "".join(f'<div class="hd">{d}</div>' for d in core.DAYS)]
-    for week in cal.Calendar(firstweekday=0).monthdatescalendar(year, month):
-        for d in week:
-            if d.month != month:
-                rows.append('<div class="cell out"></div>')
-                continue
-            cls = "cell today" if d == today else "cell"
-            cells = list(by_day.get(d, []))
-            for code_, m, t0, t1 in classes.get(d.weekday(), []):
-                if (t0 is None or d >= t0) and (t1 is None or d <= t1):
-                    cells.append(f'<span class="sam-pill cls" style="border-color:{COLOR.get(code_, OVERFLOW)}">'
-                                 f'{e(m.get("start_time") or "")} {e(code_)}</span>')
-            rows.append(f'<div class="{cls}"><div class="d">{d.day}</div>{"".join(cells)}</div>')
-    rows.append("</div>")
-    st.markdown("".join(rows), unsafe_allow_html=True)
+    def classes_on(d):
+        return sorted([(code_, m) for code_, m, t0, t1 in classes.get(d.weekday(), [])
+                       if (t0 is None or d >= t0) and (t1 is None or d <= t1)],
+                      key=lambda x: x[1].get("start_time") or "")
+
+    def deadline_pill(r, detailed=False):
+        icon = TYPE_ICON.get(r["type"], "📌")
+        extra = ""
+        if detailed:
+            bits = [f'{r["weight"]:g}%' if pd.notna(r["weight"]) else None,
+                    f'due {r["time"]}' if isinstance(r["time"], str) and r["time"] else None,
+                    r["flag"] if isinstance(r["flag"], str) else None]
+            bits = [b for b in bits if b]
+            extra = f'<br><span style="color:#666666">{e(" · ".join(bits))}</span>' if bits else ""
+        return (f'<span class="sam-pill" style="border-color:{COLOR.get(r["course"], OVERFLOW)}" '
+                f'title="{e(r["course"])}: {e(r["deliverable"])}"><b>{e(r["course"])}</b> {icon} '
+                f'{e(r["deliverable"])}{extra}</span>')
+
+    def class_pill(code_, m, detailed=False):
+        when = e(m.get("start_time") or "")
+        if detailed and m.get("end_time"):
+            when += f'–{e(m["end_time"])}'
+        where = f'<br>{e(m["location"])}' if detailed and m.get("location") else ""
+        kind = f' {e(m["type"])}' if detailed and m.get("type") else ""
+        return (f'<span class="sam-pill cls" style="border-color:{COLOR.get(code_, OVERFLOW)}">'
+                f'{when} <b>{e(code_)}</b>{kind}{where}</span>')
+
+    if view == "Month":
+        out = ['<div class="sam-cal">' + "".join(f'<div class="hd">{d}</div>' for d in core.DAYS)]
+        for week in cal.Calendar(firstweekday=0).monthdatescalendar(anchor.year, anchor.month):
+            for d in week:
+                if d.month != anchor.month:
+                    out.append('<div class="cell out"></div>')
+                    continue
+                cls = "cell today" if d == today else "cell"
+                cells = [deadline_pill(r) for r in by_day.get(d, [])]
+                cells += [class_pill(code_, m) for code_, m in classes_on(d)]
+                out.append(f'<div class="{cls}"><div class="d">{d.day}</div>{"".join(cells)}</div>')
+        out.append("</div>")
+    else:
+        monday = anchor - timedelta(days=anchor.weekday())
+        out = ['<div class="sam-cal">']
+        for i in range(7):
+            d = monday + timedelta(days=i)
+            cls = "cell wk today" if d == today else "cell wk"
+            deadlines = sorted(by_day.get(d, []), key=lambda r: r["time"] if isinstance(r["time"], str) else "")
+            cells = [deadline_pill(r, detailed=True) for r in deadlines]
+            cells += [class_pill(code_, m, detailed=True) for code_, m in classes_on(d)]
+            if not cells:
+                cells = ['<span class="sam-meta">Nothing scheduled</span>']
+            out.append(f'<div class="{cls}"><div class="d"><b>{core.DAYS[i]}</b> {d:%b %d}</div>{"".join(cells)}</div>')
+        out.append("</div>")
+    st.markdown("".join(out), unsafe_allow_html=True)
+
     if show_classes and not classes:
         st.caption("No class times in these syllabi, so only deadlines are shown.")
     st.download_button("⬇️ Add everything to my calendar (.ics)", core.to_ics(active, include_classes=show_classes),
@@ -398,48 +491,117 @@ with t_grade:
     if not items:
         st.write("No graded items found in this syllabus.")
     else:
-        left, right = st.columns([3, 2], gap="large")
+        all_saved = load_grades()
+        saved = all_saved.get(pick, {})
+        saved_items = saved.get("items", {})
+        optional = [d.get("flag") == "optional" for d in items]
+        names = [d.get("name") or f"Item {i + 1}" for i, d in enumerate(items)]
+        weights = [d.get("weight") if core._num(d.get("weight")) else None for d in items]
+
+        def saved_text(name):  # also reads the older {"graded", "score": number} format
+            v = saved_items.get(name, {})
+            sc = v.get("score")
+            if sc is None or (v.get("graded") is False and not isinstance(sc, str)):
+                return ""
+            return sc if isinstance(sc, str) else f"{sc:g}%"
+
+        left, right = st.columns([11, 8], gap="large")
         with left:
-            st.caption("Tick what's already graded and enter your score. Optional items can be skipped.")
-            optional = [d.get("flag") == "optional" for d in items]
-            table = pd.DataFrame([{
-                "Item": (d.get("name") or "Item") + (" (optional)" if optional[i] else ""),
-                "Weight %": float(d["weight"]) if core._num(d.get("weight")) else None,
-                "Graded": False,
-                "Score": None,
-                "Skip": False,
-            } for i, d in enumerate(items)])
-            table["Score"] = table["Score"].astype("float")
+            st.caption("Type your score in any format: 25/25, 18.5/20, 92%, or just 25 on a 25% item. "
+                       "Leave it empty if it isn't graded yet.")
+            # The table's starting data is built once per session and course, so it never changes
+            # underneath the editor while you type (that would drop edits).
+            base_key = f"grades-base-{pick}-{len(items)}"
+            if base_key not in st.session_state:
+                st.session_state[base_key] = pd.DataFrame([{
+                    "Item": names[i] + (" (optional)" if optional[i] else ""),
+                    "Weight %": weights[i],
+                    "Score": saved_text(names[i]),
+                    "Skip": bool(saved_items.get(names[i], {}).get("skip", False)),
+                } for i in range(len(items))])
             edited = st.data_editor(
-                table, hide_index=True, key=f"grades-{pick}",
+                st.session_state[base_key], hide_index=True, key=f"grades-{pick}",
                 disabled=["Item", "Weight %"],
+                column_order=["Item", "Weight %", "Score"] + (["Skip"] if any(optional) else []),
                 column_config={
                     "Item": st.column_config.TextColumn(width="medium"),
                     "Weight %": st.column_config.NumberColumn(width="small", format="%g"),
-                    "Graded": st.column_config.CheckboxColumn(width="small"),
-                    "Score": st.column_config.NumberColumn("Score", min_value=0, max_value=100, step=1, width="small"),
+                    "Score": st.column_config.TextColumn(width="small", help="25/25 · 18.5/20 · 92% · 25"),
                     "Skip": st.column_config.CheckboxColumn(width="small", help="Only for optional items you won't do"),
                 })
-        scores = {i: float(r["Score"]) for i, r in edited.iterrows() if r["Graded"] and pd.notna(r["Score"])}
-        skip = {i for i, r in edited.iterrows() if r["Skip"] and optional[i]}
-        earned, done, avg = core.current_grade(course, scores)
-        total = sum(d["weight"] for i, d in enumerate(items) if core._num(d.get("weight")) and i not in skip)
+            readings_box = st.empty()
+
+        scores, skip, now, problems, readings = {}, set(), {}, [], []
+        for i, r in edited.iterrows():
+            text = "" if pd.isna(r["Score"]) else str(r["Score"]).strip()
+            pct, read = core.parse_score(text, weights[i])
+            if text and pct is None:
+                problems.append(f"{names[i]}: {read}")
+            elif pct is not None:
+                readings.append(f"{e(names[i])}: **{e(read)}**")
+            if pct is not None:
+                scores[i] = pct
+            if bool(r["Skip"]) and optional[i]:
+                skip.add(i)
+            if text or bool(r["Skip"]):
+                now[names[i]] = {"score": text, "skip": bool(r["Skip"])}
+
+        if readings:
+            readings_box.markdown("Read as: " + " · ".join(readings))
+
         with right:
-            target = st.slider("Target final grade (%)", 50, 100, 85)
-            need = core.needed_on_remaining(course, scores, target, skip)
-            st.progress(min(done / total, 1.0) if total else 0.0, text=f"{done:g}% of {total:g}% graded")
-            if avg is not None:
-                st.metric("Average so far", f"{avg:.1f}%")
+            target = st.slider("Target final grade (%)", 50, 100, int(saved.get("target", 85)), key=f"target-{pick}")
+            if now != {n: {"score": v.get("score") if isinstance(v.get("score"), str) else saved_text(n),
+                           "skip": bool(v.get("skip", False))} for n, v in saved_items.items()} \
+                    or target != saved.get("target", 85):
+                all_saved[pick] = {"target": target, "items": now}
+                if not save_grades(all_saved):
+                    st.caption("⚠️ Couldn't save grades on this computer")
+
+            g = core.grade_summary(course, scores, skip)
+            avg = f'{g["average"]:.1f}%' if g["average"] is not None else "No grades yet"
+            graded_share = g["graded"] / g["total"] * 100 if g["total"] else 0
+            st.markdown(f"""<div class="sam-tile" style="margin-bottom:10px">
+              <div class="lbl">Your grade so far</div><div class="val">{avg}</div>
+              <div class="sm">on the {graded_share:.0f}% of the course graded so far</div></div>""", unsafe_allow_html=True)
+            open_pts = max(100 - g["earned"] - g["lost"], 0)
+            st.markdown(f"""<div style="display:flex; height:14px; border-radius:7px; overflow:hidden; gap:2px; background:#f9f9f9">
+              <div style="width:{g['earned']:.2f}%; background:#257de0"></div>
+              <div style="width:{g['lost']:.2f}%; background:#c2c2c2"></div>
+              <div style="width:{open_pts:.2f}%; background:#e7e7e7"></div></div>
+              <div class="sam-meta" style="margin:6px 0 12px">
+              <span class="sam-chip"><span class="sam-dot" style="background:#257de0"></span>{g['earned']:.1f} points banked</span>
+              <span class="sam-chip"><span class="sam-dot" style="background:#c2c2c2"></span>{g['lost']:.1f} lost</span>
+              <span class="sam-chip"><span class="sam-dot" style="background:#e7e7e7"></span>{open_pts:.1f} still open</span></div>""",
+                        unsafe_allow_html=True)
+            st.markdown(f"Your final grade will land between **{g['minimum']:.1f}%** (zero on everything left) "
+                        f"and **{g['maximum']:.1f}%** (full marks on everything left).")
+
+            need = core.needed_for(g, target)
             if need is None:
-                st.markdown(f'<span class="sam-status">{STATUS["good"][1]} Everything is graded</span>', unsafe_allow_html=True)
+                color, icon = STATUS["good"]
+                st.markdown(f'<div class="sam-status" style="border-left:6px solid {color}">{icon} Everything is graded: '
+                            f'final grade {g["earned"]:.1f}%</div>', unsafe_allow_html=True)
+            elif need <= 0:
+                color, icon = STATUS["good"]
+                st.markdown(f'<div class="sam-status" style="border-left:6px solid {color}">{icon} {target}% is already secured</div>',
+                            unsafe_allow_html=True)
             else:
                 key_, label = (("good", "Comfortable") if need <= 70 else ("warning", "Doable") if need <= 90
                                else ("serious", "Tough") if need <= 100 else ("critical", "Out of reach"))
                 color, icon = STATUS[key_]
-                st.markdown(f'<div class="sam-status" style="border-left:6px solid {color}">{icon} {label}: '
-                            f'you need <b>{max(need, 0):.1f}%</b> on average on the rest</div>', unsafe_allow_html=True)
+                st.markdown(f'<div class="sam-status" style="border-left:6px solid {color}">{icon} {label}: you need '
+                            f'<b>{need:.1f}%</b> on average on what\'s left to reach {target}%</div>', unsafe_allow_html=True)
+                left_items = [(names[i], weights[i]) for i in range(len(items))
+                              if i not in scores and i not in skip and weights[i]]
+                if left_items and need <= 100:
+                    st.markdown("**That means, for example:**\n" + "\n".join(
+                        f"- {e(n)} ({w:g}%): about **{need / 100 * w:.1f}/{w:g}**" for n, w in left_items))
+            for msg in problems:
+                st.warning(msg)
             if skip:
-                st.caption("Skipped items are left out and their weight is spread over the rest. Check the syllabus rule.")
+                st.caption("Skipped optional items are left out and their weight is spread over the rest. "
+                           "Check the syllabus rule.")
             if course.get("notes"):
                 with st.expander("Notes from the syllabus"):
                     st.caption(course["notes"])

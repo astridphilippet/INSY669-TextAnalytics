@@ -199,6 +199,74 @@ def clash_weeks(df, min_items=3, min_weight=40):
 
 # ---------- grades ----------
 
+def parse_score(text, weight=None):
+    """Turn what a student types into a percentage.
+    Returns (percent or None, how it was read, or an error message).
+      '25/25', '18.5/20', '18,5 / 20', '18.5 out of 20' -> points out of a total
+      '92%'                                              -> a percentage
+      a bare number n:  n <= item weight -> points out of the weight (25 on a 25% quiz = full marks)
+                        otherwise        -> a percentage (100 = full marks)
+    """
+    if text is None or (isinstance(text, float) and text != text):
+        return None, ""
+    t = str(text).strip().lower().replace(",", ".").replace("out of", "/").replace(" ", "")
+    if not t:
+        return None, ""
+    try:
+        if "/" in t:
+            a, b = t.split("/", 1)
+            a, b = float(a.rstrip("%")), float(b.rstrip("%"))
+            if b <= 0:
+                return None, "can't divide by 0"
+            pct = a / b * 100
+            read = f"{a:g}/{b:g} = {pct:.1f}%"
+        elif t.endswith("%"):
+            pct = float(t[:-1])
+            read = f"{pct:g}%"
+        else:
+            n = float(t)
+            if _num(weight) and 0 < weight < 100 and n <= weight:
+                pct = n / weight * 100
+                read = f"{n:g}/{weight:g} = {pct:.1f}%"
+            else:
+                pct = n
+                read = f"{pct:g}%"
+    except ValueError:
+        return None, "not understood: try 18/20 or 90%"
+    if pct < 0 or pct > 110:
+        return None, f"{pct:.0f}% looks wrong: try 18/20 or 90%"
+    return pct, read
+
+
+def grade_summary(course, scores, skip=()):
+    """Everything the grade panel shows. scores: {deliverable index: percent}.
+    Skipped optional items are left out and their weight is spread over the rest."""
+    items = course["deliverables"]
+    total = sum(d["weight"] for i, d in enumerate(items) if _num(d.get("weight")) and i not in skip)
+    earned = sum(d["weight"] * scores[i] / 100 for i, d in enumerate(items)
+                 if i in scores and _num(d.get("weight")) and i not in skip)
+    graded = sum(d["weight"] for i, d in enumerate(items)
+                 if i in scores and _num(d.get("weight")) and i not in skip)
+    remaining = total - graded
+    scale = 100 / total if total else 0
+    return {
+        "total": total, "graded": graded, "remaining": remaining,
+        "earned": earned * scale,                     # points banked, out of 100
+        "lost": (graded - earned) * scale,            # points already lost, out of 100
+        "average": earned / graded * 100 if graded else None,
+        "minimum": earned * scale,                    # zero on everything left
+        "maximum": (earned + remaining) * scale,      # full marks on everything left
+    }
+
+
+def needed_for(summary, target):
+    """Average % needed on the ungraded items to reach `target` (None if nothing left)."""
+    if summary["remaining"] <= 0 or not summary["total"]:
+        return None
+    need_points = target / 100 * summary["total"] - summary["earned"] / (100 / summary["total"])
+    return need_points / summary["remaining"] * 100
+
+
 def current_grade(course, scores):
     """scores: {deliverable index: score out of 100}. Returns (points earned,
     weight graded so far, average on graded work or None)."""

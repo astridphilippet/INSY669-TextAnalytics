@@ -6,8 +6,7 @@
   "term": {"name": "Fall 2026", "year": 2026, "year_inferred": false, "start_date": "2026-09-02", "end_date": "2026-12-02", "date_format": "dmy"},
 
   "meetings": [
-    {"type": "lecture", "days": ["Wed"], "start_time": "14:35", "end_time": "15:55", "location": "ARMST 260"},
-    {"type": "lecture", "days": ["Wed"], "start_time": "16:05", "end_time": "17:25", "location": "ARMST 260"}
+    {"type": "lecture", "days": ["Wed"], "start_time": "14:35", "end_time": "15:55", "location": "ARMST 260"}
   ],
 
   "people": [
@@ -19,7 +18,7 @@
     {"name": "Assignment 1", "type": "assignment", "date_start": "2026-10-05", "date_end": "2026-10-05", "time": null, "weight": 10, "flag": null, "note": "5th Oct 2026"},
     {"name": "Assignment 2", "type": "assignment", "date_start": "2026-10-30", "date_end": "2026-10-30", "time": null, "weight": 10, "flag": null, "note": "30th Oct 2026"},
     {"name": "Assignment 3", "type": "assignment", "date_start": "2026-11-20", "date_end": "2026-11-20", "time": null, "weight": 10, "flag": null, "note": "20th Nov 2026"},
-    {"name": "Individual Project topic", "type": "project", "date_start": "2026-11-06", "date_end": "2026-11-06", "time": null, "weight": null, "flag": null, "note": "Topic Due Date: 6th Nov. (The evaluation text says the topic must be communicated by the end of October.)"},
+    {"name": "Individual Project topic", "type": "project", "date_start": "2026-11-06", "date_end": "2026-11-06", "time": null, "weight": 0, "flag": null, "note": "Topic Due Date: 6th Nov. (The evaluation text says the topic must be communicated by the end of October.)"},
     {"name": "Individual Project deliverables", "type": "project", "date_start": "2026-12-04", "date_end": "2026-12-04", "time": null, "weight": 25, "flag": null, "note": "Deliverables: 4th Dec"},
     {"name": "Final Exam", "type": "exam", "date_start": "2026-12-02", "date_end": "2026-12-02", "time": null, "weight": 45, "flag": null, "note": "2nd Dec 2026, Week 14. No midterm."}
   ],
