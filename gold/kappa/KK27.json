@@ -15,5 +15,5 @@
     {"name": "Judicial Opinion Assignment", "type": "assignment", "date_start": "2027-02-08", "date_end": "2027-02-08", "time": null, "weight": 25, "flag": null, "note": "Late penalty of 10% per day or part of day."},
     {"name": "Participation", "type": "participation", "date_start": null, "date_end": null, "time": null, "weight": 10, "flag": null, "note": null}
   ],
-  "notes": "Wednesday classes run 10:00-11:30 in the Fall term and 8:30-10:00 in the Winter term."
+  "notes": "Wednesday classes run 10:00-11:30 in the Fall term and 8:30-10:00 in the Winter term. If midterm grade is higher then final grade, weight is shifted. Midterm to 25%, final to 40%."
 }
