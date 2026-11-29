@@ -1,0 +1,64 @@
+{
+  "syllabus_id": "A7",
+  "course": {"code": "BCS 450", "title": "Business Technology and Analytics Capstone Project", "credits": null, "university": "Bishops"},
+  "term": {"name": null, "year": null, "year_inferred": false, "start_date": null, "end_date": null, "date_format": "mdy"},
+  "meetings": [
+    {"type": "lecture", "days": ["Mon", "Wed"], "start_time": "13:00", "end_time": "14:30", "location": "NIC 315"}
+  ],
+  "people": [
+    {"role": "instructor", "name": "Dr. Hafid Agourram", "email": "Hafid.agourram@ubishops.ca", "office": "Hamilton 218", "office_hours": "Wednesday 10-12"}
+  ],
+  "deliverables": [
+    {
+      "name": "Oral Presentation of Formal Proposal",
+      "type": "presentation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "End of week 6. Shares 'Project proposal report and presentation: 20%' with the proposal report."
+    },
+    {
+      "name": "Proposal report including the literature review",
+      "type": "project",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "Weeks 6, 7 (no exact due date). At least 5 pages. Shares 'Project proposal report and presentation: 20%' with the proposal presentation."
+    },
+    {
+      "name": "Project progress report and presentation",
+      "type": "project",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": "Presentation of Progress Report at end of week 10 (about 20 minutes). Work on progress report weeks 8, 9, 10."
+    },
+    {
+      "name": "Oral Presentation of Final Report",
+      "type": "presentation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "End of week 12 (about 50 minutes). Shares 'Final project report and presentation: 60%' with the written final report."
+    },
+    {
+      "name": "Written final report",
+      "type": "project",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "End of week 14. At least twenty pages. Shares 'Final project report and presentation: 60%' with the final presentation."
+    }
+  ],
+  "notes": "Term, year and start date are never stated in the syllabus text (only the PDF metadata title says 'BCS 450 Winter 2025'), so week numbers cannot be resolved to dates. Instructor phone: 2715. Group project in teams of three with an industry client. A boilerplate closure note mentions a midterm and final exam invigilated with Proctorio, but neither appears in the grading scheme, so they are not recorded as deliverables. No dates appear in the syllabus, so date_format is left at the default."
+}
