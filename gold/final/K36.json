@@ -1,0 +1,78 @@
+{
+  "syllabus_id": "K36",
+  "course": {
+    "code": "ECON-316",
+    "title": "The Underground Economy",
+    "credits": null,
+    "university": "McGill"
+  },
+  "term": {
+    "name": "Fall 2025",
+    "year": 2025,
+    "year_inferred": false,
+    "start_date": null,
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "start_time": "13:05",
+      "end_time": "14:25",
+      "location": "Burnside 1B45"
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Julian Karaguesian",
+      "email": "Julian.karaguesian@mcgill.ca",
+      "office": "LEA 327",
+      "office_hours": "Tue/Thu 10:30-11:15, 14:30-15:00"
+    },
+    {
+      "role": "TA",
+      "name": "Amirhossein Rafati Sahneh Saraei",
+      "email": "amirhossein.rafatisahnehsaraei@mail.mcgill.ca",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Briefing note, Part 1 (4-5 pages)",
+      "type": "assignment",
+      "date_start": "2025-11-07",
+      "date_end": "2025-11-07",
+      "time": null,
+      "weight": 35,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Elevator briefing, Part 2",
+      "type": "presentation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 10,
+      "flag": null,
+      "note": "due date TBC"
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 55,
+      "flag": null,
+      "note": "date, time and location TBC by Exams Office"
+    }
+  ],
+  "notes": "The briefing note is 4-5 pages in two parts: Part 1 is the written note; Part 2 is a rapid verbal summary of it. The syllabus says term paper instructions and the briefing note rubric will be posted later; the graded write-up is the briefing note. No midterm is listed. Generative AI tools may be used for learning but not for assignments. Weights total 100. Course is lecture-heavy with 2-3 guest speakers; some lectures may move online. Year 2025 is taken from the syllabus title."
+}

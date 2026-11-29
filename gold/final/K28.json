@@ -1,0 +1,79 @@
+{
+  "syllabus_id": "K28",
+  "course": {
+    "code": "LAW 163 A",
+    "title": "Contracts",
+    "credits": null,
+    "university": "Queens"
+  },
+  "term": {
+    "name": "Fall 2026",
+    "year": 2026,
+    "year_inferred": false,
+    "start_date": "2026-09-10",
+    "end_date": null,
+    "date_format": "mdy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Tue"
+      ],
+      "start_time": "14:30",
+      "end_time": "16:00",
+      "location": null
+    },
+    {
+      "type": "lecture",
+      "days": [
+        "Thu"
+      ],
+      "start_time": "13:00",
+      "end_time": "14:30",
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Professor Preston Jordan Lim",
+      "email": "preston.lim@queensu.ca",
+      "office": "Office Number 535",
+      "office_hours": "Tue 11:50-13:30"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Fall term examination",
+      "type": "exam",
+      "date_start": "2026-12-16",
+      "date_end": "2026-12-16",
+      "time": "13:00",
+      "weight": 10,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Winter term examination",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 70,
+      "flag": null,
+      "note": "an examination at the end of the winter term"
+    },
+    {
+      "name": "Participation",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": "This is the Fall 2026 syllabus for LAW 163 A, which continues into the winter term; the winter term dates are not in the syllabus, so end_date is null. The first reading is September 10, 2026. Meeting times differ by day: Tuesday 2:30-4 PM and Thursday 1-2:30 PM. Reading Week is November 2-6, 2026, with no classes. Review sessions are on December 3 and December 8. Office hours are given for the fall semester only. Readings are assigned by panel group (A to D), and the syllabus notes that reading assignments may change on reasonable notice, so check onQ. The grade curve policy from the Academic Handbook (p. 23) applies: B is the median grade, and no more than 20% of students get A or A- or C+ or lower. Weights total 100."
+}

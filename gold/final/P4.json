@@ -1,0 +1,112 @@
+{
+  "syllabus_id": "P4",
+  "course": {
+    "code": "EBC4181",
+    "title": "Entrepreneurial Finance",
+    "credits": null,
+    "university": "Maastricht"
+  },
+  "term": {
+    "name": "Course Period 2 (Academic Year 2025-2026)",
+    "year": 2025,
+    "year_inferred": true,
+    "start_date": "2025-10-28",
+    "end_date": null,
+    "date_format": "dmy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Tue",
+        "Fri"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    },
+    {
+      "type": "tutorial",
+      "days": [
+        "Tue",
+        "Fri"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Pomme Theunissen",
+      "email": "p.theunissen@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Deborah Kaut",
+      "email": "deborah.kaut@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Dominique Lopez",
+      "email": "dominique.lopez@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    },
+    {
+      "role": "TA",
+      "name": "Kermeen Mehta",
+      "email": "kermeen.mehta@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Case 1: scientific poster",
+      "type": "assignment",
+      "date_start": "2025-11-17",
+      "date_end": "2025-11-17",
+      "time": "23:59",
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Case 2: XFC slide deck",
+      "type": "assignment",
+      "date_start": "2025-12-09",
+      "date_end": "2025-12-09",
+      "time": "23:59",
+      "weight": 15,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Attendance and participation (professionalism)",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": 20,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Final exam",
+      "type": "exam",
+      "date_start": "2025-12-15",
+      "date_end": "2025-12-19",
+      "time": null,
+      "weight": 50,
+      "flag": null,
+      "note": "on any day in the period between 15 and 19 December 2025"
+    }
+  ],
+  "notes": "Pass rule: at least 5.5 in each of the three categories (attendance and participation 20%, cases 30%, exam 50%); failing one fails the course. The 30% case category is the equal-weighted average of the two cases, so each case is recorded as 15. Attendance: at most two missed tutorials allowed; a third missed tutorial means a course assignment, and more than three means repeating the course. Exam: two hours, closed book, short open-ended questions on TestVision; resit 7-10 April 2026. Meeting days come from the schedule (sessions on Tuesdays and Fridays); the syllabus gives no times or rooms, and does not map each meeting type to a day. Year 2025 is inferred from the academic year and weekdays in the schedule. Case 1 is also presented in class on Tuesday 18-11 (about 20 minutes), but no separate grade is listed for it. Case 2 needs the Harvard Business Review case materials bought in advance. Term end date is not stated, so end_date is null."
+}

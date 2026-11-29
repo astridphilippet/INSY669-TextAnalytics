@@ -1,0 +1,80 @@
+{
+  "syllabus_id": "P12",
+  "course": {
+    "code": "EBC1025",
+    "title": "Finance",
+    "credits": null,
+    "university": "Maastricht"
+  },
+  "term": {
+    "name": "Academic Year 2024-2025, Course Period 5",
+    "year": 2025,
+    "year_inferred": true,
+    "start_date": "2025-04-14",
+    "end_date": null,
+    "date_format": "dmy"
+  },
+  "meetings": [
+    {
+      "type": "lecture",
+      "days": [
+        "Mon"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    },
+    {
+      "type": "tutorial",
+      "days": [
+        "Wed",
+        "Fri"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "location": null
+    }
+  ],
+  "people": [
+    {
+      "role": "instructor",
+      "name": "Prof. Dr. Rob Bauer",
+      "email": "financeyear1-sbe@maastrichtuniversity.nl",
+      "office": null,
+      "office_hours": null
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Written multiple-choice exam",
+      "type": "exam",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": "exam date not in the syllabus"
+    },
+    {
+      "name": "Attendance (PASS/FAIL)",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": null
+    },
+    {
+      "name": "Participation (PASS/FAIL)",
+      "type": "participation",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "weight": null,
+      "flag": null,
+      "note": null
+    }
+  ],
+  "notes": "No percentage weights are given. To pass, a student needs all three: a grade of at least 5.5 on the multiple-choice exam (40 questions, 27 correct for a 5.5 under the guess-corrected formula), a PASS on attendance (at least 9 of 12 meetings, the game session counts), and a PASS on participation. Missing more than three meetings requires a course assignment, which is conditional and not listed as a deliverable. The company assignment is done in subgroups and counts toward participation; it has no separate grade. The exam date is not in the syllabus. Lectures are on Mondays; tutorials on Wednesdays and Fridays; 12 meetings in total (11 tutorials plus the game). The same syllabus also covers EBC1026, EBC1027 and EBC1028, whose tutorials are on Tuesdays and Thursdays; those are not reflected here. The year 2025 is inferred from the academic year and from the 14-April Monday lecture; the first session is 14 April 2025 and the last scheduled session is 2 June 2025, but the term end is not stated, so end_date is null. The email is the course mailbox the syllabus gives for the coordinator, not a personal address."
+}
