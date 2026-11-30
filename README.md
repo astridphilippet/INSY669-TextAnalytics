@@ -20,7 +20,7 @@ Three extraction approaches are compared on a held-out test set:
 |---|---|---|
 | A1 | Rules | Regex for dates, %, emails, plus section-header keywords |
 | A2 | Generic LLM | One plain prompt, like a student pasting the syllabus into a chatbot |
-| A3 | Structured LLM | Same LLM + JSON schema + section detection (our classifier) + few-shot + validation, added one at a time |
+| A3 | Structured LLM | Same LLM + JSON schema + section detection + few-shot + validation, added one at a time (section detection used a keyword stand-in; the classifier was not connected in the final run) |
 
 Headline metric: **deadline recall** (a missed deadline hurts more than an extra one), paired with false deadlines per syllabus.
 

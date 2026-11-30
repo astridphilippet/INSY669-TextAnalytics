@@ -12,7 +12,7 @@ def extract(pdf_path: str, approach: str = "A3") -> dict:
 
 - `approach` is `"A1"` (rules), `"A2"` (generic LLM) or `"A3"` (structured pipeline). Ablation steps can be extra values, e.g. `"A3_schema"`, `"A3_sections"`, `"A3_fewshot"`, `"A3_full"`.
 - It **always returns a dict**, never raises on a bad syllabus. If something can't be extracted, the field is `null` (or `[]` for lists), as in the gold rules.
-- Internally it can use `data/processed/blocks.csv` / `parse_syllabi.py` and Alex's classifier; the demo only needs this one function.
+- Internally it uses `parse_syllabi.py` to cut the PDF into blocks. Alex's classifier was meant to pick the relevant blocks but was not connected in the final run (A3_sections uses a keyword stand-in). The demo only needs this one function.
 
 ## 2. Output format = the gold format
 
